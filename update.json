@@ -1,11 +1,10 @@
 {
-  "code": 17,
-  "name": "2.6",
-  "apk": "VuonSauRieng-2.6.apk",
+  "code": 18,
+  "name": "2.7",
+  "apk": "VuonSauRieng-2.7.apk",
   "notes": [
-    "Mặn dự báo ở 42 trạm và ranh mặn trên bản đồ. Số mới tự về, không phải cài lại app.",
-    "Thời tiết hiện bằng hình, từng giờ và bảy ngày.",
-    "Âm lịch, rằm, mùng 1 và 24 tiết khí.",
-    "Dự tính ngày xiết nước, mắt cua, xổ nhụy, cắt trái và báo khi trúng mùa mặn."
+    "Trang Kiến thức hiện link và video bằng ảnh bìa lớn, có tên nơi đăng.",
+    "Link đã gửi mà chưa đọc được vẫn nằm lại trong mục Link chưa đọc, bấm vào để đọc lại.",
+    "Mở tài liệu có nút Xem lại video gốc."
   ]
 }
