@@ -1,10 +1,9 @@
 {
-  "code": 18,
-  "name": "2.7",
-  "apk": "VuonSauRieng-2.7.apk",
+  "code": 19,
+  "name": "2.8",
+  "apk": "VuonSauRieng-2.8.apk",
   "notes": [
-    "Trang Kiến thức hiện link và video bằng ảnh bìa lớn, có tên nơi đăng.",
-    "Link đã gửi mà chưa đọc được vẫn nằm lại trong mục Link chưa đọc, bấm vào để đọc lại.",
-    "Mở tài liệu có nút Xem lại video gốc."
+    "Sửa lỗi gửi video trong máy và video quay màn hình bị báo Gemini lỗi 400.",
+    "Phần trăm gửi video chạy đều hơn. Nếu còn lỗi, app ghi rõ lý do."
   ]
 }
