@@ -1,10 +1,9 @@
 {
-  "code": 20,
-  "name": "2.9",
-  "apk": "VuonSauRieng-2.9.apk",
+  "code": 21,
+  "name": "3.0",
+  "apk": "VuonSauRieng-3.0.apk",
   "notes": [
-    "Đọc video nhanh hơn: gửi ít hình hơn cho AI, video dài xem 3 đoạn cùng lúc.",
-    "AI chính chậm quá 20 giây thì bản nhẹ làm song song, bên nào xong trước lấy bên đó.",
-    "Chữ hiện dần trong lúc AI xem video, khỏi chờ tới cuối."
+    "Từ bản này, phần lớn lần cập nhật chỉ tải khoảng 1 MB rồi mở lên luôn, không phải cài lại app.",
+    "App kiểm chữ ký trước khi dùng bản mới. Bản mới không chạy được thì tự về bản cũ."
   ]
 }
