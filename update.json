@@ -1,9 +1,10 @@
 {
-  "code": 19,
-  "name": "2.8",
-  "apk": "VuonSauRieng-2.8.apk",
+  "code": 20,
+  "name": "2.9",
+  "apk": "VuonSauRieng-2.9.apk",
   "notes": [
-    "Sửa lỗi gửi video trong máy và video quay màn hình bị báo Gemini lỗi 400.",
-    "Phần trăm gửi video chạy đều hơn. Nếu còn lỗi, app ghi rõ lý do."
+    "Đọc video nhanh hơn: gửi ít hình hơn cho AI, video dài xem 3 đoạn cùng lúc.",
+    "AI chính chậm quá 20 giây thì bản nhẹ làm song song, bên nào xong trước lấy bên đó.",
+    "Chữ hiện dần trong lúc AI xem video, khỏi chờ tới cuối."
   ]
 }
