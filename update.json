@@ -1,11 +1,12 @@
 {
-  "code": 10,
-  "name": "1.9",
-  "apk": "VuonSauRieng-1.9.apk",
+  "code": 11,
+  "name": "2.0",
+  "apk": "VuonSauRieng-2.0.apk",
   "notes": [
-    "Ra lệnh bằng giọng nói: bấm nút micro vàng rồi nói tiếng Việt.",
-    "Kể việc vừa làm, app điền sẵn nhật ký để bạn xem lại rồi lưu.",
-    "Hỏi thời tiết, giờ phun, độ mặn, ngày hái: app trả lời thành tiếng.",
-    "Xem được video dài tối đa 3 giờ, mọi việc của AI chạy ngầm."
+    "Sắp lại toàn bộ bố cục: trang Hôm nay có 4 nút lớn để ghi việc, khám cây, chụp nhãn, ghi độ mặn.",
+    "Mục Cần chú ý gom cảnh báo thời tiết và việc cần kiểm tra lại.",
+    "Nhật ký xếp theo tháng, lọc theo lô. Mẫu ghi việc ngắn hơn, nút Lưu luôn trong tầm tay.",
+    "Cài đặt gom theo nhóm. Khuyến nông đổi tên thành Kiến thức.",
+    "Ra lệnh bằng giọng nói: bấm nút micro vàng."
   ]
 }
