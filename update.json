@@ -1,11 +1,11 @@
 {
-  "code": 9,
-  "name": "1.8",
-  "apk": "VuonSauRieng-1.8.apk",
+  "code": 10,
+  "name": "1.9",
+  "apk": "VuonSauRieng-1.9.apk",
   "notes": [
-    "Xem được video dài: app chia từng đoạn cho AI xem rồi ghép lại, tối đa 3 giờ.",
-    "Đoạn nào lỗi thì tự thử lại đoạn đó, không xem lại từ đầu.",
-    "File video tối đa 1 GB.",
-    "Mọi việc của AI chạy ngầm, bấm Chạy ngầm rồi làm việc khác."
+    "Ra lệnh bằng giọng nói: bấm nút micro vàng rồi nói tiếng Việt.",
+    "Kể việc vừa làm, app điền sẵn nhật ký để bạn xem lại rồi lưu.",
+    "Hỏi thời tiết, giờ phun, độ mặn, ngày hái: app trả lời thành tiếng.",
+    "Xem được video dài tối đa 3 giờ, mọi việc của AI chạy ngầm."
   ]
 }
