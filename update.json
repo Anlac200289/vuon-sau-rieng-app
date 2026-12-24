@@ -1,12 +1,11 @@
 {
-  "code": 8,
-  "name": "1.7",
-  "apk": "VuonSauRieng-1.7.apk",
+  "code": 9,
+  "name": "1.8",
+  "apk": "VuonSauRieng-1.8.apk",
   "notes": [
-    "Mọi việc của AI đều chạy ngầm: đọc link, xem video, đọc nhãn thuốc, khám cây, tư vấn.",
-    "Bấm Chạy ngầm rồi làm việc khác, kể cả chuyển sang app khác. Xong thì app báo.",
-    "Làm được nhiều việc cùng lúc, việc nào lỗi thì bấm Thử lại.",
-    "Video chịu được mạng yếu, rớt thì tự nối tiếp.",
-    "Sửa lỗi không tải được bản cập nhật."
+    "Xem được video dài: app chia từng đoạn cho AI xem rồi ghép lại, tối đa 3 giờ.",
+    "Đoạn nào lỗi thì tự thử lại đoạn đó, không xem lại từ đầu.",
+    "File video tối đa 1 GB.",
+    "Mọi việc của AI chạy ngầm, bấm Chạy ngầm rồi làm việc khác."
   ]
 }
