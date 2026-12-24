@@ -1,10 +1,11 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "apk": "VuonSauRieng-1.4.apk",
+  "code": 6,
+  "name": "1.5",
+  "apk": "VuonSauRieng-1.5.apk",
   "notes": [
-    "Sửa lỗi hết lượt khi tìm bài và tra độ mặn với Gemini miễn phí.",
-    "Tìm bài bằng Google, YouTube rồi bấm Chia sẻ để app đọc và lưu.",
-    "Dán link hoặc chữ bản tin, app tự lọc số đo độ mặn."
+    "Xem video: hiện phần trăm gửi, từng bước và thời gian đã chờ.",
+    "Bấm Đóng để dùng mục khác, app vẫn xem tiếp và báo khi xong.",
+    "Tự báo khi mạng yếu hoặc AI xem quá lâu.",
+    "Từ bản 1.4: tìm bài và tra độ mặn dùng được với Gemini miễn phí."
   ]
 }
