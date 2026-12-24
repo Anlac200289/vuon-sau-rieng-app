@@ -1,9 +1,9 @@
 {
-  "code": 12,
-  "name": "2.1",
-  "apk": "VuonSauRieng-2.1.apk",
+  "code": 13,
+  "name": "2.2",
+  "apk": "VuonSauRieng-2.2.apk",
   "notes": [
-    "Logo mới và màn hình mở app mới.",
+    "Logo mới có bảng tên, thêm phần Giới thiệu trong Cài đặt.",
     "Sắp lại toàn bộ bố cục: trang Hôm nay có 4 nút lớn để ghi việc, khám cây, chụp nhãn, ghi độ mặn.",
     "Mục Cần chú ý gom cảnh báo thời tiết và việc cần kiểm tra lại.",
     "Nhật ký xếp theo tháng, lọc theo lô. Mẫu ghi việc ngắn hơn, nút Lưu luôn trong tầm tay.",
