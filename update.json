@@ -1,11 +1,11 @@
 {
-  "code": 15,
-  "name": "2.4",
-  "apk": "VuonSauRieng-2.4.apk",
+  "code": 16,
+  "name": "2.5",
+  "apk": "VuonSauRieng-2.5.apk",
   "notes": [
-    "Nhanh hơn: khám cây và tư vấn hiện chữ dần ngay khi AI đang viết.",
-    "Kể việc bằng giọng nói thì điền nhật ký ngay trong máy, không chờ AI, không tốn lượt.",
-    "Khám cây có nút Khám kỹ hơn khi cần xem sâu.",
-    "Gemini bận hoặc hết lượt thì tự chuyển sang bản nhẹ."
+    "Kho thuốc: chụp nhãn đọc luôn hạn dùng, báo quá hạn, tự trừ số còn khi ghi nhật ký.",
+    "Khám cây: thêm nút Tìm nguyên nhân gốc và hẹn ngày kiểm lại.",
+    "Đang phân vân nên làm cách nào: AI xét từ bốn phía rồi khuyên một hướng.",
+    "Sửa lỗi ảnh vừa chụp có lúc bị mất và cửa sổ tự đóng nhầm."
   ]
 }
