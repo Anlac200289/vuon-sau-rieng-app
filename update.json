@@ -1,12 +1,11 @@
 {
-  "code": 14,
-  "name": "2.3",
-  "apk": "VuonSauRieng-2.3.apk",
+  "code": 15,
+  "name": "2.4",
+  "apk": "VuonSauRieng-2.4.apk",
   "notes": [
-    "Tài liệu lưu kèm hình: cắt cảnh từ video trong máy, lấy hình từ bài viết và YouTube.",
-    "Soạn tổng hợp: gom nhiều tài liệu thành một bài có mục, hình và nguồn.",
-    "Tìm bằng giọng nói: nói \"Tìm tài liệu về xì mủ\". Kho chưa có thì app tìm trên mạng.",
-    "Xếp tài liệu theo chủ đề, gõ không dấu vẫn tìm ra.",
-    "File cài nhẹ hơn bản trước."
+    "Nhanh hơn: khám cây và tư vấn hiện chữ dần ngay khi AI đang viết.",
+    "Kể việc bằng giọng nói thì điền nhật ký ngay trong máy, không chờ AI, không tốn lượt.",
+    "Khám cây có nút Khám kỹ hơn khi cần xem sâu.",
+    "Gemini bận hoặc hết lượt thì tự chuyển sang bản nhẹ."
   ]
 }
