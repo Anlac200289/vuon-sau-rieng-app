@@ -1,11 +1,12 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "apk": "VuonSauRieng-1.5.apk",
+  "code": 7,
+  "name": "1.6",
+  "apk": "VuonSauRieng-1.6.apk",
   "notes": [
-    "Xem video: hiện phần trăm gửi, từng bước và thời gian đã chờ.",
-    "Bấm Đóng để dùng mục khác, app vẫn xem tiếp và báo khi xong.",
-    "Tự báo khi mạng yếu hoặc AI xem quá lâu.",
-    "Từ bản 1.4: tìm bài và tra độ mặn dùng được với Gemini miễn phí."
+    "Gửi video chịu được mạng yếu: rớt thì tự nối tiếp, không gửi lại từ đầu.",
+    "Video lỗi có nút Thử lại, không phải chọn lại.",
+    "Hiện phần trăm gửi, từng bước và thời gian chờ.",
+    "Sửa lỗi không tải được bản cập nhật.",
+    "Tìm bài và tra độ mặn dùng được với Gemini miễn phí."
   ]
 }
