@@ -1,13 +1,12 @@
 {
-  "code": 13,
-  "name": "2.2",
-  "apk": "VuonSauRieng-2.2.apk",
+  "code": 14,
+  "name": "2.3",
+  "apk": "VuonSauRieng-2.3.apk",
   "notes": [
-    "Logo mới có bảng tên, thêm phần Giới thiệu trong Cài đặt.",
-    "Sắp lại toàn bộ bố cục: trang Hôm nay có 4 nút lớn để ghi việc, khám cây, chụp nhãn, ghi độ mặn.",
-    "Mục Cần chú ý gom cảnh báo thời tiết và việc cần kiểm tra lại.",
-    "Nhật ký xếp theo tháng, lọc theo lô. Mẫu ghi việc ngắn hơn, nút Lưu luôn trong tầm tay.",
-    "Cài đặt gom theo nhóm. Khuyến nông đổi tên thành Kiến thức.",
-    "Ra lệnh bằng giọng nói: bấm nút micro vàng."
+    "Tài liệu lưu kèm hình: cắt cảnh từ video trong máy, lấy hình từ bài viết và YouTube.",
+    "Soạn tổng hợp: gom nhiều tài liệu thành một bài có mục, hình và nguồn.",
+    "Tìm bằng giọng nói: nói \"Tìm tài liệu về xì mủ\". Kho chưa có thì app tìm trên mạng.",
+    "Xếp tài liệu theo chủ đề, gõ không dấu vẫn tìm ra.",
+    "File cài nhẹ hơn bản trước."
   ]
 }
