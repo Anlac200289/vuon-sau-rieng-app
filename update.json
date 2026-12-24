@@ -1,11 +1,11 @@
 {
-  "code": 16,
-  "name": "2.5",
-  "apk": "VuonSauRieng-2.5.apk",
+  "code": 17,
+  "name": "2.6",
+  "apk": "VuonSauRieng-2.6.apk",
   "notes": [
-    "Kho thuốc: chụp nhãn đọc luôn hạn dùng, báo quá hạn, tự trừ số còn khi ghi nhật ký.",
-    "Khám cây: thêm nút Tìm nguyên nhân gốc và hẹn ngày kiểm lại.",
-    "Đang phân vân nên làm cách nào: AI xét từ bốn phía rồi khuyên một hướng.",
-    "Sửa lỗi ảnh vừa chụp có lúc bị mất và cửa sổ tự đóng nhầm."
+    "Mặn dự báo ở 42 trạm và ranh mặn trên bản đồ. Số mới tự về, không phải cài lại app.",
+    "Thời tiết hiện bằng hình, từng giờ và bảy ngày.",
+    "Âm lịch, rằm, mùng 1 và 24 tiết khí.",
+    "Dự tính ngày xiết nước, mắt cua, xổ nhụy, cắt trái và báo khi trúng mùa mặn."
   ]
 }
