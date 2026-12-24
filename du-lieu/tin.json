@@ -1,9 +1,48 @@
 {
- "capNhat": "2026-12-24T20:34:00+07:00",
+ "capNhat": "2026-12-25T05:46:00+07:00",
  "so": null,
  "tin": [
-  {"ngay": "2026-12-22", "tieuDe": "Vĩnh Long họp 124 xã, phường bàn 3 kịch bản hạn mặn", "tomTat": "Ngành nông nghiệp được giao theo dõi độ mặn hằng ngày và rà lại kênh, cống để vận hành đồng bộ.", "nguon": "Sài Gòn Giải Phóng", "url": "https://sggp.org.vn/vinh-long-xay-dung-3-kich-ban-ung-pho-han-man-post888080.html"},
-  {"ngay": "2026-12-21", "tieuDe": "Cảnh báo mặn ở Vĩnh Long lên cấp 2", "tomTat": "Số theo bản tin 17/12, trước bản tin đang dùng trong app: ranh 4‰ sâu nhất 52,5 km trên sông Hậu, 41 km trên sông Cửa Đại.", "nguon": "Nông nghiệp và Môi trường", "url": "https://nongnghiepmoitruong.vn/vinh-long-canh-bao-xam-nhap-man-rui-ro-thien-tai-cap-2-d846437.html"},
-  {"ngay": "2026-12-04", "tieuDe": "Tình huống khẩn cấp về mặn tại 5 xã, phường", "tomTat": "Áp dụng cho Tân Phú, Tiên Thủy, Phú Túc, Giao Long và Sơn Đông. Mặn dự báo vào sâu nhất trong tháng 2 và 3/2027.", "nguon": "Vietnam.vn", "url": "https://www.vietnam.vn/vinh-long-cong-bo-tinh-huong-khan-cap-thien-tai-do-xam-nhap-man"}
+  {
+   "ngay": "2026-12-23",
+   "tieuDe": "Nước Mekong về miền Tây thấp hơn trung bình 30–35%",
+   "tomTat": "Sở Nông nghiệp và Môi trường Vĩnh Long dự báo cho giai đoạn tháng 12/2026 đến tháng 2/2027. Khoảng 25.000 ha cây ăn quả trong tỉnh có nguy cơ thiếu nước tưới hoặc nhiễm mặn.",
+   "nguon": "Tiền Phong",
+   "url": "https://tienphong.vn/du-bao-nuoc-song-mekong-ve-dbscl-thap-hon-trung-binh-tu-30-35-post1905429.tpo"
+  },
+  {
+   "ngay": "2026-12-22",
+   "tieuDe": "Vĩnh Long đưa ra 3 kịch bản hạn mặn 2026–2027",
+   "tomTat": "Ranh 4‰ vào sâu nhất 59,3 km, 72 km hoặc 87 km tùy kịch bản. Đập tạm Ba Lai trữ khoảng 15 triệu m³ nước ngọt, dự kiến xong trong tháng 1/2027.",
+   "nguon": "Báo Tin tức",
+   "url": "https://baotintuc.vn/vinh-long-xay-dung-3-kich-ban-ung-pho-xam-nhap-man-som-post1413191.html"
+  },
+  {
+   "ngay": "2026-12-21",
+   "tieuDe": "Nhà vườn cù lao Tam Hiệp trữ nước ngọt né mặn",
+   "tomTat": "Cù lao thuộc xã Phú Thuận có khoảng 300 ha vườn cây ăn trái. Bà con nạo vét mương, trữ nước trong túi và hầm lót bạt, tưới tiết kiệm.",
+   "nguon": "VOV",
+   "url": "https://vov.vn/xa-hoi/cu-lao-tam-hiep-o-vinh-long-khan-truong-ung-pho-voi-xam-nhap-man-post1360230.vov"
+  },
+  {
+   "ngay": "2026-12-21",
+   "tieuDe": "Miền Tây có thể mặn ngang mùa khô 2015–2016",
+   "tomTat": "Viện Khoa học Thủy lợi miền Nam dự báo cao điểm rơi vào tháng 3–4/2027, ranh 4‰ có thể vào các nhánh sông 55–75 km.",
+   "nguon": "Thanh Niên",
+   "url": "https://thanhnien.vn/dbscl-doi-dien-mua-han-man-lich-su-185261220184746003.htm"
+  },
+  {
+   "ngay": "2026-12-21",
+   "tieuDe": "Cảnh báo mặn ở Vĩnh Long lên cấp 2",
+   "tomTat": "Số theo bản tin 17/12, trước bản tin đang dùng trong app: ranh 4‰ sâu nhất 52,5 km trên sông Hậu, 41 km trên sông Cửa Đại.",
+   "nguon": "Nông nghiệp và Môi trường",
+   "url": "https://nongnghiepmoitruong.vn/vinh-long-canh-bao-xam-nhap-man-rui-ro-thien-tai-cap-2-d846437.html"
+  },
+  {
+   "ngay": "2026-12-04",
+   "tieuDe": "Tình huống khẩn cấp về mặn tại 5 xã, phường",
+   "tomTat": "Áp dụng cho Tân Phú, Tiên Thủy, Phú Túc, Giao Long và Sơn Đông. Mặn dự báo vào sâu nhất trong tháng 2 và 3/2027.",
+   "nguon": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/vinh-long-cong-bo-tinh-huong-khan-cap-thien-tai-do-xam-nhap-man"
+  }
  ]
 }
