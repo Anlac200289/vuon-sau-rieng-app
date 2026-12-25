@@ -1,12 +1,12 @@
 {
-  "code": 41,
-  "name": "5.0",
-  "apk": "VuonSauRieng-5.0.apk",
+  "code": 47,
+  "name": "7.0",
+  "apk": "VuonSauRieng-7.0.apk",
   "notes": [
-    "Mỗi sáng điện thoại báo giá Ri6, Thái loại A miền Tây, kể cả khi app đang đóng",
-    "Kho chuyên gia: 35 bài tóm từ tài liệu của Viện Cây ăn quả miền Nam, Đại học Cần Thơ, Cục Trồng trọt, Viện Bảo vệ thực vật, có tên người và bản gốc",
-    "AI tra kho này khi khám cây, trả lời câu hỏi và nói rõ ai khuyên",
-    "Có bản mới thì thanh vàng hiện nhanh hơn",
-    "Bản này phải cài lại APK một lần, dữ liệu trong máy giữ nguyên"
+    "Trợ lý mới là cô gái nông dân đứng ngay trên trang chủ, bấm vào là nói chuyện liền",
+    "Câu trả lời hiện trong khung thoại kiểu truyện tranh, ngay trên trang chủ",
+    "Nghe thẳng trong app, chữ hiện ngay lúc đang nói. Trả lời trước, tra thêm tài liệu sau nên đỡ phải chờ",
+    "Cài đặt có thêm mục xem và xóa lịch sử trò chuyện",
+    "Bản này phải cài lại APK một lần, dữ liệu trong máy giữ nguyên. Khi máy hỏi quyền micro thì chọn Cho phép"
   ]
 }
