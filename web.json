@@ -1,12 +1,11 @@
 {
-  "code": 45,
-  "name": "5.4",
+  "code": 46,
+  "name": "6.0",
   "base": 41,
-  "file": "web-45.zip",
-  "sig": "COhasCorqsFfkpZTGID66fWh+8aXpga+8SFPp6tTsIgP3mi6TkLOa7Yd6CC/S2IFMM+2U60SsovV4A6zWZQkWGhvhmMWgi5tP4//Zt+TBgTROxK9g4COYX6wOdiuxvkcDJPH20dzs+OdTqqUEOy0O1kA8HxWpKU0TLZlR2hxNGmIpaasCIYszBpA0drhNaoFVGdGGV69d/QEswfr1ERc/2+4wVV5AXbk9Y+e+ssmgst10QYEmQwl2yJQWrfwACoPp3UeUcjsNFVYRrNxBxGdEavmwCnawvZAuuPEx26xgSC53N7tBz27E9zYubWx0ebr4r3/ECWUt3TxUI4OjEdAag==",
+  "file": "web-46.zip",
+  "sig": "WuwcuEzN6kuI9xDhbJjWinBmjJPKeGZlCNX7Isj6EEA/X5T/jyG/apJrz8x+Sx/ieH6rqGBuZnNBMcSfWbmi5iHRaJnqjYQNtuLjlk9M2Z7Osgvj2G8G0NjkiX747tb8G6uYwl0qiidRS0Hx7DzxQhzOkxua3whPVBmZiivO+i+FxtKEy38iM36pd3vnt0eTCk2xqM1dOm8vjTjbGIz5/WOBD8/1RqqlrUr13rk3NZZDmqelhU/l7p2npAgCZftk+aylwyxQ8LY7EP47/MwhH7NKuB6PEGxoyEOUULPYfbFuPQ79DJwmVg4p/QvQVNxmDg/HvDxJciR1NoUouL2V/Q==",
   "notes": [
-    "Khoanh vườn ngay từ Cài đặt: tới chỗ đang đứng rồi chạm từng góc trên ảnh vệ tinh",
-    "Bật ảnh rõ từng cây bằng tài khoản Esri, app tự tạo mã",
-    "Dấu + ở giữa bản đồ để đặt góc cho chính xác"
+    "Trợ lý tư vấn: bấm hình người nông dân ở trang chủ rồi nói chuyện, trợ lý nghe, trả lời thành tiếng và bày cách làm bằng chữ to kèm tranh",
+    "Hộp thư chuyên gia: câu khó thì soạn sẵn thư để gửi, có thư trả lời thì trợ lý xin đọc cho nghe"
   ]
 }
