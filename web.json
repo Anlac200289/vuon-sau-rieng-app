@@ -1,11 +1,12 @@
 {
-  "code": 48,
-  "name": "7.1",
+  "code": 49,
+  "name": "7.2",
   "base": 47,
-  "file": "web-48.zip",
-  "sig": "RZUQY1yVbqCndnpuEve/3zPKDZgm2yZxOhqjBjSexuqhzi8tcXWNJCbc8S6y2tO/vR37P3/mFP7P8EZBqremSwIzq6gZ8c9zL1CBF/DuMB3M7yycp2fKWz4wZj3Bj4SyRm9jAhOUDDA1wanxLRY0q/fB1+OieiSLE4N6KmFInSd7lqIVSVBhSJEHDWYhdhbgMXMkM8m86Hz51fRuCspn9nKtR3Q8fX1y/L6cG0AuaHBcUr2S96Zfi4vAtImEVl8a5k0wVUEM6FyhhMWQI5jco9SivxegDiwIZsg6sFbHJmuRN5KsiHwPLl6bIpeL3MYwVgFEKXj7/2n/qzh7VpkH5g==",
+  "file": "web-49.zip",
+  "sig": "MblNtgQQta4vh9euVp4pq8BKFLtxYeps4U+K0IRnH1aa7wdWVjp41B/+2D47ENPI3iA+43ME25phkXIdvfg1dK+9oQuFq9tPMpsKSFFS4IK/842PaQkRHWDh1a+t06qOjkFjuodVZVUu4h3/cXIqEaIuTDBRixIGnfLpnCN/JEoQj2/knBRQx3vVT6uT7pHqI8Difv0W8Kl879jpSu6RSlTLXSU7rDHBQwXHKJ+kxnNW3WYPm3klzQWoYliscypYv4OvK0nxAEPTHtE4U47jToyTNC4KK9CvZxfCcU5D8E43qeN4pK2Vn+87lRq/SH4ImkvhZUb+RQ52noXwovT8DQ==",
   "notes": [
-    "Trợ lý được dựng lại giống người thật: chớp mắt, mấp máy môi khi nói, nghiêng đầu nghe, vẫy tay",
-    "Khi nói chuyện, nền phía sau mờ và tối lại để nổi khung thoại"
+    "Hết lượt Gemini ở mô hình này thì tự dùng mô hình khác, hết sạch thì báo giờ có lại",
+    "Nói xong trợ lý tự ghi nhận, khỏi bấm",
+    "Trợ lý có giọng cô gái miền Tây, đổi giọng được trong Cài đặt"
   ]
 }
