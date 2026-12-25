@@ -1,17 +1,14 @@
 {
-  "code": 50,
-  "name": "7.3",
+  "code": 51,
+  "name": "7.4",
   "base": 47,
-  "file": "web-50.zip",
-  "sig": "r7kh1MWHczP3ByYjxTQypDzipAvjFMyviFvrlFvLX4yY3s7tV2pWvSdc/zhp2H8jzGMwVF5eK+oX9DKUwb+mjgXmhKmzD2dG0Ib3rYB3EcSudM7mTs6ahFx7U5205VdX27yU5AFd3DpNtHTA6j202+ovK41WErXFRtsl643YiyxbtIanG3tJnTdnxpqWWEwVtEUP1cqCZCC5ExF2z/gpdaO5Ueqw8bMuLpjLiX/L/6vP0DK24ROEhJTxpJSRtQ2ERnMFItyyA3sa5CNeZ0n8o6LA7Ecas/ShaSMkuQLZLWTD5FUtDfRbAkyx4u8gKKPGxwlTX/1/iZM/9+Fat4r2Xw==",
+  "file": "web-51.zip",
+  "sig": "PGaO5GaAfkBIMkdVuxmTMhYkhAhQpd0bAicvQ+ew45GNn9K1Wk9SJUalzOjpe89gg7ks4e8rRUgZKFLx6411+BwW0PLuL0WWbtCOLyZgFTHoDjw9q7G1+uYXSvdJqVOk0b+1YNnQ4NRqNgel5uyVdK0BSgGlwwM2oRYhI6C60TajSTZugujzW7b76rQLNQrfJjsXRAa8hRf/+8laBDGbOkcV8PETJz4M/TKyEfyd738cvzeoqCPtjJiHyn24XAbXqwg+3rlDOTawR3JdSeMBdoyNILPjAPX7WilXVUcWyHAukeFDf7XqOgRYatOfRzXISyL+Y29Hi3V6COnUxzPv+w==",
   "notes": [
-    "Bạn trợ lý thay nút mic ở mọi trang, bấm vào là nói chuyện",
-    "Tắt giữa chừng trợ lý vẫn nghĩ tiếp, mở lại xem được chuyện đã nói",
-    "Nhờ trợ lý ghi nhật ký, mở trang, làm việc trong app bằng lời nói",
-    "Khám cây tới 5 ảnh một lần, chụp hoặc chọn ảnh trong máy",
-    "Khám xong hỏi tiếp trợ lý ngay trong trang kết quả",
-    "Khám cây nhanh hơn, AI treo thì tự chuyển, không chờ quá 75 giây",
-    "Hết cảnh đọc lại và soạn tổng hợp trùng",
-    "Cài đặt cho xem app đang dùng bao nhiêu MB"
+    "Nhờ trợ lý tìm hình, bài, video: kết quả hiện ngay trong khung chat",
+    "Hình được AI coi lại, hình lạc đề bị bỏ",
+    "Hết lượt giọng miền Tây thì có giọng dự phòng, app báo rõ khi phải dùng giọng máy",
+    "Trợ lý không còn nói nhầm là máy chưa có mạng",
+    "Mặt trợ lý nằm giữa, to và rõ hơn; nút máy ảnh to hơn"
   ]
 }
