@@ -1,11 +1,12 @@
 {
-  "code": 25,
-  "name": "3.4",
+  "code": 26,
+  "name": "3.5",
   "base": 24,
-  "file": "web-25.zip",
-  "sig": "hgAbj+mGnozqy7hbHcXUvbgbrqssFbe+jbbEAuybsAvZx4/FrHTFKCp/ULI/hU/WxK8ngIec1QOgrig2mmYkrqUAPe+H5Q0K9KwtmxHFKiu75F04B01TZQ/owKw6bcCF9IJbeXYxm30AdWCa7lAmdB24GWYDccY+TziWUpH31wWxCAH1JmT1nF7wzrKkqV7YRnC7y+fjV93wUgbQOnb3/Pf1ZrX271xJhZ6JLWjWy1FsZTYdYcWhbhL9bLWBfVEH9rPP/W/4xiyzWy+R+aa+0m65EBi7C2pM9pHQoCjpEoXHL0arHuWYRwuuPa3oscaAnbPlYWlf+ei94aV7bFll9Q==",
+  "file": "web-26.zip",
+  "sig": "CUX1Fz81Spoj9kR4ScZMrHSRRCv1C5ywDz72V8BhJhTFTzm6hEUMvGPFJk+JQOs36wzHZAsi0g5gQeb6v4CCIoMXc9ffJxIZjMLVUL+X5BU1X1JongnYOBfjmnJulnUxgf90RhlbkrtWnN1vy4ScWzBiShl+8PWLXvThMDKIuU6QTaBXwgHlrbv9v1zsWrxGv5SmM1r4coTtbXe/uSO5N/bIp4AuZ1vElfP6PQ7pDnmxvBylI2M96DPsrMMCSf+SQ73BZjHXgfQgREKRyZu3wAPw8G81ICNtcz/8E2EJq8FSQWDeDhhI6b7w+Ivqfrs9ZWxAy3shlLXvCkQbtCfQtg==",
   "notes": [
-    "Bảng tin triều cường ngay đầu Trang chủ: giờ nước cao, đỉnh triều 8 trạm",
-    "Mất mạng vẫn xem được, tự ẩn khi hết hạn; bấm vào tiêu đề để thu gọn"
+    "Có bản mới thì hiện thanh vàng trên cùng ở mọi mục, bấm một lần là tự tải",
+    "Mở lại app sau khi để lâu cũng tự xem có bản mới không",
+    "Bảng triều cường ghi rõ giờ nước cao áp dụng cho ngày nào"
   ]
 }
