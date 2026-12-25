@@ -1,8 +1,9 @@
 {
-  "code": 24,
-  "name": "3.3",
-  "apk": "VuonSauRieng-3.3.apk",
+  "code": 25,
+  "name": "3.4",
+  "apk": "VuonSauRieng-3.4.apk",
   "notes": [
+    "Bảng tin triều cường ngay đầu Trang chủ, tự ẩn khi hết hạn",
     "Báo mưa lên thanh thông báo khoảng 4 tiếng trước giờ dự báo có mưa, kể cả khi app đang đóng",
     "Nút Trang chủ ở mọi mục; vuốt từ trái sang phải là lùi lại một bước",
     "Trang chủ gọn hơn: việc cần chú ý nằm trên, các bảng dài mở riêng khi cần",

@@ -1,13 +1,11 @@
 {
-  "code": 23,
-  "name": "3.2",
-  "base": 21,
-  "file": "web-23.zip",
-  "sig": "CSIGNCNp2U9sEK3J3sBxxezH0mWtC4MD/dIxykT49xCZTerY7s2ur1o8V8FfY01kr2gl5wEddIIKduxoXGWe2XIosnyXsJ+cd/xWayjnG6DT5pbJcJrnntkzfqYfFH1RuEuVkSa30AVQdAdQbVeSfKjLdOOv6IkvZvNHbR9hJCRwrJe1GothaWixq6v79YGXLY+mmPjnX0jNylW9SsW7tkABZ36hV41e1pmA0dD6u7d0rI+i10rMrHyIX7dEl+CAYcmyJemilTxVSTyHwac0AK14zceskKISAdaYIXQhH3Ow9YcTUL4gM/Fd70BEa4T1tQjfxVdpfwvJwID0cEP1xw==",
+  "code": 25,
+  "name": "3.4",
+  "base": 24,
+  "file": "web-25.zip",
+  "sig": "hgAbj+mGnozqy7hbHcXUvbgbrqssFbe+jbbEAuybsAvZx4/FrHTFKCp/ULI/hU/WxK8ngIec1QOgrig2mmYkrqUAPe+H5Q0K9KwtmxHFKiu75F04B01TZQ/owKw6bcCF9IJbeXYxm30AdWCa7lAmdB24GWYDccY+TziWUpH31wWxCAH1JmT1nF7wzrKkqV7YRnC7y+fjV93wUgbQOnb3/Pf1ZrX271xJhZ6JLWjWy1FsZTYdYcWhbhL9bLWBfVEH9rPP/W/4xiyzWy+R+aa+0m65EBi7C2pM9pHQoCjpEoXHL0arHuWYRwuuPa3oscaAnbPlYWlf+ei94aV7bFll9Q==",
   "notes": [
-    "Chọn vị trí vườn: gõ tên xã, chạm trên bản đồ hoặc lấy chỗ đang đứng",
-    "Bản đồ 42 trạm đo mặn và các trạm gần vườn nhất",
-    "Bảng chất cấm: Việt Nam, VietGAP, Trung Quốc, có ô tìm hoạt chất",
-    "Đối chiếu nhãn thuốc theo bảng cấm mới, thêm cảnh báo chất Trung Quốc cấm"
+    "Bảng tin triều cường ngay đầu Trang chủ: giờ nước cao, đỉnh triều 8 trạm",
+    "Mất mạng vẫn xem được, tự ẩn khi hết hạn; bấm vào tiêu đề để thu gọn"
   ]
 }
