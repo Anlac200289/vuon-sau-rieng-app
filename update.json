@@ -1,9 +1,12 @@
 {
-  "code": 21,
-  "name": "3.0",
-  "apk": "VuonSauRieng-3.0.apk",
+  "code": 24,
+  "name": "3.3",
+  "apk": "VuonSauRieng-3.3.apk",
   "notes": [
-    "Từ bản này, phần lớn lần cập nhật chỉ tải khoảng 1 MB rồi mở lên luôn, không phải cài lại app.",
-    "App kiểm chữ ký trước khi dùng bản mới. Bản mới không chạy được thì tự về bản cũ."
+    "Báo mưa lên thanh thông báo khoảng 4 tiếng trước giờ dự báo có mưa, kể cả khi app đang đóng",
+    "Nút Trang chủ ở mọi mục; vuốt từ trái sang phải là lùi lại một bước",
+    "Trang chủ gọn hơn: việc cần chú ý nằm trên, các bảng dài mở riêng khi cần",
+    "Đang nhập dở mà lùi ra thì app hỏi trước khi bỏ",
+    "Bản này phải cài lại APK một lần, dữ liệu trong máy giữ nguyên"
   ]
 }
