@@ -1,14 +1,13 @@
 {
-  "code": 30,
-  "name": "3.9",
+  "code": 31,
+  "name": "4.0",
   "base": 28,
-  "file": "web-30.zip",
-  "sig": "DOJwCyOe0yz9+ZCr5nP7OA20Wn5q3R/4Kur4rYBH76HVTTW+K6pV3oidImUxQnw2t5BWB9fa0UmvkrZDFsM29Kew6jVzXvxwyipKkNFrV5NeftPvh0Agk4FthaTl7kjaJtYHt++mIygBoVI66oL6TTOoFJwvfiyIC8YJa23vupzmFXDp3RvFpUV5YI5zvqkqbdkSNy2EOMgCofwDbglmZMB6J4ajTn3KWBgnjX5CypHGoWQ2zdHB4/ow9Yf45upkucG9Bm1G9n1nEQ4CiPAGDTxW9jiKq6yqvXLlz2K2OqZedLatILD74ZJx1nLKeJS3T5KvWjS789cZ0Gfr8gSpiw==",
+  "file": "web-31.zip",
+  "sig": "edYjSJ7Nd+/RbYzufyrjiZZjOpTxXCV56QnguN8PyUgKmRb3dy8k1RoVSnwGuWPMsh0xLmuO/gFY13hmBFPbWCaee9/uEAGSOZp9WguZ8/0vCK3xTE+TMFPnzs2x27Sv+69aMXEswED/WPRijzCbyHoqbvjyIPQ/2N3YPEvxGouLk1kTgjAYey3nujBi7rWAJiY/TIP4ftAJX/IbXM2jGwEcIylf8Se9MnMCKm+5VgBA/Is57iouyZFJIVTotoMMyhtNK1wqtD4z99ICZUVQ073zPj2XBr9bSmuwMTG8z/ce+vDDzeVxI91BqeO1toxw/E68IzG0PnEVHIIC1R3zxw==",
   "notes": [
-    "Một nút Thêm tài liệu cho mọi thứ: link YouTube, bài viết, Facebook, TikTok, chữ dán vào, video trong máy. Dán nhiều link một lượt cũng được.",
-    "App tự đọc các link đã gửi, từng cái một, không cần chờ.",
-    "Khám cây và hỏi AI: app tra cả tài liệu đã lưu lẫn bài trên mạng, ưu tiên trang khuyến nông, viện, trường, rồi ghi rõ dựa vào bài nào.",
-    "Khám cây xong có thêm mục Hướng xử lý. Mỗi giai đoạn cây có nút Hỏi AI.",
-    "Dán link vào ô tìm cũng đọc được."
+    "Trang chủ gọn lại: thời tiết trên cùng, rồi độ mặn, rồi triều cường.",
+    "Sắp mưa và giờ phun thuốc nằm ngay trong thẻ thời tiết.",
+    "Nút Nói lệnh vào hàng nút nhanh, không còn che nút khác.",
+    "Có bản mới thì thanh báo trên cùng tự hiện khi đang mở app, bấm vào là cập nhật."
   ]
 }
