@@ -1,11 +1,13 @@
 {
-  "code": 22,
-  "name": "3.1",
+  "code": 23,
+  "name": "3.2",
   "base": 21,
-  "file": "web-22.zip",
-  "sig": "Uw7A8j9aEaRe+ljVj1w0+5+Iky0TkHfE6HHTkm3JQMOd+8tKQ0ZJhgUs8hU/Wu+LHYwP23MFTU5QjEHKaD6PDqSD3jndFW4vqSDV80lk9WyFWcVBu6i4wpcZ/+h82fnhnyv/+lfHT1NsYTqRvwlQ90sH0EHSrqlkqzrrNC2/By/U2rEAC949+8FfEko/o8+K1Z/9O1uIHqwJrBxQVbHkL+Y9w69RpnzTd1ThBkjbmwfsSuuwXUBknEiTt8h1xdGDCZj+2W1pF0nIREFwW5aFsmLlNLSuqYKIDll6MzdRJ4I7XMmpLT5+MTXUUczUzC5C2PtBpByfxrjQrAQwoizzJQ==",
+  "file": "web-23.zip",
+  "sig": "CSIGNCNp2U9sEK3J3sBxxezH0mWtC4MD/dIxykT49xCZTerY7s2ur1o8V8FfY01kr2gl5wEddIIKduxoXGWe2XIosnyXsJ+cd/xWayjnG6DT5pbJcJrnntkzfqYfFH1RuEuVkSa30AVQdAdQbVeSfKjLdOOv6IkvZvNHbR9hJCRwrJe1GothaWixq6v79YGXLY+mmPjnX0jNylW9SsW7tkABZ36hV41e1pmA0dD6u7d0rI+i10rMrHyIX7dEl+CAYcmyJemilTxVSTyHwac0AK14zceskKISAdaYIXQhH3Ow9YcTUL4gM/Fd70BEa4T1tQjfxVdpfwvJwID0cEP1xw==",
   "notes": [
-    "Mỗi tài liệu ghi rõ AI đọc mất bao lâu.",
-    "Bản đầu tiên cập nhật ngay trong app, không phải cài lại."
+    "Chọn vị trí vườn: gõ tên xã, chạm trên bản đồ hoặc lấy chỗ đang đứng",
+    "Bản đồ 42 trạm đo mặn và các trạm gần vườn nhất",
+    "Bảng chất cấm: Việt Nam, VietGAP, Trung Quốc, có ô tìm hoạt chất",
+    "Đối chiếu nhãn thuốc theo bảng cấm mới, thêm cảnh báo chất Trung Quốc cấm"
   ]
 }
