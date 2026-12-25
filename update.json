@@ -1,9 +1,10 @@
 {
-  "code": 47,
-  "name": "7.0",
-  "apk": "VuonSauRieng-7.0.apk",
+  "code": 48,
+  "name": "7.1",
+  "apk": "VuonSauRieng-7.1.apk",
   "notes": [
-    "Trợ lý mới là cô gái nông dân đứng ngay trên trang chủ, bấm vào là nói chuyện liền",
+    "Trợ lý được dựng lại giống người thật: chớp mắt, mấp máy môi khi nói, nghiêng đầu nghe, vẫy tay",
+    "Khi nói chuyện, nền phía sau mờ và tối lại để nổi khung thoại",
     "Câu trả lời hiện trong khung thoại kiểu truyện tranh, ngay trên trang chủ",
     "Nghe thẳng trong app, chữ hiện ngay lúc đang nói. Trả lời trước, tra thêm tài liệu sau nên đỡ phải chờ",
     "Cài đặt có thêm mục xem và xóa lịch sử trò chuyện",
