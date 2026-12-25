@@ -1,13 +1,11 @@
 {
-  "code": 37,
-  "name": "4.6",
+  "code": 38,
+  "name": "4.7",
   "base": 28,
-  "file": "web-37.zip",
-  "sig": "S/kGm8OowC5UnToK5nK8IaDbiIE3iGaxXobtlM39b+Y3JN8DLC6nMfVkTnEZK5KvqwYjS8q7npZ3mbYfalKzgE3+ikSBDOirtmwW+VJbV5vcm78Kgf+epzZNDvb5pdPT1l1xfdih6SyXULU8ht04FdFUmW0hCLPr8SaH81ULS9qi79A616SIqUa1kDE/zpIJQKaBH/ZZsisA0rxgmYovhM6MTPXHYfEyW1gs6g74TEor5D6inaMUFZdujNTP0cQyz6pOXWvU3a7WEP/7svAqCkGpyI/MovLU6H1fHPRg1FfMg4+hjuBiuq/IoDK8SwoMzA7tShW1G19zgx+HgKTX7Q==",
+  "file": "web-38.zip",
+  "sig": "TXZr4qlCkaHn1/4D4CIu0M51GOK7WPY+Ewd4Or0PfzcZOa9cLak85EXOQz+WLySedVu4jVdmU75ByWFh1GzGjYWNLAyeL1cz50RJNfRzWNVXN51qF3n8yPFbfKaO549S8XvCG3HrsCWmZwukkuKslJ+0j8tKqTZbYoSkgB7hQ6zzQcBI9ZDAK/xPRQaTkz2blWIc5/iSlRMWnbeZxdNvcM8NIcZexOi2eTMfLrPAEdWOH5gsumGBlEUJLbp3R5Ir1N4wFBrVp2pNWWcH/v5m+in++dYwcp5F29MX/Clq1dHaBe6J9WP3QpPbr95oeLyRycuMl6779rK7eagYARtg8g==",
   "notes": [
-    "Tài liệu ghi đủ chi tiết như bài gốc: chia mục, giữ số liệu, liều, thời điểm; bài dán chữ còn xem lại được nguyên văn",
-    "Bài đọc nhanh hoặc lưu từ bản cũ được app tự đọc lại cho đủ ý, nếu còn link hoặc nguyên văn",
-    "Nhận ra các bài trùng hoặc nói cùng chuyện, bấm một nút để gộp thành một bài đủ ý, chỉ ra chỗ các bài khuyên khác nhau",
-    "Hỏi AI và khám cây đưa ra 2 đến 3 hướng để chọn, nói rõ được mất, nguồn và hướng nên chọn; chọn xong app ghi thành danh sách việc ở Trang chủ"
+    "Nhật ký theo giai đoạn nằm trên một đường ngang: thấy cả vụ, đã qua chỗ nào, đang ở đâu",
+    "Bấm một giai đoạn thì hiện đường ngày: từng lần xịt, bón, tỉa ghim đúng ngày, ghi cách nhau mấy ngày, có vạch Hôm nay"
   ]
 }
