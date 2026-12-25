@@ -1,12 +1,14 @@
 {
-  "code": 29,
-  "name": "3.8",
+  "code": 30,
+  "name": "3.9",
   "base": 28,
-  "file": "web-29.zip",
-  "sig": "c9ua3fyIIzIWNew8viBgtE8mPn+tkdTyfbOujoE0dy0DAwTj+bFbttk5WTnTYNINmsvyP6FfNRRYvOJm27WVxlZS4AW13IY/yQNhdSRLzMubQjC7u4a18CrZcHba+n5fHtaEDXl7gdTm65/xPxgIrr2wVJv+3i9qnRfWesULCa6+t1wVGk/raTSQf4pNuxcFzcxx6CXkXf5sSSZjZV6+miKiEu0wJlx7zECyslzUuS28Dxf2OyQDwabDFD48r8WY4Wtqly3qf26n7xJAscxw8GkQLNL5pdtEWtsO0gGUiQPN968sjaC5nd+EenwpmrGJd6BsoEWqkLR+UI/rbrS98A==",
+  "file": "web-30.zip",
+  "sig": "DOJwCyOe0yz9+ZCr5nP7OA20Wn5q3R/4Kur4rYBH76HVTTW+K6pV3oidImUxQnw2t5BWB9fa0UmvkrZDFsM29Kew6jVzXvxwyipKkNFrV5NeftPvh0Agk4FthaTl7kjaJtYHt++mIygBoVI66oL6TTOoFJwvfiyIC8YJa23vupzmFXDp3RvFpUV5YI5zvqkqbdkSNy2EOMgCofwDbglmZMB6J4ajTn3KWBgnjX5CypHGoWQ2zdHB4/ow9Yf45upkucG9Bm1G9n1nEQ4CiPAGDTxW9jiKq6yqvXLlz2K2OqZedLatILD74ZJx1nLKeJS3T5KvWjS789cZ0Gfr8gSpiw==",
   "notes": [
-    "Thêm lượng mưa (mm) cho từng giờ và cả ngày",
-    "Bấm vào một ngày trong dự báo để xem từng giờ: tỉ lệ mưa, mm, nhiệt độ",
-    "Hỏi giọng nói mấy giờ mưa, chừng nào tạnh: app trả lời ngay khoảng giờ dễ mưa nhất, không chờ AI"
+    "Một nút Thêm tài liệu cho mọi thứ: link YouTube, bài viết, Facebook, TikTok, chữ dán vào, video trong máy. Dán nhiều link một lượt cũng được.",
+    "App tự đọc các link đã gửi, từng cái một, không cần chờ.",
+    "Khám cây và hỏi AI: app tra cả tài liệu đã lưu lẫn bài trên mạng, ưu tiên trang khuyến nông, viện, trường, rồi ghi rõ dựa vào bài nào.",
+    "Khám cây xong có thêm mục Hướng xử lý. Mỗi giai đoạn cây có nút Hỏi AI.",
+    "Dán link vào ô tìm cũng đọc được."
   ]
 }
