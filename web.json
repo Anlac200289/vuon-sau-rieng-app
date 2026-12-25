@@ -1,13 +1,13 @@
 {
-  "code": 42,
-  "name": "5.1",
+  "code": 43,
+  "name": "5.2",
   "base": 41,
-  "file": "web-42.zip",
-  "sig": "AiJYWluy6XkcfNdas7/iiN2Ny9qEMu3bCVCrwMX3WDtWaX1IDq/tSK41d5FiC4yyLF2fNllYZHfZ34nL7lCCqPQV7N+H3JJG9EW2M7pGFD1Gg+n+FBdD6k27lI7XPFs+LEhbXF7Pzsx+7MrBoVf0PR50EVV2fFMcL9m7nFsdDAGuSwW8Z9+VEfGKOu3GkAkMeDZeu6/j8W6P/LO8DZrLOeLUdqVeREooZeFwZzAedxhHgZfztUx5Cf+yNsa/x8Ar/4fGwZqICRmmhZDbca+QNwHQqshhXi33WjNaCw19vDgyQIKCCGdhGKAyDWZA3Og91hPBefJvHkEcLtXw9fYP9A==",
+  "file": "web-43.zip",
+  "sig": "G3i1EMRlLlsaCKWLJx2vESzPzQpYOv6y6hWF802UNn3oKitvVuyhvGEl0AyLAQTLijXBWQEZr8Sjozndmph9PRG+7fpWzjlipVf+1IsZpW+IFlJGIDNxtccYITy8WdCDyp0VjeOYXbgNjBl3GE3xudn0hrqnWA9vXRxIoAPYbFS3V5y4QKs73uovDNl0o5uIjNSfCdF/m7daJ+Hbbhg515LC2OG32S0PK3A1vrYdvITqQk9Kjtk0iscfT7mkxQ/g/IheMAA1fh1Ls2RVX7+XQ1G2KBkTsyz2Uue/6XY+uxu5JGMm6jiK7kcjaKLFeP5I2GPB66TOF0OgnIkbEn7lMw==",
   "notes": [
-    "Bản đồ vườn trên ảnh vệ tinh: vẽ ranh thửa đất, ranh từng lô, tự tính diện tích",
-    "Đặt từng cây hoặc cả hàng, tên theo lô như A12, kèm tuổi, tình trạng, ảnh, số trái",
-    "Ghi việc biết cây nào còn sót, nhắc làm bù; nói được: còn sót a12, a13",
-    "Phun cả vườn giờ cũng tính vào ngày cách ly của từng lô"
+    "Bản đồ vườn mở lên có ảnh vệ tinh ngay, không cần lấy mã",
+    "Cầm điện thoại đi một vòng quanh vườn là ra ranh và diện tích",
+    "Đứng ở cây đầu hàng, cây cuối hàng là đặt được cả hàng",
+    "Vẽ ranh xong app tự biết vị trí vườn để lấy dự báo mưa và trạm mặn"
   ]
 }
