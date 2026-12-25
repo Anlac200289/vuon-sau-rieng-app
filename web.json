@@ -1,12 +1,13 @@
 {
-  "code": 26,
-  "name": "3.5",
+  "code": 27,
+  "name": "3.6",
   "base": 24,
-  "file": "web-26.zip",
-  "sig": "CUX1Fz81Spoj9kR4ScZMrHSRRCv1C5ywDz72V8BhJhTFTzm6hEUMvGPFJk+JQOs36wzHZAsi0g5gQeb6v4CCIoMXc9ffJxIZjMLVUL+X5BU1X1JongnYOBfjmnJulnUxgf90RhlbkrtWnN1vy4ScWzBiShl+8PWLXvThMDKIuU6QTaBXwgHlrbv9v1zsWrxGv5SmM1r4coTtbXe/uSO5N/bIp4AuZ1vElfP6PQ7pDnmxvBylI2M96DPsrMMCSf+SQ73BZjHXgfQgREKRyZu3wAPw8G81ICNtcz/8E2EJq8FSQWDeDhhI6b7w+Ivqfrs9ZWxAy3shlLXvCkQbtCfQtg==",
+  "file": "web-27.zip",
+  "sig": "dsSd6jzYHVu+mb3Sxxge3+WFnVb2Dutc1WASP0Nf4/TSpccsbID/Y/fz34ddgONW4jnfT9c4X04UiuNPG6wc5BIOdR1gH9wSkKW41hjbDCoX8RMu8Ux+Y6NW0bEErVSJcyewXcWBy4lh/VjvjmnPHJ2WccdauOuXmasALhiznvrHiKzcxVq98LZdCCWJ6o+Zn1k/+lqB9UkIB7VzaGZfhzat1VVFShU8NZ10d9c+rqe3SJV7FLG9jSw9ZvyXDLtoGrN4Umf7+aZznWf59P/H2F7ogeA43aAQn0mzVmiklcCYnjWF3h5kstnDS9NTVIAcrGwb0dzsD8IulmhsXomdVQ==",
   "notes": [
-    "Có bản mới thì hiện thanh vàng trên cùng ở mọi mục, bấm một lần là tự tải",
-    "Mở lại app sau khi để lâu cũng tự xem có bản mới không",
-    "Bảng triều cường ghi rõ giờ nước cao áp dụng cho ngày nào"
+    "Giao diện sáng hơn, biểu tượng có màu theo từng loại việc",
+    "Triều cường gom thành một thẻ gọn của trạm gần vườn, bấm vào mới có biểu đồ",
+    "Cập nhật có hình trái sầu riêng đầy dần theo %, việc AI cũng có thanh chạy",
+    "Mục Cần chú ý gom thành một bảng gọn"
   ]
 }
