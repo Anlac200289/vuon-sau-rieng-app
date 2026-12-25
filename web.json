@@ -1,12 +1,11 @@
 {
-  "code": 53,
-  "name": "7.6",
+  "code": 54,
+  "name": "7.7",
   "base": 47,
-  "file": "web-53.zip",
-  "sig": "W5Hm1lgAK4ML8saJ0fSqd8uaaPkw6/o0XiQ84ElBYgtEfjtAT81yY1DXBLmHDSwccVpdaCItvdpt+0G7uFeNSEVVxka4DuuxfSivTTspe1f2U0Q5LkRpY5pSi+/kcN2M98S9OCseJD1kkxmLvBcy7XdFCBrOkoO1QVyYhltBK/vXO91q5PQ55as/blDgU9v5OnPywOcX6sdoc0p0VTYwl10mtG6sFWIcyW8yTefqs8nmDXGPE3ouGg0qXL/mRAmSsf+qyVGClha/yHLGxlVcmkPF44b6v5Nks438dy+jWQbPSXLagdn7pPfk9PJ/nF5ciZdbnWt0OctRmiHOJLh/Tw==",
+  "file": "web-54.zip",
+  "sig": "WemgDQjngvZu/we+geLQ7y4HxYQnEuon0B1NH0tcYAVuf5CL7lqjnFMtQ5v47LqHsd5vQiFSCiwoS7Mn1na9FizIotiCS8tiNuVTBSvtGRkDMi6dXY8pE/UgryyMZgNbJEo5B294xRjrjjqHPAXINp2ZgB9uUWe+Rdu+ZhnSfYw2QfH3cYH6j44wsOyOgpIB7wUnrSX+nGguTGYjqxOgqwIUDmt+gbuSi6sWGb1F8dVknrsVNe6IjQUegjuCq/YI1vAFSI3M+hQkxUYM8oUtnjFLBJMuwhu4mKhq4MK2fpYn7uqmLzDh5KTs2hk94lmeYo072nfvNVmKjJEWW/lzug==",
   "notes": [
-    "Cô trợ lý nhỏ gọn hơn ở trang chủ, đỡ che chữ. Bấm giữ vẫn dời đi được.",
-    "Hình mới dựng khối 3D: nón tai bèo cài hoa, khăn rằn dài, xoay đầu, chớp mắt, liếc theo ngón tay, đưa tay theo câu nói.",
-    "Môi cử động theo tiếng nói."
+    "Cô trợ lý đội lại nón lá, mặc áo tím chàm, khăn rằn dài.",
+    "Nhìn như ảnh chụp hơn: da, mắt, môi và ánh sáng tự nhiên."
   ]
 }
