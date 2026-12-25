@@ -1,12 +1,13 @@
 {
-  "code": 36,
-  "name": "4.5",
+  "code": 37,
+  "name": "4.6",
   "base": 28,
-  "file": "web-36.zip",
-  "sig": "thiL/tP27T82GhC5AGfgvx0HclWH6LAwQbrM3eZB/p2HF7Iva2a8FRRTIC2ShLAKDIGksA0zBbd3LoVdwMq0UYQFEiZLJYOh9blrHf9o7SjBUiC2jp37g84jmPkd16CgWy6FFKU1zW1yMJK2ob6G48fyAY+0FTWhL54EqtHX0Jv00UP7u5JJg01S1keqQlvDxYQI6csCcyilW8XKpgaYCDynnjzoI51fneXxIA3fRePaDxpsJqG+qvq1ZN9QX0aj/uf7Ga4QQOhkyhaj/WyfA1vHIGYAc5vMnYcouOdlBU16/axqs2RH88KM5Z+EA3pmq4n3YjJK4hFMOs93EzbfRg==",
+  "file": "web-37.zip",
+  "sig": "S/kGm8OowC5UnToK5nK8IaDbiIE3iGaxXobtlM39b+Y3JN8DLC6nMfVkTnEZK5KvqwYjS8q7npZ3mbYfalKzgE3+ikSBDOirtmwW+VJbV5vcm78Kgf+epzZNDvb5pdPT1l1xfdih6SyXULU8ht04FdFUmW0hCLPr8SaH81ULS9qi79A616SIqUa1kDE/zpIJQKaBH/ZZsisA0rxgmYovhM6MTPXHYfEyW1gs6g74TEor5D6inaMUFZdujNTP0cQyz6pOXWvU3a7WEP/7svAqCkGpyI/MovLU6H1fHPRg1FfMg4+hjuBiuq/IoDK8SwoMzA7tShW1G19zgx+HgKTX7Q==",
   "notes": [
-    "Nút máy ảnh nổi ngay trên nút micro, có ở mọi trang",
-    "Chụp chai thuốc: app cất vào kho thuốc, rồi hỏi hôm nay có dùng không, giá mua, xịt trị gì, xịt phần nào, pha bao nhiêu và ghi nhật ký",
-    "Chụp cây có dấu hiệu lạ: app tự chuyển sang phân tích, gồm cả bệnh, sâu rầy và đi đọt lúc ra bông"
+    "Tài liệu ghi đủ chi tiết như bài gốc: chia mục, giữ số liệu, liều, thời điểm; bài dán chữ còn xem lại được nguyên văn",
+    "Bài đọc nhanh hoặc lưu từ bản cũ được app tự đọc lại cho đủ ý, nếu còn link hoặc nguyên văn",
+    "Nhận ra các bài trùng hoặc nói cùng chuyện, bấm một nút để gộp thành một bài đủ ý, chỉ ra chỗ các bài khuyên khác nhau",
+    "Hỏi AI và khám cây đưa ra 2 đến 3 hướng để chọn, nói rõ được mất, nguồn và hướng nên chọn; chọn xong app ghi thành danh sách việc ở Trang chủ"
   ]
 }
