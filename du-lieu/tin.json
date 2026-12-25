@@ -1,7 +1,14 @@
 {
- "capNhat": "2026-12-25T05:46:00+07:00",
+ "capNhat": "2026-12-25T12:14:16+07:00",
  "so": null,
  "tin": [
+  {
+   "ngay": "2026-12-25",
+   "tieuDe": "Triều cường vượt báo động 3, dễ ngập đến 28/12",
+   "tomTat": "Đỉnh triều cao nhất dự báo ngày 26/12, ở mức xấp xỉ đến cao hơn báo động 3 khoảng 12 cm. Vùng trũng, ven sông, cồn và cù lao có thể ngập 15–50 cm, sâu nhất từ 25 đến 27/12. Giờ nước lên cao ở Chợ Lách, Mỹ Thuận: 2:30–6:00 và 18:00–21:00, các ngày 25 đến 27/12. Kiểm tra đê bao, cống và đo mặn trước khi lấy nước.",
+   "nguon": "Đài Khí tượng Thủy văn tỉnh Vĩnh Long, tin số 66-2026/TTC",
+   "url": "https://github.com/Anlac200289/vuon-sau-rieng-app/blob/main/du-lieu/man.json"
+  },
   {
    "ngay": "2026-12-23",
    "tieuDe": "Nước Mekong về miền Tây thấp hơn trung bình 30–35%",
@@ -29,13 +36,6 @@
    "tomTat": "Viện Khoa học Thủy lợi miền Nam dự báo cao điểm rơi vào tháng 3–4/2027, ranh 4‰ có thể vào các nhánh sông 55–75 km.",
    "nguon": "Thanh Niên",
    "url": "https://thanhnien.vn/dbscl-doi-dien-mua-han-man-lich-su-185261220184746003.htm"
-  },
-  {
-   "ngay": "2026-12-21",
-   "tieuDe": "Cảnh báo mặn ở Vĩnh Long lên cấp 2",
-   "tomTat": "Số theo bản tin 17/12, trước bản tin đang dùng trong app: ranh 4‰ sâu nhất 52,5 km trên sông Hậu, 41 km trên sông Cửa Đại.",
-   "nguon": "Nông nghiệp và Môi trường",
-   "url": "https://nongnghiepmoitruong.vn/vinh-long-canh-bao-xam-nhap-man-rui-ro-thien-tai-cap-2-d846437.html"
   },
   {
    "ngay": "2026-12-04",
