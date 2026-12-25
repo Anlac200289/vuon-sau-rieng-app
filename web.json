@@ -1,13 +1,12 @@
 {
-  "code": 27,
-  "name": "3.6",
-  "base": 24,
-  "file": "web-27.zip",
-  "sig": "dsSd6jzYHVu+mb3Sxxge3+WFnVb2Dutc1WASP0Nf4/TSpccsbID/Y/fz34ddgONW4jnfT9c4X04UiuNPG6wc5BIOdR1gH9wSkKW41hjbDCoX8RMu8Ux+Y6NW0bEErVSJcyewXcWBy4lh/VjvjmnPHJ2WccdauOuXmasALhiznvrHiKzcxVq98LZdCCWJ6o+Zn1k/+lqB9UkIB7VzaGZfhzat1VVFShU8NZ10d9c+rqe3SJV7FLG9jSw9ZvyXDLtoGrN4Umf7+aZznWf59P/H2F7ogeA43aAQn0mzVmiklcCYnjWF3h5kstnDS9NTVIAcrGwb0dzsD8IulmhsXomdVQ==",
+  "code": 29,
+  "name": "3.8",
+  "base": 28,
+  "file": "web-29.zip",
+  "sig": "c9ua3fyIIzIWNew8viBgtE8mPn+tkdTyfbOujoE0dy0DAwTj+bFbttk5WTnTYNINmsvyP6FfNRRYvOJm27WVxlZS4AW13IY/yQNhdSRLzMubQjC7u4a18CrZcHba+n5fHtaEDXl7gdTm65/xPxgIrr2wVJv+3i9qnRfWesULCa6+t1wVGk/raTSQf4pNuxcFzcxx6CXkXf5sSSZjZV6+miKiEu0wJlx7zECyslzUuS28Dxf2OyQDwabDFD48r8WY4Wtqly3qf26n7xJAscxw8GkQLNL5pdtEWtsO0gGUiQPN968sjaC5nd+EenwpmrGJd6BsoEWqkLR+UI/rbrS98A==",
   "notes": [
-    "Giao diện sáng hơn, biểu tượng có màu theo từng loại việc",
-    "Triều cường gom thành một thẻ gọn của trạm gần vườn, bấm vào mới có biểu đồ",
-    "Cập nhật có hình trái sầu riêng đầy dần theo %, việc AI cũng có thanh chạy",
-    "Mục Cần chú ý gom thành một bảng gọn"
+    "Thêm lượng mưa (mm) cho từng giờ và cả ngày",
+    "Bấm vào một ngày trong dự báo để xem từng giờ: tỉ lệ mưa, mm, nhiệt độ",
+    "Hỏi giọng nói mấy giờ mưa, chừng nào tạnh: app trả lời ngay khoảng giờ dễ mưa nhất, không chờ AI"
   ]
 }
