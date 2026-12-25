@@ -1,12 +1,12 @@
 {
-  "code": 35,
-  "name": "4.4",
+  "code": 36,
+  "name": "4.5",
   "base": 28,
-  "file": "web-35.zip",
-  "sig": "mO96DuXojwr5e3ADE3k/UUmSc387vVjz2M+tDp3XyilAIp5rIq9hYmpdT9Q4GUDflxfflCDjNxSzBihTBGHn3xfgZdW4BAILU36YYiYJQNUoYylByRKTtZi1AKN+utlmvMF6zl7lFOxQqZLuT681SepYXLHizTg7YHYV92QpyhUijHv5dsCEXBwUk4fOB+x6FWF6qkHceBBJiWAp9JbCCgUSdSMZWV7dLq3xiDQnQ+DVJRQHGz6Sudj+dRfIE2Fkmq/SQm3MF8/u/YMEbC5DeCHvOKIvSwxK64Qt9G6/kYWfQQx+KT7hPpu7f1KL8yaQn9ySq01gdMqmghsVo8wvrg==",
+  "file": "web-36.zip",
+  "sig": "thiL/tP27T82GhC5AGfgvx0HclWH6LAwQbrM3eZB/p2HF7Iva2a8FRRTIC2ShLAKDIGksA0zBbd3LoVdwMq0UYQFEiZLJYOh9blrHf9o7SjBUiC2jp37g84jmPkd16CgWy6FFKU1zW1yMJK2ob6G48fyAY+0FTWhL54EqtHX0Jv00UP7u5JJg01S1keqQlvDxYQI6csCcyilW8XKpgaYCDynnjzoI51fneXxIA3fRePaDxpsJqG+qvq1ZN9QX0aj/uf7Ga4QQOhkyhaj/WyfA1vHIGYAc5vMnYcouOdlBU16/axqs2RH88KM5Z+EA3pmq4n3YjJK4hFMOs93EzbfRg==",
   "notes": [
-    "Chụp chai thuốc ở Nhật ký: app đọc nhãn, tự lưu thuốc và thành phần, rồi hỏi tiếp cho đủ để ghi nhật ký",
-    "Nhãn không thấy thành phần thì app tra danh mục thuốc của nhà nước (hơn 5.800 tên có sẵn trong máy), tài liệu đã lưu, rồi mới tìm trên mạng và ghi rõ lấy từ đâu",
-    "Nói để ghi: nói một câu, thiếu gì app hỏi lại từng câu, trả lời bằng miệng hoặc bấm chọn"
+    "Nút máy ảnh nổi ngay trên nút micro, có ở mọi trang",
+    "Chụp chai thuốc: app cất vào kho thuốc, rồi hỏi hôm nay có dùng không, giá mua, xịt trị gì, xịt phần nào, pha bao nhiêu và ghi nhật ký",
+    "Chụp cây có dấu hiệu lạ: app tự chuyển sang phân tích, gồm cả bệnh, sâu rầy và đi đọt lúc ra bông"
   ]
 }
