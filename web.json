@@ -1,14 +1,13 @@
 {
-  "code": 51,
-  "name": "7.4",
+  "code": 52,
+  "name": "7.5",
   "base": 47,
-  "file": "web-51.zip",
-  "sig": "PGaO5GaAfkBIMkdVuxmTMhYkhAhQpd0bAicvQ+ew45GNn9K1Wk9SJUalzOjpe89gg7ks4e8rRUgZKFLx6411+BwW0PLuL0WWbtCOLyZgFTHoDjw9q7G1+uYXSvdJqVOk0b+1YNnQ4NRqNgel5uyVdK0BSgGlwwM2oRYhI6C60TajSTZugujzW7b76rQLNQrfJjsXRAa8hRf/+8laBDGbOkcV8PETJz4M/TKyEfyd738cvzeoqCPtjJiHyn24XAbXqwg+3rlDOTawR3JdSeMBdoyNILPjAPX7WilXVUcWyHAukeFDf7XqOgRYatOfRzXISyL+Y29Hi3V6COnUxzPv+w==",
+  "file": "web-52.zip",
+  "sig": "iv6VkpjWypWbKN+zRhidEUxp1DLZT4ynn9NTmfzQtpjsGvo2f/2V4QsW64ekhZzRH+WU918qwZgzAwlYXtr6q4gzB3PT0SeRoBBC1xMKswXNOv6kc/6pmsSurHa55jh+XOi6EZH+2jjY3/ltCPOaaCCAtobCfjBZkPQGERDmnQQVCvymkd7B+WjnPigzMxsz4jx5r1l8jotZxli8Vl+wDg9RZlja96xxfcKb7sH3Dd9fisGO7ncs60UblUJXrdSvPPt5iypOLgk5xdDjokLOR3koOpzjEP2yUY8Z5LvF8xdnIIEIZWPY31HjamTphixiaQ4qTP2ov4iyvTWKyCsOSg==",
   "notes": [
-    "Nhờ trợ lý tìm hình, bài, video: kết quả hiện ngay trong khung chat",
-    "Hình được AI coi lại, hình lạc đề bị bỏ",
-    "Hết lượt giọng miền Tây thì có giọng dự phòng, app báo rõ khi phải dùng giọng máy",
-    "Trợ lý không còn nói nhầm là máy chưa có mạng",
-    "Mặt trợ lý nằm giữa, to và rõ hơn; nút máy ảnh to hơn"
+    "Giữ vào trợ lý trên trang chủ rồi kéo đi chỗ khác",
+    "Khung trò chuyện có nút quay về. Bấm X rồi mở lại thì khung trống, chuyện cũ nằm trong Chuyện đã nói",
+    "Thêm kho hình sâu bệnh có sẵn trong app, và lấy hình từ tài liệu, clip đã lưu",
+    "Giọng đọc nhanh hơn một chút, chữ không còn lọt dưới nút"
   ]
 }
