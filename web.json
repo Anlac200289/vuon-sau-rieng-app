@@ -1,12 +1,12 @@
 {
-  "code": 39,
-  "name": "4.8",
+  "code": 40,
+  "name": "4.9",
   "base": 28,
-  "file": "web-39.zip",
-  "sig": "TlTTkcRepzDX1gqh5qzQnGCk7SxPLhgh3KcowJclSD2T/blzzLN3g87C63yhw3oeDymCpZxfV5PpSHCjJTsA7ZWNmPZmmU4N2K/TU/7h+z98J4kwU2DZ0BDv4aCyTVho22UlHQ5GZ4x6VJ25iq6/cHvpjAX/cJ26YFhnIQCxBKao5bSCJR0YdlnQ//R97caYBzPmxcVVHETwNH0ooeUnbk5iqDtY1G1hklNl0vqEsSBSqvb5qpeFCLvvlV3bZRfiMyFC7MBd/8X5rnnQIrZOUCzkmmM3tNBbbLKMtUP/yXHJkn5k2YbeRjjF9Tl0GodluNvGTRRS8mEE8XEBudNeww==",
+  "file": "web-40.zip",
+  "sig": "G0b1vPKn58JrjyuEG6Rsrzu+kvVBgqOa3+7fO2I7loX4a8TmwqZUvaPsMyVN9Bj5iKLqT4HAumsrvP0oz4G3NVyJMrDHmTBo/XTtD8KmfBLKMW4mpo0g1hs6rpEHAGTac30Yhs0feIozWIXAEZk5XQPWoseKr4/yFmNPJzeFfEA3+bpUG64eOyeUrcPt7zjGEih+0wHmQKFvMejusRt9SGqR0Hl+2hkXQ1nCkOzOLeGQ2jtOWdQE2axvlHVgbw5zUdAWrB32UiGWedfUMy+/r8MbZ5ad4Ve3oB9Q0dcha8ssb5o4qA5eN230bH2ep4P24AM8HE0EcFpLn/Kq2hfxhg==",
   "notes": [
-    "Ghi nhật ký bằng lời: AI nghe hiểu cả câu, nói lệch câu đang hỏi vẫn ghi đúng chỗ, đổi ý hay sửa chỗ đã ghi đều được",
-    "Không nhớ tên thuốc vẫn đi tiếp, không câu nào hỏi quá hai lần; nói “khỏi hỏi nữa” là qua bước duyệt",
-    "Kể hai việc trong một câu thì ghi xong việc đầu, app mở tiếp việc sau"
+    "Trang chủ có giá sầu riêng miền Tây mỗi sáng: Ri6, Thái loại A, tăng hay giảm so với hôm trước",
+    "Bấm vào thẻ giá để xem đủ loại A, B, C, hàng dạt, giá vùng khác và đường giá 30 ngày",
+    "Hỏi được bằng giọng nói: giá sầu riêng hôm nay bao nhiêu"
   ]
 }
