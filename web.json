@@ -1,11 +1,11 @@
 {
-  "code": 33,
-  "name": "4.2",
+  "code": 34,
+  "name": "4.3",
   "base": 28,
-  "file": "web-33.zip",
-  "sig": "pQcWVzVHmA6kgk7zEikQW49iaSDSrP2o8gNPGm/dcRKDy41vR7mBEioHZbc7pZDZr1zrADXmMMe7Wm0sQfJ07q0Cdjpyf022IgtV4a9qS8a8YkTGy1EwdO5P8FmR1rK6mZ7SV3sp+OLBz4bEGsc/WPxh2MFPQPxjY5OCk1cVVy5fRIgsQBliYH8XDz4RW8wBs/GuFQCh1INcyD6ZcFq3B40n9TgzqNzovbIVDqvAjwFifjUinAZoPwhr6LSTA3cFO7SMvqgSLL/vX84+PvAZsQLYwGKlO2+Ez7QLj5mMztUWQrdbG6c/7oTD3yKtttwendXPmsGQ5UpxjU8wGZDDtw==",
+  "file": "web-34.zip",
+  "sig": "rxnuh69UoP/3JUFP6wJi+04zHSU7ixd6Q5NjQubEfINV6Cgyh81pV9DU4hDs/11rCszWkJ8QaTFWNQxJj6N4Anael1U9H379/O6VvZqXvIYzgleysychFMwqi63XP6YwAIlkpAV6oHG+HWDPdt7xqNUpw/m7ZCkRuUVlQg2TKEKju+GcjiYGmM+kB6eoVXU3Ca16pPmEyP7G3H01DoJdDOESQtRnRYfaHx4pXuVdOhIgTdzHCpTIaZgo2smyqaORzQl08Csg+TBauBgicn/w65eP/bfG6GP29hyTwWkcis58zTXuZkmg0Z60OYfspZp59F32LA8bmBbSzehmXPWBVQ==",
   "notes": [
-    "Nút micro vàng Nói lệnh ở trang chủ đứng riêng ngoài khung, to hơn.",
+    "Nút micro ở trang chủ nổi ở góc phải và đi theo màn hình, giống các mục khác.",
     "Có từ bản 4.1: nhật ký theo 6 giai đoạn của cây."
   ]
 }
