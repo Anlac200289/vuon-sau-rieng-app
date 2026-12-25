@@ -1,13 +1,12 @@
 {
-  "code": 52,
-  "name": "7.5",
+  "code": 53,
+  "name": "7.6",
   "base": 47,
-  "file": "web-52.zip",
-  "sig": "iv6VkpjWypWbKN+zRhidEUxp1DLZT4ynn9NTmfzQtpjsGvo2f/2V4QsW64ekhZzRH+WU918qwZgzAwlYXtr6q4gzB3PT0SeRoBBC1xMKswXNOv6kc/6pmsSurHa55jh+XOi6EZH+2jjY3/ltCPOaaCCAtobCfjBZkPQGERDmnQQVCvymkd7B+WjnPigzMxsz4jx5r1l8jotZxli8Vl+wDg9RZlja96xxfcKb7sH3Dd9fisGO7ncs60UblUJXrdSvPPt5iypOLgk5xdDjokLOR3koOpzjEP2yUY8Z5LvF8xdnIIEIZWPY31HjamTphixiaQ4qTP2ov4iyvTWKyCsOSg==",
+  "file": "web-53.zip",
+  "sig": "W5Hm1lgAK4ML8saJ0fSqd8uaaPkw6/o0XiQ84ElBYgtEfjtAT81yY1DXBLmHDSwccVpdaCItvdpt+0G7uFeNSEVVxka4DuuxfSivTTspe1f2U0Q5LkRpY5pSi+/kcN2M98S9OCseJD1kkxmLvBcy7XdFCBrOkoO1QVyYhltBK/vXO91q5PQ55as/blDgU9v5OnPywOcX6sdoc0p0VTYwl10mtG6sFWIcyW8yTefqs8nmDXGPE3ouGg0qXL/mRAmSsf+qyVGClha/yHLGxlVcmkPF44b6v5Nks438dy+jWQbPSXLagdn7pPfk9PJ/nF5ciZdbnWt0OctRmiHOJLh/Tw==",
   "notes": [
-    "Giữ vào trợ lý trên trang chủ rồi kéo đi chỗ khác",
-    "Khung trò chuyện có nút quay về. Bấm X rồi mở lại thì khung trống, chuyện cũ nằm trong Chuyện đã nói",
-    "Thêm kho hình sâu bệnh có sẵn trong app, và lấy hình từ tài liệu, clip đã lưu",
-    "Giọng đọc nhanh hơn một chút, chữ không còn lọt dưới nút"
+    "Cô trợ lý nhỏ gọn hơn ở trang chủ, đỡ che chữ. Bấm giữ vẫn dời đi được.",
+    "Hình mới dựng khối 3D: nón tai bèo cài hoa, khăn rằn dài, xoay đầu, chớp mắt, liếc theo ngón tay, đưa tay theo câu nói.",
+    "Môi cử động theo tiếng nói."
   ]
 }
