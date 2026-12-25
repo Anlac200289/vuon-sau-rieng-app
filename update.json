@@ -1,11 +1,12 @@
 {
-  "code": 28,
-  "name": "3.7",
-  "apk": "VuonSauRieng-3.7.apk",
+  "code": 41,
+  "name": "5.0",
+  "apk": "VuonSauRieng-5.0.apk",
   "notes": [
-    "Tự sao lưu lên Google Drive: chọn chỗ lưu một lần, có ghi chép mới là app tự lưu",
-    "Trang chủ nhắc khi chưa sao lưu hoặc hơn 7 ngày chưa lưu được",
-    "Dữ liệu trong máy mất bất thường thì app giữ nguyên bản sao lưu cũ",
+    "Mỗi sáng điện thoại báo giá Ri6, Thái loại A miền Tây, kể cả khi app đang đóng",
+    "Kho chuyên gia: 35 bài tóm từ tài liệu của Viện Cây ăn quả miền Nam, Đại học Cần Thơ, Cục Trồng trọt, Viện Bảo vệ thực vật, có tên người và bản gốc",
+    "AI tra kho này khi khám cây, trả lời câu hỏi và nói rõ ai khuyên",
+    "Có bản mới thì thanh vàng hiện nhanh hơn",
     "Bản này phải cài lại APK một lần, dữ liệu trong máy giữ nguyên"
   ]
 }
