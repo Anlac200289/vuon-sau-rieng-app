@@ -1,13 +1,13 @@
 {
-  "code": 31,
-  "name": "4.0",
+  "code": 32,
+  "name": "4.1",
   "base": 28,
-  "file": "web-31.zip",
-  "sig": "edYjSJ7Nd+/RbYzufyrjiZZjOpTxXCV56QnguN8PyUgKmRb3dy8k1RoVSnwGuWPMsh0xLmuO/gFY13hmBFPbWCaee9/uEAGSOZp9WguZ8/0vCK3xTE+TMFPnzs2x27Sv+69aMXEswED/WPRijzCbyHoqbvjyIPQ/2N3YPEvxGouLk1kTgjAYey3nujBi7rWAJiY/TIP4ftAJX/IbXM2jGwEcIylf8Se9MnMCKm+5VgBA/Is57iouyZFJIVTotoMMyhtNK1wqtD4z99ICZUVQ073zPj2XBr9bSmuwMTG8z/ce+vDDzeVxI91BqeO1toxw/E68IzG0PnEVHIIC1R3zxw==",
+  "file": "web-32.zip",
+  "sig": "Xb385UksGQI0xAZyvIlnErSljRMCoIqCXYCAmWM8FvKUh2zxQ3rxgIKWdF9yh+53WHWso9VvfeK3KChmo6cRg6Gir0J1FfZzMZeROx9VKGPYYJtOf3XTpawVi6E7JQphMBj9wq5OPoh6WJrwRVbrXCQiqV+F/5744UvcHzbqHmr3sw8IvOaA6l8O65oU8HTHIqzLqa5ATjdSF4cXhUlfw9XXg7QeWBoqymwKA35CiUZCBgpHEdnjRZKY70Pi6k0C0Xn4Dlm/87ePkn4X76MV1Z+BGD7mZQEe6+Nn5TKm+daHWANDj2y4rpeO27ylhOPJoOZtjEKibqz3RWKwoyn2bQ==",
   "notes": [
-    "Trang chủ gọn lại: thời tiết trên cùng, rồi độ mặn, rồi triều cường.",
-    "Sắp mưa và giờ phun thuốc nằm ngay trong thẻ thời tiết.",
-    "Nút Nói lệnh vào hàng nút nhanh, không còn che nút khác.",
-    "Có bản mới thì thanh báo trên cùng tự hiện khi đang mở app, bấm vào là cập nhật."
+    "Nhật ký có sơ đồ 6 giai đoạn của cây, bấm giai đoạn nào thì hiện dòng thời gian các việc đã làm.",
+    "Ghi việc: app tự hiểu giai đoạn và phần cây được chăm, chọn lại được.",
+    "Xem theo phần cây: lá và đọt, bông, trái, rễ; thấy cách nhau bao nhiêu ngày.",
+    "Sửa ngày giai đoạn thì việc đã ghi tự xếp lại."
   ]
 }
