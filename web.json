@@ -1,13 +1,11 @@
 {
-  "code": 32,
-  "name": "4.1",
+  "code": 33,
+  "name": "4.2",
   "base": 28,
-  "file": "web-32.zip",
-  "sig": "Xb385UksGQI0xAZyvIlnErSljRMCoIqCXYCAmWM8FvKUh2zxQ3rxgIKWdF9yh+53WHWso9VvfeK3KChmo6cRg6Gir0J1FfZzMZeROx9VKGPYYJtOf3XTpawVi6E7JQphMBj9wq5OPoh6WJrwRVbrXCQiqV+F/5744UvcHzbqHmr3sw8IvOaA6l8O65oU8HTHIqzLqa5ATjdSF4cXhUlfw9XXg7QeWBoqymwKA35CiUZCBgpHEdnjRZKY70Pi6k0C0Xn4Dlm/87ePkn4X76MV1Z+BGD7mZQEe6+Nn5TKm+daHWANDj2y4rpeO27ylhOPJoOZtjEKibqz3RWKwoyn2bQ==",
+  "file": "web-33.zip",
+  "sig": "pQcWVzVHmA6kgk7zEikQW49iaSDSrP2o8gNPGm/dcRKDy41vR7mBEioHZbc7pZDZr1zrADXmMMe7Wm0sQfJ07q0Cdjpyf022IgtV4a9qS8a8YkTGy1EwdO5P8FmR1rK6mZ7SV3sp+OLBz4bEGsc/WPxh2MFPQPxjY5OCk1cVVy5fRIgsQBliYH8XDz4RW8wBs/GuFQCh1INcyD6ZcFq3B40n9TgzqNzovbIVDqvAjwFifjUinAZoPwhr6LSTA3cFO7SMvqgSLL/vX84+PvAZsQLYwGKlO2+Ez7QLj5mMztUWQrdbG6c/7oTD3yKtttwendXPmsGQ5UpxjU8wGZDDtw==",
   "notes": [
-    "Nhật ký có sơ đồ 6 giai đoạn của cây, bấm giai đoạn nào thì hiện dòng thời gian các việc đã làm.",
-    "Ghi việc: app tự hiểu giai đoạn và phần cây được chăm, chọn lại được.",
-    "Xem theo phần cây: lá và đọt, bông, trái, rễ; thấy cách nhau bao nhiêu ngày.",
-    "Sửa ngày giai đoạn thì việc đã ghi tự xếp lại."
+    "Nút micro vàng Nói lệnh ở trang chủ đứng riêng ngoài khung, to hơn.",
+    "Có từ bản 4.1: nhật ký theo 6 giai đoạn của cây."
   ]
 }
