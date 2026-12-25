@@ -1,11 +1,12 @@
 {
-  "code": 34,
-  "name": "4.3",
+  "code": 35,
+  "name": "4.4",
   "base": 28,
-  "file": "web-34.zip",
-  "sig": "rxnuh69UoP/3JUFP6wJi+04zHSU7ixd6Q5NjQubEfINV6Cgyh81pV9DU4hDs/11rCszWkJ8QaTFWNQxJj6N4Anael1U9H379/O6VvZqXvIYzgleysychFMwqi63XP6YwAIlkpAV6oHG+HWDPdt7xqNUpw/m7ZCkRuUVlQg2TKEKju+GcjiYGmM+kB6eoVXU3Ca16pPmEyP7G3H01DoJdDOESQtRnRYfaHx4pXuVdOhIgTdzHCpTIaZgo2smyqaORzQl08Csg+TBauBgicn/w65eP/bfG6GP29hyTwWkcis58zTXuZkmg0Z60OYfspZp59F32LA8bmBbSzehmXPWBVQ==",
+  "file": "web-35.zip",
+  "sig": "mO96DuXojwr5e3ADE3k/UUmSc387vVjz2M+tDp3XyilAIp5rIq9hYmpdT9Q4GUDflxfflCDjNxSzBihTBGHn3xfgZdW4BAILU36YYiYJQNUoYylByRKTtZi1AKN+utlmvMF6zl7lFOxQqZLuT681SepYXLHizTg7YHYV92QpyhUijHv5dsCEXBwUk4fOB+x6FWF6qkHceBBJiWAp9JbCCgUSdSMZWV7dLq3xiDQnQ+DVJRQHGz6Sudj+dRfIE2Fkmq/SQm3MF8/u/YMEbC5DeCHvOKIvSwxK64Qt9G6/kYWfQQx+KT7hPpu7f1KL8yaQn9ySq01gdMqmghsVo8wvrg==",
   "notes": [
-    "Nút micro ở trang chủ nổi ở góc phải và đi theo màn hình, giống các mục khác.",
-    "Có từ bản 4.1: nhật ký theo 6 giai đoạn của cây."
+    "Chụp chai thuốc ở Nhật ký: app đọc nhãn, tự lưu thuốc và thành phần, rồi hỏi tiếp cho đủ để ghi nhật ký",
+    "Nhãn không thấy thành phần thì app tra danh mục thuốc của nhà nước (hơn 5.800 tên có sẵn trong máy), tài liệu đã lưu, rồi mới tìm trên mạng và ghi rõ lấy từ đâu",
+    "Nói để ghi: nói một câu, thiếu gì app hỏi lại từng câu, trả lời bằng miệng hoặc bấm chọn"
   ]
 }
