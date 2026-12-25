@@ -1,13 +1,12 @@
 {
-  "code": 43,
-  "name": "5.2",
+  "code": 44,
+  "name": "5.3",
   "base": 41,
-  "file": "web-43.zip",
-  "sig": "G3i1EMRlLlsaCKWLJx2vESzPzQpYOv6y6hWF802UNn3oKitvVuyhvGEl0AyLAQTLijXBWQEZr8Sjozndmph9PRG+7fpWzjlipVf+1IsZpW+IFlJGIDNxtccYITy8WdCDyp0VjeOYXbgNjBl3GE3xudn0hrqnWA9vXRxIoAPYbFS3V5y4QKs73uovDNl0o5uIjNSfCdF/m7daJ+Hbbhg515LC2OG32S0PK3A1vrYdvITqQk9Kjtk0iscfT7mkxQ/g/IheMAA1fh1Ls2RVX7+XQ1G2KBkTsyz2Uue/6XY+uxu5JGMm6jiK7kcjaKLFeP5I2GPB66TOF0OgnIkbEn7lMw==",
+  "file": "web-44.zip",
+  "sig": "NWPpSDduhHt4jlOFjFrg9AL+Vw3aCzsiLI3erBBQptdcH04ToWRXreIUE8wRgGORNY8ejDOHHzaGIFrjSTVOQOTCZ8L7NTcP/d1oKpLMU5ytkDP8cJZHDtRpoMyJDtr5b6DAcQoF3TuiSV6Wt3VgI+pLFzls+GZEkA+PIzfJ0sjHh+GBUBcY613zOc1mYw7dz5aMme5HHbaHbT8lqo5h/BfH/5vcw+OYL011aUmyYdmRWLhWr/YxrGhMZ/8+0JcCzhjpDjtJj9U+PvAvuiuPE3ZScLsj0Agi2mEFugtMzIVB0FeXIGXSBS8kF3YtephJ/bifWov5kqCUVRUcT8TGug==",
   "notes": [
-    "Bản đồ vườn mở lên có ảnh vệ tinh ngay, không cần lấy mã",
-    "Cầm điện thoại đi một vòng quanh vườn là ra ranh và diện tích",
-    "Đứng ở cây đầu hàng, cây cuối hàng là đặt được cả hàng",
-    "Vẽ ranh xong app tự biết vị trí vườn để lấy dự báo mưa và trạm mặn"
+    "Bản đồ vườn sáng hơn, mở lại nhanh vì ảnh được giữ trong máy",
+    "Phóng gần thì thành sơ đồ kẻ ô, ranh và cây nhìn rõ hơn",
+    "Thêm nút xem ảnh rõ của vườn trên Google Maps"
   ]
 }
