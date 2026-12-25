@@ -1,12 +1,13 @@
 {
-  "code": 40,
-  "name": "4.9",
-  "base": 28,
-  "file": "web-40.zip",
-  "sig": "G0b1vPKn58JrjyuEG6Rsrzu+kvVBgqOa3+7fO2I7loX4a8TmwqZUvaPsMyVN9Bj5iKLqT4HAumsrvP0oz4G3NVyJMrDHmTBo/XTtD8KmfBLKMW4mpo0g1hs6rpEHAGTac30Yhs0feIozWIXAEZk5XQPWoseKr4/yFmNPJzeFfEA3+bpUG64eOyeUrcPt7zjGEih+0wHmQKFvMejusRt9SGqR0Hl+2hkXQ1nCkOzOLeGQ2jtOWdQE2axvlHVgbw5zUdAWrB32UiGWedfUMy+/r8MbZ5ad4Ve3oB9Q0dcha8ssb5o4qA5eN230bH2ep4P24AM8HE0EcFpLn/Kq2hfxhg==",
+  "code": 42,
+  "name": "5.1",
+  "base": 41,
+  "file": "web-42.zip",
+  "sig": "AiJYWluy6XkcfNdas7/iiN2Ny9qEMu3bCVCrwMX3WDtWaX1IDq/tSK41d5FiC4yyLF2fNllYZHfZ34nL7lCCqPQV7N+H3JJG9EW2M7pGFD1Gg+n+FBdD6k27lI7XPFs+LEhbXF7Pzsx+7MrBoVf0PR50EVV2fFMcL9m7nFsdDAGuSwW8Z9+VEfGKOu3GkAkMeDZeu6/j8W6P/LO8DZrLOeLUdqVeREooZeFwZzAedxhHgZfztUx5Cf+yNsa/x8Ar/4fGwZqICRmmhZDbca+QNwHQqshhXi33WjNaCw19vDgyQIKCCGdhGKAyDWZA3Og91hPBefJvHkEcLtXw9fYP9A==",
   "notes": [
-    "Trang chủ có giá sầu riêng miền Tây mỗi sáng: Ri6, Thái loại A, tăng hay giảm so với hôm trước",
-    "Bấm vào thẻ giá để xem đủ loại A, B, C, hàng dạt, giá vùng khác và đường giá 30 ngày",
-    "Hỏi được bằng giọng nói: giá sầu riêng hôm nay bao nhiêu"
+    "Bản đồ vườn trên ảnh vệ tinh: vẽ ranh thửa đất, ranh từng lô, tự tính diện tích",
+    "Đặt từng cây hoặc cả hàng, tên theo lô như A12, kèm tuổi, tình trạng, ảnh, số trái",
+    "Ghi việc biết cây nào còn sót, nhắc làm bù; nói được: còn sót a12, a13",
+    "Phun cả vườn giờ cũng tính vào ngày cách ly của từng lô"
   ]
 }
