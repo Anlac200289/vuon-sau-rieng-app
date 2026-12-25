@@ -1,11 +1,12 @@
 {
-  "code": 38,
-  "name": "4.7",
+  "code": 39,
+  "name": "4.8",
   "base": 28,
-  "file": "web-38.zip",
-  "sig": "TXZr4qlCkaHn1/4D4CIu0M51GOK7WPY+Ewd4Or0PfzcZOa9cLak85EXOQz+WLySedVu4jVdmU75ByWFh1GzGjYWNLAyeL1cz50RJNfRzWNVXN51qF3n8yPFbfKaO549S8XvCG3HrsCWmZwukkuKslJ+0j8tKqTZbYoSkgB7hQ6zzQcBI9ZDAK/xPRQaTkz2blWIc5/iSlRMWnbeZxdNvcM8NIcZexOi2eTMfLrPAEdWOH5gsumGBlEUJLbp3R5Ir1N4wFBrVp2pNWWcH/v5m+in++dYwcp5F29MX/Clq1dHaBe6J9WP3QpPbr95oeLyRycuMl6779rK7eagYARtg8g==",
+  "file": "web-39.zip",
+  "sig": "TlTTkcRepzDX1gqh5qzQnGCk7SxPLhgh3KcowJclSD2T/blzzLN3g87C63yhw3oeDymCpZxfV5PpSHCjJTsA7ZWNmPZmmU4N2K/TU/7h+z98J4kwU2DZ0BDv4aCyTVho22UlHQ5GZ4x6VJ25iq6/cHvpjAX/cJ26YFhnIQCxBKao5bSCJR0YdlnQ//R97caYBzPmxcVVHETwNH0ooeUnbk5iqDtY1G1hklNl0vqEsSBSqvb5qpeFCLvvlV3bZRfiMyFC7MBd/8X5rnnQIrZOUCzkmmM3tNBbbLKMtUP/yXHJkn5k2YbeRjjF9Tl0GodluNvGTRRS8mEE8XEBudNeww==",
   "notes": [
-    "Nhật ký theo giai đoạn nằm trên một đường ngang: thấy cả vụ, đã qua chỗ nào, đang ở đâu",
-    "Bấm một giai đoạn thì hiện đường ngày: từng lần xịt, bón, tỉa ghim đúng ngày, ghi cách nhau mấy ngày, có vạch Hôm nay"
+    "Ghi nhật ký bằng lời: AI nghe hiểu cả câu, nói lệch câu đang hỏi vẫn ghi đúng chỗ, đổi ý hay sửa chỗ đã ghi đều được",
+    "Không nhớ tên thuốc vẫn đi tiếp, không câu nào hỏi quá hai lần; nói “khỏi hỏi nữa” là qua bước duyệt",
+    "Kể hai việc trong một câu thì ghi xong việc đầu, app mở tiếp việc sau"
   ]
 }
