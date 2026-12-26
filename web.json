@@ -1,12 +1,13 @@
 {
-  "code": 73,
-  "name": "10.4",
+  "code": 74,
+  "name": "10.5",
   "base": 47,
-  "file": "web-73.zip",
-  "sig": "ThUnlrlYaLvZxwYjtqb+V+eagtL8R23hw+Z8UZjiGOfcoJKnykGAgUCT+eMLspOifnlsEIWxH8WmfpwlnUsNW5hkfEvO3zo3mQ5DKwoXpOttxDnoJ8lSCnZCEkZRbucVJO1f2YOtoqlXXFiLwRxzSVyEBqOnjE1MM7qGeQ6d3OUNjRF+saUDtszCHNdTg6zplCyqwQVRDeKMP8DAlFGckiDUiOCM4zXq5k/mOTlrnLdqWa66mruZKh5wMUc3JrIeFS4YnGkWniyfrJKBy9PgJpDZyfs1SeD0o/G1GkTIpxtoNfUbNTSiAzQumETnHqxXDVqpw0rO2ZIYn8gfuWaPOg==",
+  "file": "web-74.zip",
+  "sig": "sYXB43yK8Ywbyti7FIym2JkW2+N8XefHSEfuINeZV0UFWNzTeI7seoUDMjo9hhaO6BV1BhRSki8XuQjuegRfO/+zu80EujrDkSxhnydnmbSYyB12+cIbLNzTU64GQn8dHA2vN5ATmr8CkMztqUDloffNP8GUd4XjrjeOwfS5OKZgR7IxAKIdTtreIIJxuwjMBSLEWTGUXJIj0MJmjNFsoy6t0HZJzH9CMcIXDfOOzGTf1lBBeIWuEJWMEYRaGnjJo2Mj/lcGwTxgSTrzlGuLq6k6p23nvIGDeBZnO9dVYMLcBNdaZ4JKlS5OOZ5OHdPPmFRRSWAmFnzxRPn0+P/W7Q==",
   "notes": [
-    "Trợ lý không còn đứng im ghi Đang nghe mà không nhận lời: micro câm, micro bận hay đường truyền treo thì tự nối lại",
-    "Viền nút Đang nghe nở ra theo tiếng nói, để biết máy có nghe thấy không",
-    "Nói tắt app hoặc thoát ra màn hình chính là app tự ra, cần cài app Android 10.4"
+    "Nói mở nhạc hay mở video là phát ngay trong khung trò chuyện, lấy từ YouTube",
+    "Nói tạm dừng, phát tiếp, bài khác, lớn lên, nhỏ lại, tắt nhạc để điều khiển",
+    "Video tìm được có nút Xem ở đây, khỏi qua app khác",
+    "Lần đầu cần bật quyền tìm YouTube một lần, app chỉ từng bước"
   ]
 }
