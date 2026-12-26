@@ -1,13 +1,12 @@
 {
-  "code": 74,
-  "name": "10.5",
+  "code": 75,
+  "name": "10.6",
   "base": 47,
-  "file": "web-74.zip",
-  "sig": "sYXB43yK8Ywbyti7FIym2JkW2+N8XefHSEfuINeZV0UFWNzTeI7seoUDMjo9hhaO6BV1BhRSki8XuQjuegRfO/+zu80EujrDkSxhnydnmbSYyB12+cIbLNzTU64GQn8dHA2vN5ATmr8CkMztqUDloffNP8GUd4XjrjeOwfS5OKZgR7IxAKIdTtreIIJxuwjMBSLEWTGUXJIj0MJmjNFsoy6t0HZJzH9CMcIXDfOOzGTf1lBBeIWuEJWMEYRaGnjJo2Mj/lcGwTxgSTrzlGuLq6k6p23nvIGDeBZnO9dVYMLcBNdaZ4JKlS5OOZ5OHdPPmFRRSWAmFnzxRPn0+P/W7Q==",
+  "file": "web-75.zip",
+  "sig": "Kx2vXcDUPJfh0mToGEd9acPpWMXjGUuYdhyWrjVJ0bIFEz4eaBR+jf+ABGHwQfo5LX4RVW8GKDLZ57DiqwjOM8m5LuCD1ugNJ/zgpVb6yYSfIA1tVNfqT3cOYeBiuyP7fLy3QhKIjnz0a3TSuIqqZ6lG62D//YjKfq+8KFE4sf1CWY95h6LiK4Zv2x0csqrQxwTvZFWjS0fO4CdwtmCNtUd0fp2TLLCz1L2JJfJcwJL5YwrTja+GTdi6/yVZr3lcA9oY/7mCG6rYPJYdZftvPAUgf9zFT5RcJeo8nuCXlFC+OqA0r1qNu3GXHOPTUYYTXVQftNOTZPh2yjnRM/RfDA==",
   "notes": [
-    "Nói mở nhạc hay mở video là phát ngay trong khung trò chuyện, lấy từ YouTube",
-    "Nói tạm dừng, phát tiếp, bài khác, lớn lên, nhỏ lại, tắt nhạc để điều khiển",
-    "Video tìm được có nút Xem ở đây, khỏi qua app khác",
-    "Lần đầu cần bật quyền tìm YouTube một lần, app chỉ từng bước"
+    "Lúc chờ, cô trợ lý ngồi hái hoa lải cánh, lấy sổ tay ra ghi, rồi mệt thì bỏ nón nằm ngủ",
+    "Có hai kiểu ngồi xuống hái hoa thay phiên nhau, nét mặt lúc buồn, lúc cười, lúc nghĩ ngợi",
+    "Bấm vào hoặc gọi tên là ngồi dậy đội nón hớn hở, đứng lên rồi mới mở khung trò chuyện"
   ]
 }
