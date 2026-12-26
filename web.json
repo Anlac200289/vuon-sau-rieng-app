@@ -1,12 +1,12 @@
 {
-  "code": 60,
-  "name": "9.1",
+  "code": 61,
+  "name": "9.2",
   "base": 47,
-  "file": "web-60.zip",
-  "sig": "Le9bgyH2aKmJW13VKzqqd1aVt3ZVoxnmGUAOsW4U921AON385LeWwMIZTIiwfNZlvNWaG8T7WBtbTI9t3MHws6aHKjUa0sQ0gPK5ajVN0AeXWs6qMyBe9VzPgjduiAMT2EGc9a+geRXeaXrjoqPKidb2KTo5j/2wcQg/EMgTc3mVnW3+R8dJ44+DtfioIKMLY6fZH6RJwmdOyeVHcVd02noDPyc1LSqd1dwnR4J5Kyfw7QbCBtLpsNyQ0nDGT8jKn+nCbw/GRw6e1zbVZT/VRkU8V6lDHAJ6pmIu4+0AcD84fokMD5tbxw7/ZXr/S3f9++NUarhQUadUsSuOw/iH6w==",
+  "file": "web-61.zip",
+  "sig": "b/XR7xUNOGW9hOUe29iB3jWlImkne/udaRmqtgd5SD8Bg6KUGq+o18dM+LncUzrDhoZ1bhZlxSLViqmF9PwM0TzzPQoOwlYQclzni/n0rUD4r4emMqbT0PWYpD3Xo2Lvq8LYwR9QmjC4UTTaTiRMqrUbgE4u84+MLgxBIAM/rFQVKIZMHaJRD7lulJ/rV6D46CzSjnhHqqov6n1UnAuiYYO9oGnb9EwfQlbCbmhDVNKbLbW24umRsdF4iyyf6zCEvTiLZQcuKYyRbNXSeDQg5uglQS8El5Pzze2rbKSW54zh5UUNp0cHHmo1FRVwaKB9laOK1SR4z2GYORpRWOrdow==",
   "notes": [
-    "Mọi chỗ hiện độ mặn đều có ngày của số liệu: ngày bản tin, ngày và giờ đo",
-    "Thêm số đo thật mới nhất ở từng trạm, cạnh số dự báo",
-    "Nếu số đo cao hơn dự báo thì lời khuyên tưới theo số đo"
+    "Sửa lỗi trợ lý đứng hình, miệng không nhép theo tiếng",
+    "Trợ lý đứng đủ người từ nón tới chân ở trang chủ",
+    "Hết méo khung trò chuyện sau khi kéo trợ lý sang chỗ khác"
   ]
 }
