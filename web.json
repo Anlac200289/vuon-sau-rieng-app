@@ -1,12 +1,12 @@
 {
-  "code": 69,
-  "name": "10.0",
+  "code": 70,
+  "name": "10.1",
   "base": 47,
-  "file": "web-69.zip",
-  "sig": "OHRupwf9hGnU7dDCaYe5FLeVZ2kYl4a92svqLX3uoEmFBY+nU0kbdMl/JGwuK3oX6eZZB+AroSY5r90b+RYNln7fsv1np0dEQZvRjSGNc4Noew8DatrrWVK4dmKe8AaGbEwbjmtYpmCWVGNOZ2/IV2fKkj5lM15hTC6ghDBShZCORnJrletY4zWdBvUa6oVTY0JhS3Q6uQ6yCdTs9AsWBnWPG0RyOHTcf2Kbx7Ph0bkDcfcKA/XxEIovk7dKMspC2yAadCmJnLDRXtPSUz05zYcBQVbSxu9ZM4Y0eNAs+whhR1aaySF2IcMbMCmwu5GRKPI/l9jXIDev2grezdMJKg==",
+  "file": "web-70.zip",
+  "sig": "W8JXQ1qw7uNWBulns+4IyyDot2R+9NoONLvs1q42dGfPfDaDaaB7cxVWXJClTRYzDZolQ619nFosldwPaBkmQ+5b0BhjHi8MrBFGI8qEvch3xES457SFKKAsv0tKIptd0VTaAdGjxkudc5Rbp/2z1T+S7CZVwTVEAm0RhxTAMi3hRtIMg5dyYCTJ82iUwJ/s/PnhmvR2RGUxKrs4y6Xeu+5NKqVrl2FebMBY2mbqF2l5RjK3LpknaB5hseQw7pFJlJVAGQb6DXCcxaoK+REO++KBkhl2/ouZpY3bZUQQGHz2+oIg891ql5QHv1a5hZ0PVkayGHb8X2nWEr85aj/52g==",
   "notes": [
-    "Rảnh tay: đang đọc mà bạn nói chen thì trợ lý ngừng lại nghe",
-    "Nút máy ảnh có thêm Tài liệu cho app học: chụp liên tiếp hoặc chọn tới 60 ảnh một lần",
-    "AI chép chữ từng trang, tự gom thành bài và giữ nguyên văn để tra"
+    "Đưa file PDF, Word vào cho app học: vào Kiến thức, Thêm tài liệu, Chọn file PDF, Word",
+    "Đọc được file dài, file phông chữ cũ .VnTime, VNI. Hết lượt giữa chừng thì hôm sau đọc tiếp",
+    "PDF ảnh quét tự tách từng trang vào khay cho AI chép chữ"
   ]
 }
