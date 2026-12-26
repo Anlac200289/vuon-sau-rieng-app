@@ -1,12 +1,13 @@
 {
-  "code": 62,
-  "name": "9.3",
+  "code": 63,
+  "name": "9.4",
   "base": 47,
-  "file": "web-62.zip",
-  "sig": "WRDaOSZCnlc79UcqOXoyzVu01Rx+muxOJugjVH7ZuA9XKEaqgjHyyPYTWy7PyyWuLyXRS6CGTl6WRb29mtmc7dt75DTQXNxtAqc2BzSZ3R5NvbuuinCP2Xz4ERjYJHR406tT6Xvo8bBg3T1lhlo9J3uHF38MjE97H/oUprhpgIno/EXMStsn/DCEuGQ2Hpl/fXs7YGVWY6/BjL6C29UTHtKijNjidWsCDavIZ7twnXo6RSJwK8JOrgKbafgZqdy1/rWWyXoMpzRaT/Chyd/lmir04f4EAR24mQ7CzVuh7G9S4MS+ksmxdd/kjUPLuA0LPdsCJ8xiUHU7RfFC+3VORw==",
+  "file": "web-63.zip",
+  "sig": "AY/gs/ptWaGnr+eOgD9yRJftpJDjbTN2GpJHz7LTYtW0EX4NgZEL5ySp67eFgstG4Vxfv0VcjyL4eb9xT9wgt1LBmmJUF8EBtZhvjOKSVU3ZhifGo4csyHjJp27EIcn346tvfAceX/vgLAqPDl6GoFr/+Tz2P3Ewm3MB1d12k1AUpfzs3qnr2pX+C23fOA5WAyoXDDMRqlAM8NWeBGAb1jnrZitmMzGBZexcQNKA31B/tc/oTWqo45/YDUjKqSpHUN7F3gcwp+9hmNyEFh5tsaxGItqHbAYJ7LRtyma1T37eZFA0cYJ6UXBPHbkTZATerN0jWRqwb02EIyy4u73ZCg==",
   "notes": [
-    "Trợ lý đứng lâu thì ngồi xuống bóp chân, đỡ choán chỗ trên trang chủ",
-    "Bấm vào trợ lý thì đứng dậy tươi cười vẫy chào",
-    "Giữ và kéo trợ lý đi thì người đong đưa theo tay"
+    "Trợ lý đứng 5 giây là ngồi xuống, bóp chân rồi ngồi bệt đợi",
+    "Bấm vào là trợ lý đứng dậy cười, vẫy tay, chào hỏi rồi mới nghe",
+    "Chọn cách xưng hô với trợ lý: gõ hoặc nói",
+    "Chuyển động tác mượt hơn, bỏ kiểu mờ chồng hai hình"
   ]
 }
