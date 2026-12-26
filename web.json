@@ -1,12 +1,12 @@
 {
-  "code": 61,
-  "name": "9.2",
+  "code": 62,
+  "name": "9.3",
   "base": 47,
-  "file": "web-61.zip",
-  "sig": "b/XR7xUNOGW9hOUe29iB3jWlImkne/udaRmqtgd5SD8Bg6KUGq+o18dM+LncUzrDhoZ1bhZlxSLViqmF9PwM0TzzPQoOwlYQclzni/n0rUD4r4emMqbT0PWYpD3Xo2Lvq8LYwR9QmjC4UTTaTiRMqrUbgE4u84+MLgxBIAM/rFQVKIZMHaJRD7lulJ/rV6D46CzSjnhHqqov6n1UnAuiYYO9oGnb9EwfQlbCbmhDVNKbLbW24umRsdF4iyyf6zCEvTiLZQcuKYyRbNXSeDQg5uglQS8El5Pzze2rbKSW54zh5UUNp0cHHmo1FRVwaKB9laOK1SR4z2GYORpRWOrdow==",
+  "file": "web-62.zip",
+  "sig": "WRDaOSZCnlc79UcqOXoyzVu01Rx+muxOJugjVH7ZuA9XKEaqgjHyyPYTWy7PyyWuLyXRS6CGTl6WRb29mtmc7dt75DTQXNxtAqc2BzSZ3R5NvbuuinCP2Xz4ERjYJHR406tT6Xvo8bBg3T1lhlo9J3uHF38MjE97H/oUprhpgIno/EXMStsn/DCEuGQ2Hpl/fXs7YGVWY6/BjL6C29UTHtKijNjidWsCDavIZ7twnXo6RSJwK8JOrgKbafgZqdy1/rWWyXoMpzRaT/Chyd/lmir04f4EAR24mQ7CzVuh7G9S4MS+ksmxdd/kjUPLuA0LPdsCJ8xiUHU7RfFC+3VORw==",
   "notes": [
-    "Sửa lỗi trợ lý đứng hình, miệng không nhép theo tiếng",
-    "Trợ lý đứng đủ người từ nón tới chân ở trang chủ",
-    "Hết méo khung trò chuyện sau khi kéo trợ lý sang chỗ khác"
+    "Trợ lý đứng lâu thì ngồi xuống bóp chân, đỡ choán chỗ trên trang chủ",
+    "Bấm vào trợ lý thì đứng dậy tươi cười vẫy chào",
+    "Giữ và kéo trợ lý đi thì người đong đưa theo tay"
   ]
 }
