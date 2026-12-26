@@ -1,14 +1,12 @@
 {
-  "code": 59,
-  "name": "9.0",
+  "code": 60,
+  "name": "9.1",
   "base": 47,
-  "file": "web-59.zip",
-  "sig": "NrUlYbxhW1TpAQQHEVMQW84fOv+80quljmZEyP+A0mBWUkCvtWIac++Zsu+SfmGGx0pI11h4hBXWtypQoqd08ClH8RH+pDl+j7s6H2Mso+rDq3daiIlmtxYU9KflxvOo24HP1CdnZ2gdj1iss23VKfFMSYLTl8skPNmfvIbwh4SvZYnmBoG4cASzV8MXU3vh90VXkf5LK0Wdc6SU6Fo8kIweNDJLydLCUQs/W9jV4IgG2CesXmUZoMmVSVDZNLGWbPdReZWBbcoOiqHc7X/ROsaLs7VwnmS73ZW5ymgLJHpyZRtBTEu4mtEIXV4GN0mGSuWMVop6UA484tLLtTN7kw==",
+  "file": "web-60.zip",
+  "sig": "Le9bgyH2aKmJW13VKzqqd1aVt3ZVoxnmGUAOsW4U921AON385LeWwMIZTIiwfNZlvNWaG8T7WBtbTI9t3MHws6aHKjUa0sQ0gPK5ajVN0AeXWs6qMyBe9VzPgjduiAMT2EGc9a+geRXeaXrjoqPKidb2KTo5j/2wcQg/EMgTc3mVnW3+R8dJ44+DtfioIKMLY6fZH6RJwmdOyeVHcVd02noDPyc1LSqd1dwnR4J5Kyfw7QbCBtLpsNyQ0nDGT8jKn+nCbw/GRw6e1zbVZT/VRkU8V6lDHAJ6pmIu4+0AcD84fokMD5tbxw7/ZXr/S3f9++NUarhQUadUsSuOw/iH6w==",
   "notes": [
-    "Trợ lý dựng từ phim thật: có cử chỉ tay, chắp tay chào, xòe tay lúc giải thích, đặt tay lên ngực",
-    "Môi nhép bằng khẩu hình lấy từ phim, khớp tiếng nói",
-    "Chớp mắt ít lại, tự nhiên hơn",
-    "Thêm giọng miền Tây số 4, bấm Đổi giọng khác trong Cài đặt để nghe thử",
-    "Nên tải bằng wifi"
+    "Mọi chỗ hiện độ mặn đều có ngày của số liệu: ngày bản tin, ngày và giờ đo",
+    "Thêm số đo thật mới nhất ở từng trạm, cạnh số dự báo",
+    "Nếu số đo cao hơn dự báo thì lời khuyên tưới theo số đo"
   ]
 }
