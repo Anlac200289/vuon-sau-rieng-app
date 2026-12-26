@@ -1,14 +1,12 @@
 {
-  "code": 71,
-  "name": "10.2",
+  "code": 72,
+  "name": "10.3",
   "base": 47,
-  "file": "web-71.zip",
-  "sig": "PMZK3Vgz/ZDLXafjgx0Pk3ycWC2NgtimPlmfObb5kK2pj8Moyr8628dFGnJ5C3HwYYjNotp7yTr0rnRohh4dr3MrH3nC4jT8QVZmQJvP3UUwUfqWs5uwq3370v7lLgtpSmmXioBpaZuX0uBd5MFZk5ZE50kxm0UuCzJxRCysNtda1yDT9K1gefmLTpfQKZ8klsXBaihpaR/2zGMxKjv1p6gu7apfNxkv4DVa0J6uMobG3n+M9O95LLWinGdgrXtpH1pbbIi4/iTmJC1cy9IAkCxrTx/hdyUYjA/39UxNkotx7TgtsWOJh/S/Y3GtM8FXMQDGPKVoHrzUKqWATLBfkg==",
+  "file": "web-72.zip",
+  "sig": "Jw8RVRFUw5qwc8TbLIJaIzFOhexXBGMoCN3rRm+R3sPTm3rfRN3k9YBdXZd7aU9Of0j+H9awiZAugOiKxyoocJc2wRD3rwbWJp5pql28LjBLlXwpGuGlMYKuOK7zsGZwqPcDJ2B6XowFQ7vV4zmsxQ2k8rcHFht+AJQizZ7/HeU4oI2XeQOQPLz0lannJnIoldfvY/zAClKRiyM7cqasLFvBKDfW8+8OkwzMg6KchIV664/YbGG+X5HE3vRkArHdTb6beF/s8/X3K9vBjkyfW2B3ilPXpF6PzOSXS+vfjqJEJ1Ng47aXJxVNvh061x3hBAG4fEyWjtixy7cLFowd+Q==",
   "notes": [
-    "Trợ lý nghe đúng hơn: bản đồ trạm đo mặn, dự báo hạn mặn, triều cường mở đúng cái có sẵn trong app",
-    "Bảo ngưng, bỏ qua, để tao nói là trợ lý bỏ hẳn việc trước, nghe câu mới",
-    "Bật rảnh tay thì lúc trợ lý đang tìm vẫn nghe",
-    "Đang đọc tài liệu vẫn thêm được ảnh, file, đọc xong đọc tiếp",
-    "Hình trợ lý nét hơn, đứng thẳng tự nhiên"
+    "Gọi tên là trợ lý nghe: đang ở mục nào cũng kêu được, khỏi bấm vào hình. Bật ở Trang chủ hoặc Cài đặt",
+    "Gọi kèm việc trong một câu là làm luôn",
+    "Trang chủ có đồng hồ bên phải khung thời tiết"
   ]
 }
