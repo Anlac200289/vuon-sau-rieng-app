@@ -1,10 +1,10 @@
 {
-  "code": 64,
-  "name": "9.5",
-  "apk": "VuonSauRieng-9.5.apk",
+  "code": 73,
+  "name": "10.4",
+  "apk": "VuonSauRieng-10.4.apk",
   "notes": [
-    "Bật được tai Gemini: nghe tiếng Việt trực tiếp, rành tên thuốc và tên bệnh cây hơn",
-    "Có sẵn mọi điểm mới của bản 9.5",
-    "Cài đè lên app đang dùng, dữ liệu trong máy giữ nguyên. Khi máy hỏi quyền micro thì chọn Cho phép"
+    "Nói tắt app hoặc thoát ra màn hình chính là app tự ra",
+    "Có sẵn mọi điểm mới của bản 10.4",
+    "Cài đè lên app đang dùng, dữ liệu trong máy giữ nguyên"
   ]
 }
