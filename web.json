@@ -1,11 +1,13 @@
 {
-  "code": 55,
-  "name": "7.8",
+  "code": 56,
+  "name": "7.9",
   "base": 47,
-  "file": "web-55.zip",
-  "sig": "gHWurby0nC5se0Wwm04Sse4M6bM42xuI+9tTAo0wOeNLpNAEh7NckLJy/qerk/wnclXweZV0ZBJvVVyu1u9eH7hMbKcU1y7bQIZ6MPJGxJInWkFyhsN4TlFXhpPQFZKkqzGfIYdTnyoJbTe/JaAE+U3scbFpVYhBCzVqKpQk5wf86+ZjfSrzZymu+L9BKtJ1r37DHo85rDwrGfNq3E1GYghzXaElKffo6SvOLuvOITzEUOUQN7WInRkv3CLGeZp8S23tVfWcOs4t84ksNZgaXgNeg3aZxkLOyVshXSQXsgwiqHEFdGeDNzabqcOypyKQ6uZRxAeKv66zoqT9hZNl+g==",
+  "file": "web-56.zip",
+  "sig": "QtwRrnUZmrsNhabzwMIC6YNgZElg4zJOdI5M/ePv7dknqu23iVRW/aLQ0XgV/rfD28MfZrgCZdbaZgDyVD8Bt2UALEMYbgqOz2kruezvcLNMh7OC1BEA0cSfL9SkAdgRyWkgYGKMsZg73rk4Pu5yV20WuXvzDihtcCv7RqJTUNsidW4l/jJxmD5vl9NHGrUbyMxf/UEtOhcwpLWkCYDgmfej06/SNI69zx39UwbF0x0ZJf9yY265PHhq8lG4+3jwWR6M9KYJQqTK6w5/1Ar0PUjTCndfhvqGMpO1mBPjeMlvsKkkBjgsOtMgvXNQ4qTVslvfkSb3g5xFrgpm+BgzRA==",
   "notes": [
-    "Cô trợ lý mới, nhìn như ảnh chụp người thật.",
-    "Vẫn chớp mắt, xoay đầu, đưa tay và nhép môi theo giọng nói."
+    "Đè vào thuốc trong danh mục là hiện nút Sửa, Xóa",
+    "Xóa được cả thuốc đã ghi nhật ký, app hỏi lại trước khi xóa",
+    "Gộp hai mục trùng thành một, nhật ký chuyển theo",
+    "Phiếu nhật ký có ảnh nhỏ kế tên thuốc"
   ]
 }
