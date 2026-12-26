@@ -1,13 +1,10 @@
 {
-  "code": 48,
-  "name": "7.1",
-  "apk": "VuonSauRieng-7.1.apk",
+  "code": 64,
+  "name": "9.5",
+  "apk": "VuonSauRieng-9.5.apk",
   "notes": [
-    "Trợ lý được dựng lại giống người thật: chớp mắt, mấp máy môi khi nói, nghiêng đầu nghe, vẫy tay",
-    "Khi nói chuyện, nền phía sau mờ và tối lại để nổi khung thoại",
-    "Câu trả lời hiện trong khung thoại kiểu truyện tranh, ngay trên trang chủ",
-    "Nghe thẳng trong app, chữ hiện ngay lúc đang nói. Trả lời trước, tra thêm tài liệu sau nên đỡ phải chờ",
-    "Cài đặt có thêm mục xem và xóa lịch sử trò chuyện",
-    "Bản này phải cài lại APK một lần, dữ liệu trong máy giữ nguyên. Khi máy hỏi quyền micro thì chọn Cho phép"
+    "Bật được tai Gemini: nghe tiếng Việt trực tiếp, rành tên thuốc và tên bệnh cây hơn",
+    "Có sẵn mọi điểm mới của bản 9.5",
+    "Cài đè lên app đang dùng, dữ liệu trong máy giữ nguyên. Khi máy hỏi quyền micro thì chọn Cho phép"
   ]
 }
