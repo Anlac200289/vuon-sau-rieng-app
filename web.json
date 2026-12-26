@@ -1,13 +1,12 @@
 {
-  "code": 63,
-  "name": "9.4",
+  "code": 64,
+  "name": "9.5",
   "base": 47,
-  "file": "web-63.zip",
-  "sig": "AY/gs/ptWaGnr+eOgD9yRJftpJDjbTN2GpJHz7LTYtW0EX4NgZEL5ySp67eFgstG4Vxfv0VcjyL4eb9xT9wgt1LBmmJUF8EBtZhvjOKSVU3ZhifGo4csyHjJp27EIcn346tvfAceX/vgLAqPDl6GoFr/+Tz2P3Ewm3MB1d12k1AUpfzs3qnr2pX+C23fOA5WAyoXDDMRqlAM8NWeBGAb1jnrZitmMzGBZexcQNKA31B/tc/oTWqo45/YDUjKqSpHUN7F3gcwp+9hmNyEFh5tsaxGItqHbAYJ7LRtyma1T37eZFA0cYJ6UXBPHbkTZATerN0jWRqwb02EIyy4u73ZCg==",
+  "file": "web-64.zip",
+  "sig": "Hx7mC0rTHI4x8XRiAJklmbYL+DZRYpbn0foX+aQpwYKfH9INx4psINIiuJDY4b+LhrZR2YHj+0elWjENvJin01bK88uh4BLeYsoqBdUPooMni9GIZnlQrVvyMtEGNhlPRuJR1PJDnctJoClsHB1madSVUt8IqGqbcX4l4PUWnZtN5Kub5lEfj3viX/aNVx5M20GIIiOffqEECa8LMPnZJU4Wbld1aai+AIBNHlnavkHllzvfE7Na/vYnOJr6d8ODm2J1kkTgLIDz4czjg1R4Iuq1Y7Vxei/I4Cd1Y+wukyh72nJD999ygIrnYQ3cx3coIUE4wvL3UzXnf6n10rv0NQ==",
   "notes": [
-    "Trợ lý đứng 5 giây là ngồi xuống, bóp chân rồi ngồi bệt đợi",
-    "Bấm vào là trợ lý đứng dậy cười, vẫy tay, chào hỏi rồi mới nghe",
-    "Chọn cách xưng hô với trợ lý: gõ hoặc nói",
-    "Chuyển động tác mượt hơn, bỏ kiểu mờ chồng hai hình"
+    "Có mã Claude thì Claude Haiku suy nghĩ và trả lời, lời nói ra ngay khi vừa nghĩ xong câu. Claude không gọi được thì Gemini làm thay",
+    "Trợ lý nói chuyện thân tình hơn, biết cười, biết thở dài đúng lúc, trả lời xong thì nghe bác nói tiếp",
+    "Tai Gemini nghe rành tên thuốc, tên bệnh cây hơn: vào Cài đặt, Trợ lý tư vấn, bấm Bật tai Gemini. Phần này phải cài lại app một lần"
   ]
 }
