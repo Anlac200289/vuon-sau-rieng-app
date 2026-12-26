@@ -1,13 +1,13 @@
 {
-  "code": 56,
-  "name": "7.9",
+  "code": 57,
+  "name": "8.0",
   "base": 47,
-  "file": "web-56.zip",
-  "sig": "QtwRrnUZmrsNhabzwMIC6YNgZElg4zJOdI5M/ePv7dknqu23iVRW/aLQ0XgV/rfD28MfZrgCZdbaZgDyVD8Bt2UALEMYbgqOz2kruezvcLNMh7OC1BEA0cSfL9SkAdgRyWkgYGKMsZg73rk4Pu5yV20WuXvzDihtcCv7RqJTUNsidW4l/jJxmD5vl9NHGrUbyMxf/UEtOhcwpLWkCYDgmfej06/SNI69zx39UwbF0x0ZJf9yY265PHhq8lG4+3jwWR6M9KYJQqTK6w5/1Ar0PUjTCndfhvqGMpO1mBPjeMlvsKkkBjgsOtMgvXNQ4qTVslvfkSb3g5xFrgpm+BgzRA==",
+  "file": "web-57.zip",
+  "sig": "Kz/pfnGlVwVkAtlkO8skS90o0IQGzRDJ8v2MltmX3H7GWzFWc4SJwoc1/ROUMpFrqJz/t95IJCtSrm5Stn6zcAWPFOtmv4UV472zvnsL0u1clu4naf0/CWh1CQr1kAA4z2tge5tOQH75YQTktxXBafH6Nb5GSJmErw9dogc3PeBgwQTaYC8aHp8phU912Q7NfwupCF7WsPsR1W1GghgAwrt4GPHGk2kvU+rnDe9iUFP467EOVjjipgQ88+YqW+kKp91ewZfgbOcynwCc86m4lt28czi508c15dnJeGon95Px4YeNC3vS3vr3oy6moygImv5ktUkzKSxg64jHENGGTw==",
   "notes": [
-    "Đè vào thuốc trong danh mục là hiện nút Sửa, Xóa",
-    "Xóa được cả thuốc đã ghi nhật ký, app hỏi lại trước khi xóa",
-    "Gộp hai mục trùng thành một, nhật ký chuyển theo",
-    "Phiếu nhật ký có ảnh nhỏ kế tên thuốc"
+    "Trợ lý làm lại bằng AI: mặt, mắt, môi cử động như người thật, không còn bể hình",
+    "Môi nhép theo tiếng nói với 8 khẩu hình",
+    "Biết cười chào, gật đầu lúc nghe, đưa mắt lúc suy nghĩ",
+    "Bản này nặng hơn, nên tải bằng wifi"
   ]
 }
