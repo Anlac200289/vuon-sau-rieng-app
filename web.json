@@ -1,12 +1,13 @@
 {
-  "code": 65,
-  "name": "9.6",
+  "code": 66,
+  "name": "9.7",
   "base": 47,
-  "file": "web-65.zip",
-  "sig": "Fslj12wRn84V/6i/IIn6ed8gBEP6cwd1JUCTX7V98V3R1q4QBiFhT2dRb1kehCIKbbb2RzPi2nFGHD4eIjEhdDy7aL2zETmMe6L34q20dfAol94SqUr/cPRWRoW77765VsmEG1dE+vpLNMlYdpQxnd+im9BRILgvKztRoMZcnchB20FY8GC1l65/LYjfIU1I4BFNtbXMTkWVp5S8swFldJXWcaBBeZkzyP8eVWKbJrPy9RPz1bfAGPzuifKP+MozCCbOu76IxD2p+aOOXsfK4/2Sx+lf3sap2IWSp7T12iPwzX0cPqFzhTPM0Hbr2OK7tSCgeP8tLgMa71VLXzvEng==",
+  "file": "web-66.zip",
+  "sig": "cJFsevmLNSEuSbMye5+DjUf5BRAAh3JFzetQrJGBhCWDiWcksvnpSgDMUIMdrMvkFXc7bLGlVK7uTg7qf8OZZ6pw7axr84hYHfBFYcMYp5mZ6gSGMrK8pZKdMPT3O3cr3hNJz0NHNRvwBxheH3ICWuhVwv6TQrChMJN8ZI0hGH9vP0x7pi/iztoLyS9H9+PNTalx3IQFDzpnivMfdZiVdP1S6SKsJXUAWealMo6qk437Vo3pXoaeMM1iRf2CC5+rgJ1ozTWy13tJ/WDqgNf5fIfos5UXwZ4BYwZcVnNpdaPuHcUg6426XqaBdw4lg3goFyFZlwYlcTa2OSICfflAbg==",
   "notes": [
-    "Trợ lý đứng 5 giây thì từ từ ngồi xuống, bóp chân một lượt rồi ngồi bệt nghỉ, quay vòng êm không nhảy hình",
-    "Bấm gọi lúc đang ngồi thì trợ lý đứng dậy xong rồi khung trò chuyện mới mở. Muốn mở liền thì bấm thêm lần nữa",
-    "Lúc đợi và lúc kéo đi, trợ lý giữ nét mặt bình thản, không tự cười một mình"
+    "Sửa lỗi nhân viên hiện chồng hai hình, dép không còn bị mất lúc ngồi",
+    "Kéo nhân viên thả đâu đứng đó, sát được mép màn hình",
+    "Mở app thì giơ một tay vẫy chào, cười có má lúm nhẹ",
+    "Gemini nghĩ kỹ hơn, thêm nút nhờ Claude nghĩ rồi đọc lại câu trả lời"
   ]
 }
