@@ -1,12 +1,12 @@
 {
-  "code": 68,
-  "name": "9.9",
+  "code": 69,
+  "name": "10.0",
   "base": 47,
-  "file": "web-68.zip",
-  "sig": "RQ4SbH2MdrPIlYbdK3ZEsRziHbffZ9S1AHYV8/GK270Oo8+f4xGL+9voedFZCks2NhjsByGmEjRg7lHhgxtZv3E8C4NP8xNCOI5RvcvncqVvyV4vrLJ+Nan+T63Lk068le73wgAcvZFWBCToUqrde5CeNabktC2AR8tuQBGjYedTGw9gg6PzAfO6TpPG4xkTyMRQ9UvR71B6oXb4ELW943Z+9JiCGcYW2ylBXUxs2KV2Vlq+LYkWvZkTIesV4cRhoLWghMsQOQ+mBTiLyRoL8KTJLKMCfy8HFpUpfuqmD6qFpHwFeVAa3esN+inUtTESgVdr/ar1PBRMJ0Co4VoKkw==",
+  "file": "web-69.zip",
+  "sig": "OHRupwf9hGnU7dDCaYe5FLeVZ2kYl4a92svqLX3uoEmFBY+nU0kbdMl/JGwuK3oX6eZZB+AroSY5r90b+RYNln7fsv1np0dEQZvRjSGNc4Noew8DatrrWVK4dmKe8AaGbEwbjmtYpmCWVGNOZ2/IV2fKkj5lM15hTC6ghDBShZCORnJrletY4zWdBvUa6oVTY0JhS3Q6uQ6yCdTs9AsWBnWPG0RyOHTcf2Kbx7Ph0bkDcfcKA/XxEIovk7dKMspC2yAadCmJnLDRXtPSUz05zYcBQVbSxu9ZM4Y0eNAs+whhR1aaySF2IcMbMCmwu5GRKPI/l9jXIDev2grezdMJKg==",
   "notes": [
-    "Nói chuyện rảnh tay: bật trong Cài đặt, nói xong khỏi bấm nút",
-    "Nói xong rồi, kết thúc, cảm ơn nghe là trợ lý tự đóng khung",
-    "Sửa trợ lý bị phóng to lúc ngả ra ngồi bệt"
+    "Rảnh tay: đang đọc mà bạn nói chen thì trợ lý ngừng lại nghe",
+    "Nút máy ảnh có thêm Tài liệu cho app học: chụp liên tiếp hoặc chọn tới 60 ảnh một lần",
+    "AI chép chữ từng trang, tự gom thành bài và giữ nguyên văn để tra"
   ]
 }
