@@ -1,11 +1,12 @@
 {
-  "code": 79,
-  "name": "11.0",
+  "code": 80,
+  "name": "11.1",
   "base": 47,
-  "file": "web-79.zip",
-  "sig": "ap52Ysx8wMkRhsnaDspRm4AFNF/joBD2v8RroDafmuuwPg7RDvog/bRkOj2+fZxPVKMpUrPZM5f5l/5pJwi4DryebleF6u0BhbleZt4IJjjMq9KmUXRA1kUbWD6JHgmredu5epiAFGnx5Z0KI3ow6flaOrl0PgHZLfDqIOa0v7yVHkwIFk2SrLSAoIqZWJnzqdMPSKzZIDiz4kQxbleJtkxtogfzXtpIY4ZAXrSFJhagD6fwTcT48SCj2qp1YVFvQqDUGOgfPhYjzRYdw4TOEtutl6hEqVrCGyAhrt8GG0d0tVL5Cozl5ClQ2Du5KWCbMMdm9mbtz7NStb4BnNFQwg==",
+  "file": "web-80.zip",
+  "sig": "DFIRR3QlYiAk1WA/nmIUt0MUR+qn+FOuuK5Lb2DifWVF0DsNdA0Ex78bWGknRgB8YxvnWnuBwNZ+jTvfqJUFTTSUE4W3ailzR706K2xoJZDOGNJ3HbNxV1vyDe+Mv96EiNGilBIw752quFYdf4MMO92IUNWwUvgtFhJrnWXLqJFpQLWSFKaNFHYDIOg4ZJWMhmsFJQG8bEoZ/QecVgknDCCIypQj1OhZP/Hzi4fvL5PIHzPrdaNLmvDiuubx9u9vdOGEOCJHQiHyeQ/aQew/Tjj1Hc3tM4U4G/ZnJFa1CgUCO81lOc8YZlV4UVMmFB7yisC2lttDECmdrSEiMSJpvw==",
   "notes": [
-    "Nhân viên cất sổ xong là lấy nón nằm ngang luôn, bỏ khúc ngả lùi ra sau.",
-    "Cái nón không còn bị cắt mép lúc hạ xuống."
+    "Bấm vào trợ lý là bắt đầu cuộc trò chuyện mới, không còn đọc lại câu cũ",
+    "Trợ lý không còn tự nghe tiếng của chính mình rồi mở khung",
+    "Đang nằm mà được gọi thì từ từ ngồi dậy, đứng lên, cười và vẫy chào"
   ]
 }
