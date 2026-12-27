@@ -1,12 +1,11 @@
 {
-  "code": 81,
-  "name": "11.2",
+  "code": 82,
+  "name": "11.3",
   "base": 47,
-  "file": "web-81.zip",
-  "sig": "pzJA/ltuUforx93RQ8OHTIJ4XX0Gqk/UbK/QaVqHtBG6OVlSHS0O3pcutNObn7/nOqhItM7rT+Sz2ZsI1IVLTF6LGalkCVrXs+sqyaVj+yPMvYqcnVkjfDp3EMWiNt5Pagv7OxaD3+rt/0uqQgXAX1Y30UIuzPhlTMOlYPrbedj477lrZruYWIh24SyXc/BJO22lEKyVN0bSFLnyi7hqafbjNchGr3l0ir4qIDpEMZBFcXcWTvjAtvXb7xz9nhWzCIW+kPP+HdprSnMsB2HD/ZsexQL1D04AAGIYa2sA49BRrZwbOGEKrY29OFRumz+wP7GnbjGaxleVReedlpVuig==",
+  "file": "web-82.zip",
+  "sig": "QEEpFWUvKE7IXZlShNGV2peTsISjfiBOc0T2R2J9nNaW31q2Biv+RxKlwQ0+NHZp6eIfsQnUISnWNsdtaj5I5bJ3JsbUdJJiDcAWl9zSQAIvj37Npb+7FfHqpNU+FNxqgquEfJaNc5Zck/3bDBdxg3oO5B/a+FQf4CbwqtulSKdfr+5jIxyMPGhRYk6FTTvM+LDcClxHbP7srVy64uWnNOBoyVanWPMVz7dKR9eOrMimqR0HR4PkTZNTndl3LBMuwYhEH2AH0yNEwcbRD8wNampmXB9HUg79tcHavDfaPpYo19ztxo6OhyJij+PI1+P8IcmWtYXFMGgd+PAbO4DCKQ==",
   "notes": [
-    "Mở nhạc, video ngay trong khung trò chuyện, không cần cài đặt",
-    "Chia sẻ bài từ YouTube qua là phát trong khung, lần sau gọi tên là có",
-    "Gọi tên trợ lý nghe chắc hơn, micro kẹt thì tự mở lại"
+    "Chuyển động lúc ngồi liền mạch: lấy và cất sổ, tháo nón, nằm nghỉ, đứng dậy",
+    "Các đoạn chiếu thẳng qua nhau, không còn khựng ở chỗ nối"
   ]
 }
