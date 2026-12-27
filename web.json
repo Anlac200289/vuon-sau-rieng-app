@@ -1,11 +1,12 @@
 {
-  "code": 82,
-  "name": "11.3",
+  "code": 83,
+  "name": "11.4",
   "base": 47,
-  "file": "web-82.zip",
-  "sig": "QEEpFWUvKE7IXZlShNGV2peTsISjfiBOc0T2R2J9nNaW31q2Biv+RxKlwQ0+NHZp6eIfsQnUISnWNsdtaj5I5bJ3JsbUdJJiDcAWl9zSQAIvj37Npb+7FfHqpNU+FNxqgquEfJaNc5Zck/3bDBdxg3oO5B/a+FQf4CbwqtulSKdfr+5jIxyMPGhRYk6FTTvM+LDcClxHbP7srVy64uWnNOBoyVanWPMVz7dKR9eOrMimqR0HR4PkTZNTndl3LBMuwYhEH2AH0yNEwcbRD8wNampmXB9HUg79tcHavDfaPpYo19ztxo6OhyJij+PI1+P8IcmWtYXFMGgd+PAbO4DCKQ==",
+  "file": "web-83.zip",
+  "sig": "hdr8jGmWHXfNp6uQUOR4t4e6kGR2bIJNZgZmLb44S/6SUN5YKV714UPV4dGzhc8Ece6thCkiGHLtkGABvHn9dz51jrGeJllI3sa961vbEJ99jSQJzQN6BCxk4SfOYS0jy7xH9SSuQ6+QGAGo8vIkarxLUtUvNazDH88s8z3NNL8RKFuH0j6Mxv9nJvvnX25/ulfHwDUuUn66k1pyPhxUo0fW9taupuDbYQyH5OJqIikuz0rFc4ad4oRcZH7XWhHXGqX8ZOIo6k4LFQD95MdQ49kzKS2vvdb1c8+i4brR08n/eQ1OfY1Ve789TwEn15f34Oog3wv55U4+lktpwUvG+w==",
   "notes": [
-    "Chuyển động lúc ngồi liền mạch: lấy và cất sổ, tháo nón, nằm nghỉ, đứng dậy",
-    "Các đoạn chiếu thẳng qua nhau, không còn khựng ở chỗ nối"
+    "Trợ lý đang đọc mà nói ngưng, thôi, dừng là im liền rồi nghe yêu cầu mới, khỏi bật rảnh tay",
+    "Gọi tên nhạy hơn, dạ liền; Cài đặt có khung Thử gọi để biết máy nghe ra chữ gì",
+    "Viết lại phần giới thiệu app"
   ]
 }
