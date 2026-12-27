@@ -1,13 +1,13 @@
 {
- "capNhat": "2026-12-27T05:45:40+07:00",
+ "capNhat": "2026-12-28T05:45:50+07:00",
  "so": null,
  "tin": [
   {
-   "ngay": "2026-12-25",
-   "tieuDe": "Triều cường vượt báo động 3, dễ ngập đến 28/12",
-   "tomTat": "Đỉnh triều cao nhất dự báo ngày 26/12, ở mức xấp xỉ đến cao hơn báo động 3 khoảng 12 cm. Vùng trũng, ven sông, cồn và cù lao có thể ngập 15–50 cm, sâu nhất từ 25 đến 27/12. Giờ nước lên cao ở Chợ Lách, Mỹ Thuận: 2:30–6:00 và 18:00–21:00, các ngày 25 đến 27/12. Kiểm tra đê bao, cống và đo mặn trước khi lấy nước.",
-   "nguon": "Đài Khí tượng Thủy văn tỉnh Vĩnh Long, tin số 66-2026/TTC",
-   "url": "https://github.com/Anlac200289/vuon-sau-rieng-app/blob/main/du-lieu/man.json"
+   "ngay": "2026-12-26",
+   "tieuDe": "Triều vượt báo động 3, nước giảm tiếp 28–30/12",
+   "tomTat": "Đến 7 giờ ngày 26/12, đỉnh triều đo được ở Trà Vinh 206 cm, Chợ Lách 200 cm, Mỹ Hóa 190 cm, cao hơn báo động 3 lần lượt 16, 10 và 15 cm. Vùng trũng, cồn, cù lao có thể ngập 15–55 cm đến 28/12, sâu nhất trong hai ngày 26 và 27/12.",
+   "nguon": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/trieu-cuong-tai-vinh-long-vuot-bao-dong-iii-nguy-co-ngap-sau-den-55cm-100261226130544938.htm"
   },
   {
    "ngay": "2026-12-23",
