@@ -1,12 +1,12 @@
 {
-  "code": 84,
-  "name": "11.5",
+  "code": 85,
+  "name": "11.6",
   "base": 47,
-  "file": "web-84.zip",
-  "sig": "FugfDK8VcSKnvxuFLZ9LeqVtEOD4AsiMJNPIxr5loV/ESgjFp8tOsQECOWLghI3oP+2N0Ew14yyzk3FhlBKRSgqeRs3yfZYsz4h/v6Dh5glVy9ng8iAxiUokyjYfESUcmHRkLh7BsHW0wkIyxlGNt+x+XAKdztKGuYkTChpFjaY+yip5H+Ioj7YIBuaLXtSlF2FGC2mlptF15ffLZqZkbAd9ci5qcPfDBKWUq8VQedsoZ0yDxv+KJrknw/zsNZda0BtRgVKSp0QKIPb1/YJcypno85jvKSFNz6kJWQ7ITbWAZdrjVMP2k87twx6UrQ1b8klHZl5kKWiTZEI+YKPECA==",
+  "file": "web-85.zip",
+  "sig": "lT3lgZqOHb8H+4tp3mD3/IxoakGGg2R3vLCYakwyABaVMlEYxAViU8dWkqa4SUrSLmphMX2Oagfb1XyBpo01Yew/1Tm9UYGN+m/QtTs7Ys0P/ooFD1rBcXsUA4EZt+WFSt6fmC6NyZImhByQZbGIBtlvmXnUA2uIPkuefvSd0+Ry1uQFfrBwRCRITpU2b+wT7BAgwQWAGKoI6KiFbU8+OzzQk7s6LZqpwCaWhw5ee5+2mXsiW6n/+6RcerqNb05yqkdjCTDdI8vEZROzwad4m3hJcjSVAoq29Ka3aCA2snWNUjNuiA4mB9dI5YKPiRHv6SRmgzOdGOTcJWRMGrOttg==",
   "notes": [
-    "Gọi tên trợ lý bằng bộ nghe nằm sẵn trong điện thoại: kêu “[tên] ơi”, “[tên] à”, “a lô [tên]” hoặc “[tên]” kèm câu lệnh là đứng dậy trả lời, không cần mạng, không tốn lượt Gemini",
-    "Lần đầu app tải bộ nghe tên về máy, 36 MB, chỉ một lần",
-    "Thoát app thì trợ lý vẫy tay chào tạm biệt, miệng khớp với tiếng; tắt được trong Cài đặt"
+    "Gọi tên nhạy hơn: nhận cả giọng nhỏ và gọi từ xa, gọi được ngay sau khi vừa nói chuyện khác",
+    "Khung trò chuyện đang mở mà không ai nói thì kêu tên cũng nghe",
+    "Cài đặt, mục Gọi tên: có dòng tình trạng cho biết bộ nghe và micro đang ra sao"
   ]
 }
