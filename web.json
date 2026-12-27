@@ -1,12 +1,11 @@
 {
-  "code": 78,
-  "name": "10.9",
+  "code": 79,
+  "name": "11.0",
   "base": 47,
-  "file": "web-78.zip",
-  "sig": "Bx6MQ0KonvEHjsZ3ewe0FAEgkhv+3NFcQofQyRCdA71Wj2r0MewLD5psmpQdjUqjZt7e4UHVKyqwdMONm7cm3/h0ooBV2CIec7Rc0kghCBZlJbP2jRfm05n/fMXUB2SZm9nVdx4Mf5QmD2eIFuHOvthVOOtI95fzOQJMQRAtruJTE27ZCSbE2H4+8tOCVaJvdTwCD8PopJsKk/MyGnAPnbf5iKCP61JPO2lH1HFvd/uAfOpFZssfLFOhaGXj3BUhW9dGqYuH26QyjT9kqyY98rT1RyaydrAbnZ8Ic9/koQ931O8I91kewr3cl2srnebdDMfNxv9S/odmvvSXwaeCrw==",
+  "file": "web-79.zip",
+  "sig": "ap52Ysx8wMkRhsnaDspRm4AFNF/joBD2v8RroDafmuuwPg7RDvog/bRkOj2+fZxPVKMpUrPZM5f5l/5pJwi4DryebleF6u0BhbleZt4IJjjMq9KmUXRA1kUbWD6JHgmredu5epiAFGnx5Z0KI3ow6flaOrl0PgHZLfDqIOa0v7yVHkwIFk2SrLSAoIqZWJnzqdMPSKzZIDiz4kQxbleJtkxtogfzXtpIY4ZAXrSFJhagD6fwTcT48SCj2qp1YVFvQqDUGOgfPhYjzRYdw4TOEtutl6hEqVrCGyAhrt8GG0d0tVL5Cozl5ClQ2Du5KWCbMMdm9mbtz7NStb4BnNFQwg==",
   "notes": [
-    "Đọc tài liệu có nút Tạm ngưng. Cập nhật app xong thì tự đọc tiếp.",
-    "Thẻ độ mặn ở trang chủ ghi rõ ngày, kỳ dự báo, ngày bản tin và ngày có bản mới.",
-    "Nhân viên đổi dáng lúc ngồi liền mạch hơn, người không còn phồng to thu nhỏ."
+    "Nhân viên cất sổ xong là lấy nón nằm ngang luôn, bỏ khúc ngả lùi ra sau.",
+    "Cái nón không còn bị cắt mép lúc hạ xuống."
   ]
 }
