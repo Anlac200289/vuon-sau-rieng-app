@@ -1,12 +1,12 @@
 {
-  "code": 80,
-  "name": "11.1",
+  "code": 81,
+  "name": "11.2",
   "base": 47,
-  "file": "web-80.zip",
-  "sig": "DFIRR3QlYiAk1WA/nmIUt0MUR+qn+FOuuK5Lb2DifWVF0DsNdA0Ex78bWGknRgB8YxvnWnuBwNZ+jTvfqJUFTTSUE4W3ailzR706K2xoJZDOGNJ3HbNxV1vyDe+Mv96EiNGilBIw752quFYdf4MMO92IUNWwUvgtFhJrnWXLqJFpQLWSFKaNFHYDIOg4ZJWMhmsFJQG8bEoZ/QecVgknDCCIypQj1OhZP/Hzi4fvL5PIHzPrdaNLmvDiuubx9u9vdOGEOCJHQiHyeQ/aQew/Tjj1Hc3tM4U4G/ZnJFa1CgUCO81lOc8YZlV4UVMmFB7yisC2lttDECmdrSEiMSJpvw==",
+  "file": "web-81.zip",
+  "sig": "pzJA/ltuUforx93RQ8OHTIJ4XX0Gqk/UbK/QaVqHtBG6OVlSHS0O3pcutNObn7/nOqhItM7rT+Sz2ZsI1IVLTF6LGalkCVrXs+sqyaVj+yPMvYqcnVkjfDp3EMWiNt5Pagv7OxaD3+rt/0uqQgXAX1Y30UIuzPhlTMOlYPrbedj477lrZruYWIh24SyXc/BJO22lEKyVN0bSFLnyi7hqafbjNchGr3l0ir4qIDpEMZBFcXcWTvjAtvXb7xz9nhWzCIW+kPP+HdprSnMsB2HD/ZsexQL1D04AAGIYa2sA49BRrZwbOGEKrY29OFRumz+wP7GnbjGaxleVReedlpVuig==",
   "notes": [
-    "Bấm vào trợ lý là bắt đầu cuộc trò chuyện mới, không còn đọc lại câu cũ",
-    "Trợ lý không còn tự nghe tiếng của chính mình rồi mở khung",
-    "Đang nằm mà được gọi thì từ từ ngồi dậy, đứng lên, cười và vẫy chào"
+    "Mở nhạc, video ngay trong khung trò chuyện, không cần cài đặt",
+    "Chia sẻ bài từ YouTube qua là phát trong khung, lần sau gọi tên là có",
+    "Gọi tên trợ lý nghe chắc hơn, micro kẹt thì tự mở lại"
   ]
 }
