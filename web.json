@@ -1,12 +1,12 @@
 {
-  "code": 83,
-  "name": "11.4",
+  "code": 84,
+  "name": "11.5",
   "base": 47,
-  "file": "web-83.zip",
-  "sig": "hdr8jGmWHXfNp6uQUOR4t4e6kGR2bIJNZgZmLb44S/6SUN5YKV714UPV4dGzhc8Ece6thCkiGHLtkGABvHn9dz51jrGeJllI3sa961vbEJ99jSQJzQN6BCxk4SfOYS0jy7xH9SSuQ6+QGAGo8vIkarxLUtUvNazDH88s8z3NNL8RKFuH0j6Mxv9nJvvnX25/ulfHwDUuUn66k1pyPhxUo0fW9taupuDbYQyH5OJqIikuz0rFc4ad4oRcZH7XWhHXGqX8ZOIo6k4LFQD95MdQ49kzKS2vvdb1c8+i4brR08n/eQ1OfY1Ve789TwEn15f34Oog3wv55U4+lktpwUvG+w==",
+  "file": "web-84.zip",
+  "sig": "FugfDK8VcSKnvxuFLZ9LeqVtEOD4AsiMJNPIxr5loV/ESgjFp8tOsQECOWLghI3oP+2N0Ew14yyzk3FhlBKRSgqeRs3yfZYsz4h/v6Dh5glVy9ng8iAxiUokyjYfESUcmHRkLh7BsHW0wkIyxlGNt+x+XAKdztKGuYkTChpFjaY+yip5H+Ioj7YIBuaLXtSlF2FGC2mlptF15ffLZqZkbAd9ci5qcPfDBKWUq8VQedsoZ0yDxv+KJrknw/zsNZda0BtRgVKSp0QKIPb1/YJcypno85jvKSFNz6kJWQ7ITbWAZdrjVMP2k87twx6UrQ1b8klHZl5kKWiTZEI+YKPECA==",
   "notes": [
-    "Trợ lý đang đọc mà nói ngưng, thôi, dừng là im liền rồi nghe yêu cầu mới, khỏi bật rảnh tay",
-    "Gọi tên nhạy hơn, dạ liền; Cài đặt có khung Thử gọi để biết máy nghe ra chữ gì",
-    "Viết lại phần giới thiệu app"
+    "Gọi tên trợ lý bằng bộ nghe nằm sẵn trong điện thoại: kêu “[tên] ơi”, “[tên] à”, “a lô [tên]” hoặc “[tên]” kèm câu lệnh là đứng dậy trả lời, không cần mạng, không tốn lượt Gemini",
+    "Lần đầu app tải bộ nghe tên về máy, 36 MB, chỉ một lần",
+    "Thoát app thì trợ lý vẫy tay chào tạm biệt, miệng khớp với tiếng; tắt được trong Cài đặt"
   ]
 }
