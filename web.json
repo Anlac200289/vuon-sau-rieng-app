@@ -1,12 +1,13 @@
 {
-  "code": 75,
-  "name": "10.6",
+  "code": 76,
+  "name": "10.7",
   "base": 47,
-  "file": "web-75.zip",
-  "sig": "Kx2vXcDUPJfh0mToGEd9acPpWMXjGUuYdhyWrjVJ0bIFEz4eaBR+jf+ABGHwQfo5LX4RVW8GKDLZ57DiqwjOM8m5LuCD1ugNJ/zgpVb6yYSfIA1tVNfqT3cOYeBiuyP7fLy3QhKIjnz0a3TSuIqqZ6lG62D//YjKfq+8KFE4sf1CWY95h6LiK4Zv2x0csqrQxwTvZFWjS0fO4CdwtmCNtUd0fp2TLLCz1L2JJfJcwJL5YwrTja+GTdi6/yVZr3lcA9oY/7mCG6rYPJYdZftvPAUgf9zFT5RcJeo8nuCXlFC+OqA0r1qNu3GXHOPTUYYTXVQftNOTZPh2yjnRM/RfDA==",
+  "file": "web-76.zip",
+  "sig": "oN5Lfg8n7QNO2CWkJDUHAA8N+MO1vZmwtpnwfPdTdrniwGjErxAvBOWCTUaJ0qrPDtPJEOlPBLZIS5VtjKx6L5V3tISubrENxZm3ALTWBESn7DiMkhQafc9TXNIrScA/xdQsubqcPgBWM3PP0uv79cFQuLUJZFMxyIQCdQWZA68DGLLFivcCPb4pxZ6S2BU7sIPqXyYt/Rpb2wriH+vkSTyDpO/zXa7xLNSOb5rS0vNpBWeFaRcC1LxZRV6ZFv18od3TEOwql5RRyb0RkGqW7cTgvlCSfVNFjEOClvTmIlEFLFG1J5QM+BW5IjzsxixdWXHI2TFZ8EMsCaJWddWcfg==",
   "notes": [
-    "Lúc chờ, cô trợ lý ngồi hái hoa lải cánh, lấy sổ tay ra ghi, rồi mệt thì bỏ nón nằm ngủ",
-    "Có hai kiểu ngồi xuống hái hoa thay phiên nhau, nét mặt lúc buồn, lúc cười, lúc nghĩ ngợi",
-    "Bấm vào hoặc gọi tên là ngồi dậy đội nón hớn hở, đứng lên rồi mới mở khung trò chuyện"
+    "Đang đọc lại bài cũ vẫn cập nhật được, trang chủ không còn hiện thẻ Đọc lại",
+    "Nói tắt cuộc trò chuyện thì chỉ đóng khung, nói tắt app mới thoát app",
+    "Tải bản mới bị đứng thì app báo, có thêm nút Tải bằng trình duyệt",
+    "Cô trợ lý lấy sổ, ghi chép và nằm xuống liền dáng, hết phình người"
   ]
 }
