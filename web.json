@@ -1,12 +1,12 @@
 {
-  "code": 77,
-  "name": "10.8",
+  "code": 78,
+  "name": "10.9",
   "base": 47,
-  "file": "web-77.zip",
-  "sig": "oVgjtDmA1quv+bnVEbVhrt9Qx8JFlPefWQkKqq0wnQt9/IHVDeoQcbgpjbgtaHKi0TEYaCvFncju6BOg6dLV2B+MpfiCCaffhkcyfFrL54dSWUoDVXEPMiJPvogJRyzxBaImq0dRP/h0Kcgy6gawdb/qahqGmKuTL0bUAj7jHY9r2rX9SkzVFMJRPq+vJcRATb5C9lPYL3EoXtQQZkQRyfueQH/asjnvV4B8jrbv9c7oVPxCWIViFX2TzSxdCy1yfmOuBDfkSavw/+D6YOcFb4f3XyoaDE4UTQJ8AaGGeM0gKJDs0YGsgcfqTjNfpAZDWTjvPA3/ux7ipToVCtX6rg==",
+  "file": "web-78.zip",
+  "sig": "Bx6MQ0KonvEHjsZ3ewe0FAEgkhv+3NFcQofQyRCdA71Wj2r0MewLD5psmpQdjUqjZt7e4UHVKyqwdMONm7cm3/h0ooBV2CIec7Rc0kghCBZlJbP2jRfm05n/fMXUB2SZm9nVdx4Mf5QmD2eIFuHOvthVOOtI95fzOQJMQRAtruJTE27ZCSbE2H4+8tOCVaJvdTwCD8PopJsKk/MyGnAPnbf5iKCP61JPO2lH1HFvd/uAfOpFZssfLFOhaGXj3BUhW9dGqYuH26QyjT9kqyY98rT1RyaydrAbnZ8Ic9/koQ931O8I91kewr3cl2srnebdDMfNxv9S/odmvvSXwaeCrw==",
   "notes": [
-    "Cô trợ lý ghi sổ xong thì đặt sổ xuống, bỏ nón để qua bên rồi nằm nghiêng nghỉ, các động tác nối liền nhau",
-    "Được gọi lúc đang nằm thì bật dậy, chụp nón đội lên, vẫy chào rồi khung trò chuyện mới mở",
-    "Nằm sát mép màn hình thì tự nhích vô, không bị cắt hình"
+    "Đọc tài liệu có nút Tạm ngưng. Cập nhật app xong thì tự đọc tiếp.",
+    "Thẻ độ mặn ở trang chủ ghi rõ ngày, kỳ dự báo, ngày bản tin và ngày có bản mới.",
+    "Nhân viên đổi dáng lúc ngồi liền mạch hơn, người không còn phồng to thu nhỏ."
   ]
 }
