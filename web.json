@@ -1,12 +1,12 @@
 {
-  "code": 88,
-  "name": "11.9",
+  "code": 89,
+  "name": "12.0",
   "base": 47,
-  "file": "web-88.zip",
-  "sig": "pOzrkGe2IeBoVX55fXH3/YnN8myu4Wy7/XCgx3dhkr3DpDm3hlPN5029U4q0b7K1nr5EArb2jgqb4bWjzWnl8AcYwIFdu9MsYRGV+WhSbCkQAkO+5XE1sbDJ/G7hk8qNQNwBBeUrfZDxjwUhe7cU6G5wKF4NEOr3CskZLbk0+BMZLqX18i8CgctK4pljxNlGn90l7KvjixBQl7DgQnmf7J2lqY43W+hLZgK+8Rj7typmXPqej8fPLY8ZX4L9675f/08LwfmG652Nhr1vpTy9Z6LdpNPNnmnxCDdklHouT+6PGTp46rfKjybPteP5Iah/lNsRkv29htgSb8SUA9RVHQ==",
+  "file": "web-89.zip",
+  "sig": "XgO9P9WEK5nzXwUvqtG+FR2OfXYN66IczFpnX3sQQ7QjEV7Z0f7n0OmMVvQkJQXj3BUvg0XmyvsVCTHFWRH9CPTH0qHXU/+i/Mk0pMnQM6rrxKYSZJDX5LAUvg1d6r5MOoSoudCxwFcXzSlS9H+Rq0PYIIk9tpplgs7oxuWZ9KN9rxcIJR85KvPCK+66oIkuN0fx3sieC30LLHgmmqhqRV0rb52YDskYCI2IXt2A3o/InLqRTnmef8kr6OTuGfJoRhdPs3kF/ElXiTHEaL4Uy/1LpAkHY9S/AuuZnqLvp1CZuL797DC3JkSyPh/YawR2q3vqXMPEwjGaF//457QMug==",
   "notes": [
-    "Trợ lý không còn lấy lời của chính mình làm lời bạn nói.",
-    "Đang đọc không bị mất tiếng giữa chừng hay tự nhảy sang chuyện khác.",
-    "Muốn chen ngang lúc trợ lý đang đọc: nói ngưng, thôi, dừng hoặc kêu tên."
+    "Thêm 20 câu thu sẵn giọng Mỹ Duyên: mất mạng hoặc hết lượt Gemini thì trợ lý vẫn nói bằng giọng người trẻ, không phải giọng máy",
+    "Cảnh báo mặn, thuốc cấm, ngày cách ly, mưa, gió, triều cường và cấp cứu có câu nói sẵn, số liệu được đọc tiếp phía sau",
+    "Hỏi lúc mất mạng thì trợ lý báo ngay, có mạng lại thì tự trả lời tiếp"
   ]
 }
