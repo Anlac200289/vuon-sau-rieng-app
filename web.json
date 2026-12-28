@@ -1,12 +1,11 @@
 {
-  "code": 85,
-  "name": "11.6",
+  "code": 86,
+  "name": "11.7",
   "base": 47,
-  "file": "web-85.zip",
-  "sig": "lT3lgZqOHb8H+4tp3mD3/IxoakGGg2R3vLCYakwyABaVMlEYxAViU8dWkqa4SUrSLmphMX2Oagfb1XyBpo01Yew/1Tm9UYGN+m/QtTs7Ys0P/ooFD1rBcXsUA4EZt+WFSt6fmC6NyZImhByQZbGIBtlvmXnUA2uIPkuefvSd0+Ry1uQFfrBwRCRITpU2b+wT7BAgwQWAGKoI6KiFbU8+OzzQk7s6LZqpwCaWhw5ee5+2mXsiW6n/+6RcerqNb05yqkdjCTDdI8vEZROzwad4m3hJcjSVAoq29Ka3aCA2snWNUjNuiA4mB9dI5YKPiRHv6SRmgzOdGOTcJWRMGrOttg==",
+  "file": "web-86.zip",
+  "sig": "I3G+apYWKqqQsf9D6uqXuXCF67+SAEnFBl24Wtp1413nlyrcaSrS49HnW16S1vBPsnjaZRJYe65f6jx6vwiSDO7+JzsYM1+TurA89sS2bheL1/wbG12MGfe6gb0juftrMyR2bKP/b4dBIrZiWnzOzOHh9LQgTjc7cxjTiPzP2fX1dygdtg479lUeEMzyQZxLdf6jmU+8PwXS1lOy9cqpfvPWQbxvl9WgdI05dLnkOXqRUObyn21xX2De8WprfipprVWJjDK8WfOOq2tpYXGgvobQngcdsUdAtjOnM7DWhSvmoN43iNQJqAqAX89LBS2pNdgswndovSyDSDdPOTNxoQ==",
   "notes": [
-    "Gọi tên nhạy hơn: nhận cả giọng nhỏ và gọi từ xa, gọi được ngay sau khi vừa nói chuyện khác",
-    "Khung trò chuyện đang mở mà không ai nói thì kêu tên cũng nghe",
-    "Cài đặt, mục Gọi tên: có dòng tình trạng cho biết bộ nghe và micro đang ra sao"
+    "Bỏ đoạn hoạt hình chào khi thoát app, vuốt ra là thoát liền",
+    "Cập nhật số đo mặn sáng 28/12"
   ]
 }
