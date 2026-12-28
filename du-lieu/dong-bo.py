@@ -26,7 +26,9 @@ try:
     if (N / "data.json").exists():
         a, b = doc(N / "data.json")["banTin"][0], doc(D / "man.json")["banTin"][0]
         moi = {**a, "banDo": a.get("banDo") or b.get("banDo") or []}
-        if moi["phat"] >= b["phat"] and moi != b:
+        # Cùng bản tin thì chỉ nhận khi số đo không cũ hơn, kẻo đè mất số vừa cập nhật.
+        do = lambda x: (x["phat"], (x.get("doDen") or {}).get("ngay", ""))
+        if do(moi) >= do(b) and moi != b:
             for f in BAN_DO:
                 p = N / f
                 if p.exists() and p.read_bytes()[8:12] == b"WEBP" and p.read_bytes() != cu[f]:
