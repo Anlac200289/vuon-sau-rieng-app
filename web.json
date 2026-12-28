@@ -1,12 +1,14 @@
 {
-  "code": 89,
-  "name": "12.0",
+  "code": 90,
+  "name": "12.1",
   "base": 47,
-  "file": "web-89.zip",
-  "sig": "XgO9P9WEK5nzXwUvqtG+FR2OfXYN66IczFpnX3sQQ7QjEV7Z0f7n0OmMVvQkJQXj3BUvg0XmyvsVCTHFWRH9CPTH0qHXU/+i/Mk0pMnQM6rrxKYSZJDX5LAUvg1d6r5MOoSoudCxwFcXzSlS9H+Rq0PYIIk9tpplgs7oxuWZ9KN9rxcIJR85KvPCK+66oIkuN0fx3sieC30LLHgmmqhqRV0rb52YDskYCI2IXt2A3o/InLqRTnmef8kr6OTuGfJoRhdPs3kF/ElXiTHEaL4Uy/1LpAkHY9S/AuuZnqLvp1CZuL797DC3JkSyPh/YawR2q3vqXMPEwjGaF//457QMug==",
+  "file": "web-90.zip",
+  "sig": "L5n1ZyJFaS1dWMh3cq9wiaHhgKYrrPMeBBU/Tgro5JtFpO6Q/61FHGXgj/H5zmC3dA4p2dtOh8uK/YqAVN0RkUbCLeGPt9DLQWseFM+gc9ikh3pV+Do7Ui2aXxCvzHaqVROMYfjtNM/i01fQF1520NHBv2b0rEW5BEFrkEYsiAbhhR63nBFA3xCs7IKUhwCu6T9OtgF4hWL863o+p/NEoRHKz6VtI650CgIwChqR66GT8KXAM+ujx01UidmcUFm0jTc24EaldKWVYvj7l1JsXIaokhE9NYBx30npeFpFLyJQwi31nnPLqZ7ff68rqthUj7o+vRcSARMeyspvAJmFiQ==",
   "notes": [
-    "Thêm 20 câu thu sẵn giọng Mỹ Duyên: mất mạng hoặc hết lượt Gemini thì trợ lý vẫn nói bằng giọng người trẻ, không phải giọng máy",
-    "Cảnh báo mặn, thuốc cấm, ngày cách ly, mưa, gió, triều cường và cấp cứu có câu nói sẵn, số liệu được đọc tiếp phía sau",
-    "Hỏi lúc mất mạng thì trợ lý báo ngay, có mạng lại thì tự trả lời tiếp"
+    "Trợ lý cử động mượt hơn, thêm động tác tay và gật đầu theo lời nói",
+    "Ghi phân thuốc: chọn nhiều thuốc, nhiều hình một lần, chụp nhiều lần trong cùng một ghi chú",
+    "Cài đặt có tab Nhân viên ảo riêng",
+    "Hỏi kiểu \"phun thuốc được hả\" thì trả lời, không ghi vào nhật ký",
+    "Không gộp nhầm hai loại phân thuốc chỉ khác số trong tên"
   ]
 }
