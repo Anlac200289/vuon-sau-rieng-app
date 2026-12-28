@@ -1,12 +1,12 @@
 {
-  "code": 87,
-  "name": "11.8",
+  "code": 88,
+  "name": "11.9",
   "base": 47,
-  "file": "web-87.zip",
-  "sig": "IHXyazcg19A7RZyHhLKiwKJXK9L88Wvr7ljB/aTc1/e3v594RNbZiV7mkn6M7HUoOCp0kYbEuAzcyAFdY1evdlUJcupNmatM77dsi1+VRu/j873RoZ4cq7s2U1GNM5QjT7P8jtjDE1SDojcigWwUArwCCz53X40jaetZSxIkRUJ6ob8ROR1SSgX7lJoS3uUAUHOg23iVnOwq6jCSGV6/CQWmvD/80GDUmKGRtADLHkSEnZ5H4u1u3+q36HxidtmD/03DhSv/KARzfmQnXVyRfK5ndCaVkPb14UlAkp5zeYtn1knvrT7TlXkyMprCW/ljie3mL36TwgHnBBreiG9yvg==",
+  "file": "web-88.zip",
+  "sig": "pOzrkGe2IeBoVX55fXH3/YnN8myu4Wy7/XCgx3dhkr3DpDm3hlPN5029U4q0b7K1nr5EArb2jgqb4bWjzWnl8AcYwIFdu9MsYRGV+WhSbCkQAkO+5XE1sbDJ/G7hk8qNQNwBBeUrfZDxjwUhe7cU6G5wKF4NEOr3CskZLbk0+BMZLqX18i8CgctK4pljxNlGn90l7KvjixBQl7DgQnmf7J2lqY43W+hLZgK+8Rj7typmXPqej8fPLY8ZX4L9675f/08LwfmG652Nhr1vpTy9Z6LdpNPNnmnxCDdklHouT+6PGTp46rfKjybPteP5Iah/lNsRkv29htgSb8SUA9RVHQ==",
   "notes": [
-    "Kho có sẵn tăng từ 35 lên 80 bài: chọn giống, đất, mật độ, tưới, bón, tỉa cành, sâu bệnh, thu hoạch, truy xuất.",
-    "Ảnh tài liệu và file bạn đưa vào là tài liệu gốc: app lấy ý chính ở đó, so với nguồn khác rồi mới trả lời.",
-    "Kiến thức có nút Xuất riêng Kiến thức: ra file chữ để đọc, hoặc file để nhập vào máy khác."
+    "Trợ lý không còn lấy lời của chính mình làm lời bạn nói.",
+    "Đang đọc không bị mất tiếng giữa chừng hay tự nhảy sang chuyện khác.",
+    "Muốn chen ngang lúc trợ lý đang đọc: nói ngưng, thôi, dừng hoặc kêu tên."
   ]
 }
