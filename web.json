@@ -1,14 +1,13 @@
 {
-  "code": 90,
-  "name": "12.1",
+  "code": 91,
+  "name": "12.2",
   "base": 47,
-  "file": "web-90.zip",
-  "sig": "L5n1ZyJFaS1dWMh3cq9wiaHhgKYrrPMeBBU/Tgro5JtFpO6Q/61FHGXgj/H5zmC3dA4p2dtOh8uK/YqAVN0RkUbCLeGPt9DLQWseFM+gc9ikh3pV+Do7Ui2aXxCvzHaqVROMYfjtNM/i01fQF1520NHBv2b0rEW5BEFrkEYsiAbhhR63nBFA3xCs7IKUhwCu6T9OtgF4hWL863o+p/NEoRHKz6VtI650CgIwChqR66GT8KXAM+ujx01UidmcUFm0jTc24EaldKWVYvj7l1JsXIaokhE9NYBx30npeFpFLyJQwi31nnPLqZ7ff68rqthUj7o+vRcSARMeyspvAJmFiQ==",
+  "file": "web-91.zip",
+  "sig": "jy2l2TB93nLLSE4X6cNk9OpKfvRyO5y8P+6KrLiW71FvEzKD8hvwsjCElIrOz4c9Dy7bNQmgVZNFvbFSKRoM2IsQx6q6UIVsxHnAxU8/JTJlGmTd+ZWRo6Ms0wxpJ+Bg7weObHitEIxM6679umDbYzbDImDyxgZk9qpFfvH3Uvjgffv5lqbMH/FJrpLHWyWoVdwEy8E66lFVU0LaLwL5j716UKBFY2j7JqayT0z9mF0U/JD38I8pJzzcBKqA+tPwOpRyRwRMnyBjFNiHEFay0YNO1Y0jPm0+Gu0IBSuCyYixEfrjfbgGWS4s2jx90oTCINgaoM00zkDXdnEfNQ5ikg==",
   "notes": [
-    "Trợ lý cử động mượt hơn, thêm động tác tay và gật đầu theo lời nói",
-    "Ghi phân thuốc: chọn nhiều thuốc, nhiều hình một lần, chụp nhiều lần trong cùng một ghi chú",
-    "Cài đặt có tab Nhân viên ảo riêng",
-    "Hỏi kiểu \"phun thuốc được hả\" thì trả lời, không ghi vào nhật ký",
-    "Không gộp nhầm hai loại phân thuốc chỉ khác số trong tên"
+    "Trợ lý có thêm động tác: gật đầu lắng nghe, chống cằm suy nghĩ, giải thích từng bước",
+    "Có bảng kết quả thì trợ lý đưa tay chỉ, làm xong việc thì đưa ngón cái, nghe chưa rõ thì đưa tay lên tai",
+    "Nghĩ xong là hạ tay và nói liền, đổi điệu bộ khi nói lâu",
+    "Sửa lỗi nhân vật có lúc đứng khựng khi chuyển động tác"
   ]
 }
