@@ -1,13 +1,13 @@
 {
-  "code": 93,
-  "name": "12.4",
+  "code": 94,
+  "name": "12.5",
   "base": 47,
-  "file": "web-93.zip",
-  "sig": "EkuNZpFo5BqL1bpMHUdd3MmAwi6NbX/zzPwQzhbLq1MZlgxyZi4DGF/aBZiCyg8woz0j1JU862TSoV0MY0R6MFJV293okzjGFLdmZwcx32dVt+sNCsuDTwVInOXLdy37lulhLJGQYCUMAKtuftdf94Gi2WqV18+dwcvOUw8tWVq+Bgm/9x+dZ0SAGi9mKAlRc/wKRhfYXwA0b0BmYl+Wiv0N6fE10ovY9LjhPfrOuQoLTwb651KgevAKymk3Etw2mFFyRx1zcDMnufUfEMknE9/KKVtg+tRE/JF/P1iI80exGlomat4k9lUdKhHPNgw64NjIcayekR5MXCKVN9TELw==",
+  "file": "web-94.zip",
+  "sig": "meHmrXMsPB9HY8RB75OqbEgO8pIhb6HeE4VIj5/a3bFmHlAeZk5mBD7V10XFQPVs3r4zoUcvI6o1ZyLo7G/VwW0XiBWL3ndaXiVdwq9VDYHdX1lCVa88ysWRIjraTl/Ft2fhqnt8owQcDFV31klyRfQjJw1l9ZIDHsBunbrJ90aewNKIJbBttF3he/QFnFstcVfhoNnkFD886JAYjXBBEwrBvD31vBRmLJxFVfHpr+gkmjEScJADV0pUVH2YQ5qVP8A499ETNAOruWYNBd8+QwkpJyQO/aTLOsWkbniBfACMLJeFYLkR5z1wmV9M3xDLZTNuBKW6wvkaR1exO/BtwQ==",
   "notes": [
-    "Trợ lý đang nghe mà kêu tên thì dạ liền, không coi cái tên là câu hỏi nữa",
-    "Nghe ra tên giống lạ thì hỏi lại, không đọc giá bừa",
-    "Hỏi giá được mọi giống đang có số: Ri6, Thái, Musang King và các giống khác",
-    "Nói câu dài không bị cắt ngang lúc mạng chậm"
+    "Kêu tên ở trang chủ ăn hơn khi micro vào nhỏ hoặc có người nói phía sau",
+    "Micro vào nhỏ quá thì app tự đổi kiểu mở micro",
+    "Vừa mở app kêu liền vẫn giữ được câu gọi",
+    "Kêu không ăn mà bấm vào nhân vật thì app nói lý do"
   ]
 }
