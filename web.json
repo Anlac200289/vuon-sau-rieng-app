@@ -1,12 +1,13 @@
 {
-  "code": 97,
-  "name": "12.8",
+  "code": 98,
+  "name": "12.9",
   "base": 47,
-  "file": "web-97.zip",
-  "sig": "f3SePjDltJZdMxlssKpdlgqK4oPW6PsL3gLbwZQzFdbhWO3234Lfa88r7zIehVQqVdObGHHiDWnhzhjK9smeaeIEbUkdRr8ZBG/INT87f7rUty464w/vqldOCi1qM8ikap6O56bKFzC0bJngD5O5ACc7Hy6HwCxr8kZyu4BLqDiA/+dD4vXZI9v6OR9695UAiNWjsVTuLkbPQc32BcqRDCDGgRfcT4C+JF1Tx9cjxiMVk3ZoQTxYXM/vtUXXofwGggmk4sdGul1N4/v24cPptqHuClNvx1QHZML1T2X6AGNnTGPRB10ENWzZhxFz5wJJiZAIfVM4TSisHwU1iEOEkw==",
+  "file": "web-98.zip",
+  "sig": "kWKt5X8fx524/7nTDIa2cCr31lSMGeAU2XdHlkkabpZ8RNjt5Jssit72Usyb15UU6wo+vHItk7wiEFRAjyMkxlOeNYVl/1M4D2frpdnIrRBdYRxloEUhCTgy3/G1gEABb7ptJHIXq6Iwu7gJlt8RyKKGaivSNYMqy3t+Umuy99Ejd05DhJC+twRaYgYccpB2Stqt792r/BOIJkJtkKo5gcdfyuOZ/kzS7QIb0GDTv3K5Z/jxVoqvCpA+kb2K9A7v5xBWiFWPxnuEiPLU0ALMQd9OOkL+k8DIcexqcXG2snbaCSvPHs6+zfcMWsFmV0GiDicZBWzYuvLOVMlUpzL4RQ==",
   "notes": [
-    "Trợ lý bớt tự bật: tiếng ho, tiếng động và câu nói chuyện có chữ nhân viên, trợ lý không còn bị nhầm là gọi",
-    "Nút Nghe đọc bài này trong tài liệu: đọc bằng giọng của điện thoại, không tốn lượt Gemini, không cần mạng",
-    "Tài liệu đọc xong không còn nhảy ra che khung trò chuyện hay cắt ngang video, chỉ báo để bấm xem khi rảnh"
+    "Tạo tài khoản, đăng nhập bằng email hoặc Google, quên mật khẩu. Không đăng nhập vẫn dùng app như cũ",
+    "Sổ thuốc và nhật ký đi theo tài khoản, đổi điện thoại không mất, chỉ mình tài khoản đó xem được",
+    "Chia sẻ kiến thức cho cộng đồng, bài được duyệt mới hiện",
+    "Vào Cài đặt, bấm Đăng nhập hoặc tạo tài khoản"
   ]
 }
