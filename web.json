@@ -1,13 +1,14 @@
 {
-  "code": 94,
-  "name": "12.5",
+  "code": 95,
+  "name": "12.6",
   "base": 47,
-  "file": "web-94.zip",
-  "sig": "meHmrXMsPB9HY8RB75OqbEgO8pIhb6HeE4VIj5/a3bFmHlAeZk5mBD7V10XFQPVs3r4zoUcvI6o1ZyLo7G/VwW0XiBWL3ndaXiVdwq9VDYHdX1lCVa88ysWRIjraTl/Ft2fhqnt8owQcDFV31klyRfQjJw1l9ZIDHsBunbrJ90aewNKIJbBttF3he/QFnFstcVfhoNnkFD886JAYjXBBEwrBvD31vBRmLJxFVfHpr+gkmjEScJADV0pUVH2YQ5qVP8A499ETNAOruWYNBd8+QwkpJyQO/aTLOsWkbniBfACMLJeFYLkR5z1wmV9M3xDLZTNuBKW6wvkaR1exO/BtwQ==",
+  "file": "web-95.zip",
+  "sig": "KKnd+buG8ilizbFlY1QRZuP8G5LSxLFYeqJkdsPz6NHGg5QWpuiTdQ0vQ/DXYxIZsGV5hK3r7tykMirbcKSqw2R+1QTCKYTf4nJniib2x8PUPZj/Y8lpK4eEkRNC8CRWSuCH7OZyYtdBLtDMIRCp9s2rOXPrs9V1TzLCHKMfzxeQ0uRO1O/jN/cBHkFnZGmvJzboo3gnSxacacUtCzAI617bkyw2E7FPMjnDAoqb3yqwMRbjs0S9uXxSqv19RomMXxdT2D0dm/wE2vo0jUT2uHOuSqMc8Cew1OoI0TaVk5FwC7SPG5Hn7r3WrBi/MIhgz+uDued/UBAE95cY1rR8Ug==",
   "notes": [
-    "Kêu tên ở trang chủ ăn hơn khi micro vào nhỏ hoặc có người nói phía sau",
-    "Micro vào nhỏ quá thì app tự đổi kiểu mở micro",
-    "Vừa mở app kêu liền vẫn giữ được câu gọi",
-    "Kêu không ăn mà bấm vào nhân vật thì app nói lý do"
+    "Trợ lý trả lời nhanh hơn khi mạng yếu, chờ lâu thì có báo",
+    "Tắt trò chuyện là bỏ luôn câu đang hỏi, không trả lời muộn nữa",
+    "Đọc trọn câu, đọc đúng số, ngày giờ và đơn vị",
+    "Ngồi xuống, đứng lên mượt hơn",
+    "Hỏi giờ nước lớn thì đáp theo bản tin triều, không có thì nói chưa có"
   ]
 }
