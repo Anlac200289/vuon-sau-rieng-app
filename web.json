@@ -1,14 +1,14 @@
 {
-  "code": 95,
-  "name": "12.6",
+  "code": 96,
+  "name": "12.7",
   "base": 47,
-  "file": "web-95.zip",
-  "sig": "KKnd+buG8ilizbFlY1QRZuP8G5LSxLFYeqJkdsPz6NHGg5QWpuiTdQ0vQ/DXYxIZsGV5hK3r7tykMirbcKSqw2R+1QTCKYTf4nJniib2x8PUPZj/Y8lpK4eEkRNC8CRWSuCH7OZyYtdBLtDMIRCp9s2rOXPrs9V1TzLCHKMfzxeQ0uRO1O/jN/cBHkFnZGmvJzboo3gnSxacacUtCzAI617bkyw2E7FPMjnDAoqb3yqwMRbjs0S9uXxSqv19RomMXxdT2D0dm/wE2vo0jUT2uHOuSqMc8Cew1OoI0TaVk5FwC7SPG5Hn7r3WrBi/MIhgz+uDued/UBAE95cY1rR8Ug==",
+  "file": "web-96.zip",
+  "sig": "ZJlj0SuIkyHVOvQcWKzdzZ/vMbqMQAS6oW5QpBiW6/x/uxJ+ELdGBFUYz4Unz4AvdVRXjzPIC20k8GIJUc+jW9MlZf5VDV9tQX9llsKKcEJg3u8jGlMUmHMGKV+ctsRKaaL1ZJ5wvvmt1YlzRAIFxlowXO+ycCYdPlXdlDSrdHU6sOhPyHuWlwvN1gVlhJQgjpChMZIOBN+whf6mKU+YwDuOmEOhs2AU4H3hslN78k28qsKVNcA863oX02ZtHIA204RscEZ1GYt375d1TsAVm/DzlXEPp36YS7RjLzYY0dKZhCuiZnnBilpLGIn7HM07IUA8+FybOgttciCCitOb0g==",
   "notes": [
-    "Trợ lý trả lời nhanh hơn khi mạng yếu, chờ lâu thì có báo",
-    "Tắt trò chuyện là bỏ luôn câu đang hỏi, không trả lời muộn nữa",
-    "Đọc trọn câu, đọc đúng số, ngày giờ và đơn vị",
-    "Ngồi xuống, đứng lên mượt hơn",
-    "Hỏi giờ nước lớn thì đáp theo bản tin triều, không có thì nói chưa có"
+    "Ghi, đọc và gọi đúng tên thầy: Giáo sư Tiến sĩ Trần Văn Hâu. Bài và chuyện cũ ghi sai cũng được sửa",
+    "Thêm 15 bài quy trình nhà vườn: đi đọt, làm bông, đậu trái, nuôi trái Monthong, Ri6, Musang King, sau thu hoạch",
+    "Trợ lý so bài nhà vườn với viện, trường khi tư vấn, chỗ nào trái nhau thì theo viện, trường",
+    "Gọi nhỏ tiếng ở chỗ yên vẫn nghe được",
+    "Nói tiếp ngay sau khi trợ lý đọc xong, hoặc ngay sau tiếng dừng, không còn bị mất câu"
   ]
 }
