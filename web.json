@@ -1,14 +1,12 @@
 {
-  "code": 96,
-  "name": "12.7",
+  "code": 97,
+  "name": "12.8",
   "base": 47,
-  "file": "web-96.zip",
-  "sig": "ZJlj0SuIkyHVOvQcWKzdzZ/vMbqMQAS6oW5QpBiW6/x/uxJ+ELdGBFUYz4Unz4AvdVRXjzPIC20k8GIJUc+jW9MlZf5VDV9tQX9llsKKcEJg3u8jGlMUmHMGKV+ctsRKaaL1ZJ5wvvmt1YlzRAIFxlowXO+ycCYdPlXdlDSrdHU6sOhPyHuWlwvN1gVlhJQgjpChMZIOBN+whf6mKU+YwDuOmEOhs2AU4H3hslN78k28qsKVNcA863oX02ZtHIA204RscEZ1GYt375d1TsAVm/DzlXEPp36YS7RjLzYY0dKZhCuiZnnBilpLGIn7HM07IUA8+FybOgttciCCitOb0g==",
+  "file": "web-97.zip",
+  "sig": "f3SePjDltJZdMxlssKpdlgqK4oPW6PsL3gLbwZQzFdbhWO3234Lfa88r7zIehVQqVdObGHHiDWnhzhjK9smeaeIEbUkdRr8ZBG/INT87f7rUty464w/vqldOCi1qM8ikap6O56bKFzC0bJngD5O5ACc7Hy6HwCxr8kZyu4BLqDiA/+dD4vXZI9v6OR9695UAiNWjsVTuLkbPQc32BcqRDCDGgRfcT4C+JF1Tx9cjxiMVk3ZoQTxYXM/vtUXXofwGggmk4sdGul1N4/v24cPptqHuClNvx1QHZML1T2X6AGNnTGPRB10ENWzZhxFz5wJJiZAIfVM4TSisHwU1iEOEkw==",
   "notes": [
-    "Ghi, đọc và gọi đúng tên thầy: Giáo sư Tiến sĩ Trần Văn Hâu. Bài và chuyện cũ ghi sai cũng được sửa",
-    "Thêm 15 bài quy trình nhà vườn: đi đọt, làm bông, đậu trái, nuôi trái Monthong, Ri6, Musang King, sau thu hoạch",
-    "Trợ lý so bài nhà vườn với viện, trường khi tư vấn, chỗ nào trái nhau thì theo viện, trường",
-    "Gọi nhỏ tiếng ở chỗ yên vẫn nghe được",
-    "Nói tiếp ngay sau khi trợ lý đọc xong, hoặc ngay sau tiếng dừng, không còn bị mất câu"
+    "Trợ lý bớt tự bật: tiếng ho, tiếng động và câu nói chuyện có chữ nhân viên, trợ lý không còn bị nhầm là gọi",
+    "Nút Nghe đọc bài này trong tài liệu: đọc bằng giọng của điện thoại, không tốn lượt Gemini, không cần mạng",
+    "Tài liệu đọc xong không còn nhảy ra che khung trò chuyện hay cắt ngang video, chỉ báo để bấm xem khi rảnh"
   ]
 }
