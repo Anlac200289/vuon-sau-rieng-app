@@ -1,13 +1,13 @@
 {
-  "code": 92,
-  "name": "12.3",
+  "code": 93,
+  "name": "12.4",
   "base": 47,
-  "file": "web-92.zip",
-  "sig": "oOJlmyDlSXWFM7WYMWmqfJ0leyWB77dvQsaUbxCTNF4ZBRk9QFWQgF653uUh/IzofksdATJj9BPdFHXTRf6WC4+QMSmg7nucnHJVEye9FN2kL13jG1RuCBgsjiW9HdNpnE457ZNYO5yRuprd0Ta67ysjKxYm+CJIoNg7NWrtDE5dWRXz6m0wWiCwYR6jbBQy9jY0b9/1lmWQ7B5ngXUAzyaYdCwLcohYx6eoP9jWBNVVXx3DBHYcP4CRcLD5cKUpz19XZJdvgtCqeC0RZu/nTXWp3lgixJ+7cBknMnFwZBqc1JJoTt/PXNB95zENqCsD71xWEYsBm1FdEaQzXbvL6Q==",
+  "file": "web-93.zip",
+  "sig": "EkuNZpFo5BqL1bpMHUdd3MmAwi6NbX/zzPwQzhbLq1MZlgxyZi4DGF/aBZiCyg8woz0j1JU862TSoV0MY0R6MFJV293okzjGFLdmZwcx32dVt+sNCsuDTwVInOXLdy37lulhLJGQYCUMAKtuftdf94Gi2WqV18+dwcvOUw8tWVq+Bgm/9x+dZ0SAGi9mKAlRc/wKRhfYXwA0b0BmYl+Wiv0N6fE10ovY9LjhPfrOuQoLTwb651KgevAKymk3Etw2mFFyRx1zcDMnufUfEMknE9/KKVtg+tRE/JF/P1iI80exGlomat4k9lUdKhHPNgw64NjIcayekR5MXCKVN9TELw==",
   "notes": [
-    "Sửa lỗi trợ lý hiện Đang nghe mà đứng im, không nhận lời",
-    "Mạng nghẽn thì tự nối lại và nhận luôn câu vừa nói, khỏi nói lại",
-    "Google không trả lời thì mời nói lại và chuyển sang bộ nghe của điện thoại",
-    "Micro chưa mở được thì nút ghi rõ Đang mở mic"
+    "Trợ lý đang nghe mà kêu tên thì dạ liền, không coi cái tên là câu hỏi nữa",
+    "Nghe ra tên giống lạ thì hỏi lại, không đọc giá bừa",
+    "Hỏi giá được mọi giống đang có số: Ri6, Thái, Musang King và các giống khác",
+    "Nói câu dài không bị cắt ngang lúc mạng chậm"
   ]
 }
