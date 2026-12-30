@@ -1,11 +1,12 @@
 {
-  "code": 99,
-  "name": "13.0",
+  "code": 100,
+  "name": "13.1",
   "base": 47,
-  "file": "web-99.zip",
-  "sig": "eTl0jsETnZxiQGhMDIofn3Rlfj/Duq4yGUAnpJmC6VfwYmruH2u89+LDyqblzgZG2ved3AN8iuyeGOq0qNIeq9hg+Ivom90QQdX1mkmb+OIydHVyYJzEnOMPrRG3y9A71OIdWcAQCGTMhwaZF1m8rJ8OsUA3W4p1Yq2tH+08p9gawLXaUvwCqb3Olg45W/zZ2aRR67cDkrG/AGxQCpl9zeVc89FW53F6na2tyuIEwjV4Fkg6FmdayZ5Rf0UuLHu0ijiKlkhr1q6iPLF20x79VXmgaelJhW64PT1Z/+Ry9M6gDpVBvuj5VpZJJSh0Km0j9nXMvPUk9u0qHGpjL6H+Iw==",
+  "file": "web-100.zip",
+  "sig": "SGgmroeKZdGffT0Rh6d0Kp+qmd5Z1/yYeXYJFM2eTO6y6Q55VR7bWKCBzuNwUwuFk+IVGB3yQDgOwy0z0VFPWTQ/Gs0uzSbtsNWxVdMUnq4f/7L6UXFA9HC62QeB6aNGJKjuPCwZVSLvvoKOlh4g4d/S0dnASBOfZxYOsUaqlw+SEEt0VcxqkPSFdWOBXWTysYLpuUksxsoJ/zK0QGinH/gXIpi9kBFZspjpghNhpU+HqBqC5fGSTYSRZwGCYS5/Boj7AGhbURv7CqyOnL62/dX0aC8WBazrdjSwdvCg2tX2d4nhrHn3CE2jDVm6dkZrxeRg1dvCNKmzbbDlglpPbg==",
   "notes": [
-    "Bộ nghe gọi tên mới, nghe rõ hơn khi đứng xa. Máy tải lại một lần, 79 MB, nên dùng wifi",
-    "Đang tải mà mất sóng thì lần sau tải tiếp, không phải tải lại từ đầu"
+    "Hỏi câu quen thì app lấy tài liệu có sẵn trong máy đáp liền, không tốn lượt AI, mất mạng vẫn đáp được",
+    "Câu nào chưa chắc thì soạn sẵn tin kèm hình để gửi cán bộ khuyến nông qua Zalo, tự bấm gửi",
+    "Ghi lại những câu tài liệu chưa có để bổ sung sau"
   ]
 }
