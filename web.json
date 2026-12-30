@@ -1,13 +1,11 @@
 {
-  "code": 98,
-  "name": "12.9",
+  "code": 99,
+  "name": "13.0",
   "base": 47,
-  "file": "web-98.zip",
-  "sig": "kWKt5X8fx524/7nTDIa2cCr31lSMGeAU2XdHlkkabpZ8RNjt5Jssit72Usyb15UU6wo+vHItk7wiEFRAjyMkxlOeNYVl/1M4D2frpdnIrRBdYRxloEUhCTgy3/G1gEABb7ptJHIXq6Iwu7gJlt8RyKKGaivSNYMqy3t+Umuy99Ejd05DhJC+twRaYgYccpB2Stqt792r/BOIJkJtkKo5gcdfyuOZ/kzS7QIb0GDTv3K5Z/jxVoqvCpA+kb2K9A7v5xBWiFWPxnuEiPLU0ALMQd9OOkL+k8DIcexqcXG2snbaCSvPHs6+zfcMWsFmV0GiDicZBWzYuvLOVMlUpzL4RQ==",
+  "file": "web-99.zip",
+  "sig": "eTl0jsETnZxiQGhMDIofn3Rlfj/Duq4yGUAnpJmC6VfwYmruH2u89+LDyqblzgZG2ved3AN8iuyeGOq0qNIeq9hg+Ivom90QQdX1mkmb+OIydHVyYJzEnOMPrRG3y9A71OIdWcAQCGTMhwaZF1m8rJ8OsUA3W4p1Yq2tH+08p9gawLXaUvwCqb3Olg45W/zZ2aRR67cDkrG/AGxQCpl9zeVc89FW53F6na2tyuIEwjV4Fkg6FmdayZ5Rf0UuLHu0ijiKlkhr1q6iPLF20x79VXmgaelJhW64PT1Z/+Ry9M6gDpVBvuj5VpZJJSh0Km0j9nXMvPUk9u0qHGpjL6H+Iw==",
   "notes": [
-    "Tạo tài khoản, đăng nhập bằng email hoặc Google, quên mật khẩu. Không đăng nhập vẫn dùng app như cũ",
-    "Sổ thuốc và nhật ký đi theo tài khoản, đổi điện thoại không mất, chỉ mình tài khoản đó xem được",
-    "Chia sẻ kiến thức cho cộng đồng, bài được duyệt mới hiện",
-    "Vào Cài đặt, bấm Đăng nhập hoặc tạo tài khoản"
+    "Bộ nghe gọi tên mới, nghe rõ hơn khi đứng xa. Máy tải lại một lần, 79 MB, nên dùng wifi",
+    "Đang tải mà mất sóng thì lần sau tải tiếp, không phải tải lại từ đầu"
   ]
 }
