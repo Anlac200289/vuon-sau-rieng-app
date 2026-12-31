@@ -1,13 +1,13 @@
 {
-  "code": 102,
-  "name": "13.3",
+  "code": 103,
+  "name": "13.4",
   "base": 47,
-  "file": "web-102.zip",
-  "sig": "tNIwR1Yw2Ib0yUkX0bju3Ftkj5CPxrNQh1ZxtFVspqgAH06ezf/TqTkTHl0p9jrnCXXoGVaDe3fL+QYEV47xjqbg/+DvRgYDzrx5eiHI9Acmx/jGXxbMO7aOVp2dg5zN30UsdESR91u/tA10XOA93rhstlU68+CPC6X0h/zWmWooEEWtoHd7qAJ4mRVtB1CF7pQZsYipropRX/YwdAW86Ucnc4LJWSekzVTbjvZqYV7rRDkpaQ3kmwjeIMVexV8B5iBtX/kaM3aABQHMLYBUAjTzQZ/HGMy1gTO2Qvt9aKtQMf8hlXwDzRI+EQm8f0tDmWn8FXLZnQ0+Dtd/YAs//w==",
+  "file": "web-103.zip",
+  "sig": "Libp7o5Tuin8wig+VgOwWcs56tD7AE3XFHAhbeOyKkgIjtcXZnuqhLxFXrAWAPE9p8leB2UOg1msuwtiLx+VkAS4wOEiEDfc3YO3P9PMgmRY2PuorSl//VlyNgqXF1GF9WlK6mdRo2ZirbGipY5ExnAI2x2Pud0J7VolbNfHlmyWujF2Iu/+saWTN5l58jqbytqXHUnmKhMPXv7sxv+mmqpvX1okcntaLBlf/P2WrA8QdYP8uXvYL7+1sQm8jMOVZtXlJJFhvcQPZmXK7MKd+2WkZwxezSojUPL9n6pLSLCci/bI9HWtuMP/fwght0Ib662kRGxyTxXb0wXWImfmcg==",
   "notes": [
-    "Trợ lý có phim mới lúc chào, lúc dạ nghe và lúc bảo chờ: cử chỉ tự nhiên, môi khớp với tiếng",
-    "Ba câu này nói bằng giọng thu sẵn nên mất mạng vẫn nghe được, không tốn lượt Gemini",
-    "Phim tải thêm một lần, chừng 1,5 MB, sau khi cập nhật",
-    "Số mặn mới ngày 31/12"
+    "Trợ lý có thêm năm câu nói bằng phim quay, môi khớp tiếng, tay ra dấu tự nhiên: tạm biệt, báo mất mạng, và ba mức nước mặn",
+    "Hỏi độ mặn thì trợ lý dặn trước nên tưới hay không, rồi đọc số liệu",
+    "Mất mạng thì chữ trong khung ghi đúng lời đang nói",
+    "Trả lời độ mặn xong không còn tưởng tiếng loa của mình là câu hỏi mới"
   ]
 }
