@@ -1,12 +1,13 @@
 {
-  "code": 101,
-  "name": "13.2",
+  "code": 102,
+  "name": "13.3",
   "base": 47,
-  "file": "web-101.zip",
-  "sig": "eNTRFkG+B1plPb1ckzcn4QWxUjbeTH+tXyZOG/e6hO/ZLU6ElZ9dShf8BJcNaDOjKT/YIQWHVus88z3Z3T93dYriOrUE+i+3LVFKIQPG9YBzfyezl30d6Fa3ibBseTP/E3VEPpHLW4ojNDEGeYOimM8dbHyBrDozqiYq4JL+nGI37WvYhox8GDBtHOksH1BlX5t/2Dzx7PuDefoKWUnn616bmOkWjtfTXk8K0g7qzLdj4Qqhpb5GXiu3xYJNaTp+WTrFxsRSuB7BMa33boHjS0djNjyYDthf4UCTcPAJZLFECs+6WxHguBP9jbZ49BZ/MunT2C92RmF7T9BH0vBjVw==",
+  "file": "web-102.zip",
+  "sig": "tNIwR1Yw2Ib0yUkX0bju3Ftkj5CPxrNQh1ZxtFVspqgAH06ezf/TqTkTHl0p9jrnCXXoGVaDe3fL+QYEV47xjqbg/+DvRgYDzrx5eiHI9Acmx/jGXxbMO7aOVp2dg5zN30UsdESR91u/tA10XOA93rhstlU68+CPC6X0h/zWmWooEEWtoHd7qAJ4mRVtB1CF7pQZsYipropRX/YwdAW86Ucnc4LJWSekzVTbjvZqYV7rRDkpaQ3kmwjeIMVexV8B5iBtX/kaM3aABQHMLYBUAjTzQZ/HGMy1gTO2Qvt9aKtQMf8hlXwDzRI+EQm8f0tDmWn8FXLZnQ0+Dtd/YAs//w==",
   "notes": [
-    "Nhân vật đứng dậy và đổi tư thế mượt hơn, được gọi là nhúc nhích liền",
-    "Gọi tên bớt hụt: lỡ gọi mà chưa nói gì thì lần sau gọi vẫn nghe",
-    "Khung trò chuyện bỏ lớp làm mờ nền cho nhẹ máy"
+    "Trợ lý có phim mới lúc chào, lúc dạ nghe và lúc bảo chờ: cử chỉ tự nhiên, môi khớp với tiếng",
+    "Ba câu này nói bằng giọng thu sẵn nên mất mạng vẫn nghe được, không tốn lượt Gemini",
+    "Phim tải thêm một lần, chừng 1,5 MB, sau khi cập nhật",
+    "Số mặn mới ngày 31/12"
   ]
 }
