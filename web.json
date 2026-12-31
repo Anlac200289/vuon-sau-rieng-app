@@ -1,12 +1,13 @@
 {
-  "code": 105,
-  "name": "13.6",
+  "code": 106,
+  "name": "13.7",
   "base": 47,
-  "file": "web-105.zip",
-  "sig": "bpGoHgj2rZtSRrC8KsaXuzkCq+et35wfyH6KC35Yev0MX2detmhaANT6lObAfqhfnp9hmHIPis6NdQk+VmI7vvZqO+qzpo4O1zgFCRsB5DD9EN0AkqIFmtgzsA40Oi9NgIEVuk4mKME6i/X0bd5CpU7YThpJN37YdB4w72QVILRYu77f9OfhRUcNvuax9HnZXM4yUi0w1+BDO3hJ+W10uhvZlBlA9Gt1yKFFiN58fwXhKHmQ/rSR904Q11s1xVmkicd5iamryeYMRungMT29LUYacue23C0lmAQhypyUiJJDb8amMDBL2wqNX84Vmbk9m3TUqL15U9aOeezqLHDneA==",
+  "file": "web-106.zip",
+  "sig": "bg5b/AvCzoFKTD/HThzVkRk4a1xcqlpYdFGcVj4R6NaRyHzn3TCnXwOx3v/lABlN7NHgMHsb7GOXFdb1WLne5qWkl0tgxZsqasj4XiujVit1Y2FHTba6FRuj07z6Q1K3A1I/+cO0Fuw2nchwuLPeDLz1Lkd9VJ9cZXnNtrjevFyR6N1k5PSyNQ4XrI8DCCRESdKSe0rXmazDo4sbnrGIls/4nPrHT3dH6Eh8cOhJRzT+WXdgRNu6QVKFrC/ae8ogAUWYmzlU2P9s0Ht5+6miQ7B+MJMnWrfsOkbxb/eCfV90NXk/1m4vvKdXECCwwyNmgE7vtshi4lICBjZoDFsiqw==",
   "notes": [
-    "Khung chat Cộng đồng: ô điền tên và ô nhắn không còn che bài cuối và nút ba chấm, kể cả khi bàn phím mở",
-    "Gửi hình vào Cộng đồng bằng nút hình trong ô nhắn, có thêm ô lọc Hình",
-    "Bấm Chia sẻ từ YouTube, Zalo hay thư viện hình vào app thì chọn được gửi lên Cộng đồng hay đưa vào Kiến thức"
+    "Gửi video trong máy vào Cộng đồng: bấm nút hình trong ô nhắn, chọn Chọn video. Mỗi clip tối đa một phút, clip dài hơn thì chọn đoạn",
+    "App tự thu nhỏ clip trước khi gửi cho đỡ tốn mạng, lúc đó cần để app mở",
+    "Bấm Chia sẻ video từ thư viện hình vào app thì chọn được gửi lên Cộng đồng",
+    "Số đo mặn: trạm chưa có số mới thì giữ số đo cũ và ghi đúng ngày đo của trạm đó"
   ]
 }
