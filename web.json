@@ -1,15 +1,12 @@
 {
-  "code": 104,
-  "name": "13.5",
+  "code": 105,
+  "name": "13.6",
   "base": 47,
-  "file": "web-104.zip",
-  "sig": "GLZyuCIofL0AVaN9fiHDJtEQCIg2OR+D0SQ58VD2aQyc6hUl0ZWJ2u7ay9qORETYlLmUVNE+vVcwgPTsI0bfPwbzUeSWyvLYBc+RsXcoRS1KeYmNVhAhoEo48z3Q8P0ozieXPULHD5koLtkqtqool0V/IqD/p4g+Xf9dafjGADFvn9hpTRKp3hoFvBatwJLCEfdmApp45s/CjO05k8R/gcjdpWZdXjsBd5gLZFCRFraJj1zIzl/CDilaPrZmV0EZuiNEioduVbM3ur1PjSr5qB0lAUzamLSHAnq17aCCJkXYVok+67g7JoUmSCdGH8WvsjaEN/oVhKi9j9pHLSJAmg==",
+  "file": "web-105.zip",
+  "sig": "bpGoHgj2rZtSRrC8KsaXuzkCq+et35wfyH6KC35Yev0MX2detmhaANT6lObAfqhfnp9hmHIPis6NdQk+VmI7vvZqO+qzpo4O1zgFCRsB5DD9EN0AkqIFmtgzsA40Oi9NgIEVuk4mKME6i/X0bd5CpU7YThpJN37YdB4w72QVILRYu77f9OfhRUcNvuax9HnZXM4yUi0w1+BDO3hJ+W10uhvZlBlA9Gt1yKFFiN58fwXhKHmQ/rSR904Q11s1xVmkicd5iamryeYMRungMT29LUYacue23C0lmAQhypyUiJJDb8amMDBL2wqNX84Vmbk9m3TUqL15U9aOeezqLHDneA==",
   "notes": [
-    "Xem lại điểm mới của mọi bản đã ra: vào Cài đặt, mục Phiên bản",
-    "Tab Cộng đồng mới: khung chat của nhà vườn, gửi lời nhắn, link, clip YouTube xem ngay trong khung",
-    "Tin gửi lên phải được quản lý trưởng hoặc phó xem trước, cho hiện thì mọi người mới thấy",
-    "Quản lý trưởng thêm hoặc bớt phó ngay trong app bằng email",
-    "Trợ lý có thêm bảy câu nói bằng phim quay, môi khớp tiếng: triều cường, sắp mưa, gió mạnh, thuốc có chất cấm, nhắc ghi nhật ký, kho sắp hết, ngộ độc thuốc",
-    "Phim tải thêm một lần, chừng 4 MB, sau khi cập nhật"
+    "Khung chat Cộng đồng: ô điền tên và ô nhắn không còn che bài cuối và nút ba chấm, kể cả khi bàn phím mở",
+    "Gửi hình vào Cộng đồng bằng nút hình trong ô nhắn, có thêm ô lọc Hình",
+    "Bấm Chia sẻ từ YouTube, Zalo hay thư viện hình vào app thì chọn được gửi lên Cộng đồng hay đưa vào Kiến thức"
   ]
 }
