@@ -1,7 +1,14 @@
 {
- "capNhat": "2027-01-01T05:45:30+07:00",
+ "capNhat": "2027-01-02T05:45:35+07:00",
  "so": null,
  "tin": [
+  {
+   "ngay": "2027-01-01",
+   "tieuDe": "Tháng 1, ranh mặn 4‰ có thể vào 40–60 km",
+   "tomTat": "Cơ quan khí tượng cho biết ranh 4‰ ở vùng cửa sông Nam Bộ đang vào 15–30 km, trong tháng 1/2027 có thể vào 40–60 km. Bài không tách số riêng cho từng sông.",
+   "nguon": "VietNamNet",
+   "url": "https://vietnamnet.vn/tphcm-dong-nai-nong-ky-luc-sau-hon-40-nam-nam-bo-doi-mat-han-man-2588807.html"
+  },
   {
    "ngay": "2026-12-30",
    "tieuDe": "Đập tạm Ba Lai đã làm được hơn 65%",
@@ -29,13 +36,6 @@
    "tomTat": "Ranh 4‰ vào sâu nhất 59,3 km, 72 km hoặc 87 km tùy kịch bản.",
    "nguon": "Báo Tin tức",
    "url": "https://baotintuc.vn/vinh-long-xay-dung-3-kich-ban-ung-pho-xam-nhap-man-som-post1413191.html"
-  },
-  {
-   "ngay": "2026-12-21",
-   "tieuDe": "Miền Tây có thể mặn ngang mùa khô 2015–2016",
-   "tomTat": "Viện Khoa học Thủy lợi miền Nam dự báo cao điểm rơi vào tháng 3–4/2027, ranh 4‰ có thể vào các nhánh sông 55–75 km.",
-   "nguon": "Thanh Niên",
-   "url": "https://thanhnien.vn/dbscl-doi-dien-mua-han-man-lich-su-185261220184746003.htm"
   },
   {
    "ngay": "2026-12-04",
